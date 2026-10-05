@@ -1,0 +1,21 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+# ---------------------------------------------------------------------------
+# Windows 11 ARM64 / Python 3.13 (cp313-win_arm64) dependency set.
+# The extra index above is REQUIRED for native torch wheels. Never replace it
+# with --index-url, which would hide normal PyPI packages (fastapi, etc.).
+# ---------------------------------------------------------------------------
+torch
+transformers
+safetensors
+huggingface_hub
+scikit-learn
+scipy
+pandas
+numpy
+yfinance
+requests
+joblib
+python-dotenv
+tzdata
+fastapi
+uvicorn

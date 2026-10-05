@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+*.log
+
+# Generated data / artifacts (keep the folders, ignore the contents)
+data/cache/*
+!data/cache/.gitkeep
+models/*.joblib
+models/*.json
+models/*.pkl
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
