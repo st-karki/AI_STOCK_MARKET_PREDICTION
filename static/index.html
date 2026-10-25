@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multi-Modal Equity Desk</title>
+  <meta name="description" content="Multi-modal fusion of FinBERT news sentiment and fundamental ratios for AAPL and TSLA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/app.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <!-- ============================== HEADER ============================== -->
+    <header class="header">
+      <h1 class="sr-only">Multi-Modal Equity Desk</h1>
+      <div class="date-range" id="windowStamp">Loading…</div>
+      <div class="ticker-group" role="group" aria-label="Select ticker">
+        <button data-ticker="AAPL" class="ticker-btn active">AAPL</button>
+        <button data-ticker="TSLA" class="ticker-btn">TSLA</button>
+      </div>
+    </header>
+
+    <!-- ============================== KPI STRIP ============================== -->
+    <section class="kpis" aria-label="Signal summary">
+      <div class="kpi">
+        <div class="kpi-label">AI Recommendation</div>
+        <div class="kpi-value" id="kpiSignal">-</div>
+        <div class="kpi-sub" id="kpiConfidence">-</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Last Close</div>
+        <div class="kpi-value" id="kpiPrice">-</div>
+        <div class="kpi-sub" id="kpiPriceDelta">-</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Sentiment Stream</div>
+        <div class="kpi-value" id="kpiSent">-</div>
+        <div class="kpi-sub" id="kpiSentSub">-</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Fundamental Stream</div>
+        <div class="kpi-value" id="kpiFund">-</div>
+        <div class="kpi-sub" id="kpiFundSub">-</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Test Return</div>
+        <div class="kpi-value" id="kpiReturn">-</div>
+        <div class="kpi-sub" id="kpiReturnSub">-</div>
+      </div>
+    </section>
+
+    <!-- ============================== STREAM GATE ============================== -->
+    <section class="section">
+      <div class="section-head">
+        <h2>Stream Skill Gate &amp; Soft-Voting Blend</h2>
+        <span class="meta" id="gateModeLabel">-</span>
+      </div>
+      <div class="stream-list" id="streamBridge">
+        <div class="stream-row">
+          <div class="stream-top">
+            <span class="stream-name">Model 1 · FinBERT News Sentiment</span>
+            <span class="stream-stat" id="bridgeSentStat">-</span>
+          </div>
+          <div class="stream-track">
+            <span class="stream-fill" id="bridgeSentBar" style="width: 0%"></span>
+            <span class="stream-tick" style="left: 50%"></span>
+          </div>
+        </div>
+        <div class="stream-row">
+          <div class="stream-top">
+            <span class="stream-name">Model 2 · Fundamental Ratios &amp; Technicals</span>
+            <span class="stream-stat" id="bridgeFundStat">-</span>
+          </div>
+          <div class="stream-track">
+            <span class="stream-fill" id="bridgeFundBar" style="width: 0%"></span>
+            <span class="stream-tick" style="left: 50%"></span>
+          </div>
+        </div>
+        <div class="stream-row">
+          <div class="stream-top">
+            <span class="stream-name">Model 3 · Combined Soft-Voting Ensemble</span>
+            <span class="stream-stat" id="bridgeFusionStat">-</span>
+          </div>
+          <div class="stream-track">
+            <span class="stream-fill primary" id="bridgeFusionBar" style="width: 0%"></span>
+            <span class="stream-tick" style="left: 45%"></span>
+            <span class="stream-tick strong" style="left: 55%"></span>
+          </div>
+        </div>
+      </div>
+      <div class="stream-legend">
+        <span id="gateDecisionNote">-</span>
+        <span id="headlineCoverageNote">-</span>
+      </div>
+    </section>
+
+    <!-- ============================== HEADLINE FEED ============================== -->
+    <section class="section">
+      <div class="section-head">
+        <h2>FinBERT Scored Headline Feed</h2>
+        <span class="meta" id="headlineCountMeta">-</span>
+      </div>
+      <div class="headline-list" id="headlineFeedList"></div>
+    </section>
+
+    <!-- ============================== PRICE CHART ============================== -->
+    <section class="section">
+      <div class="section-head">
+        <h2>Closing Price &amp; Walk-Forward Signals</h2>
+        <span class="meta" id="priceChartSub">-</span>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="priceChart"></canvas>
+      </div>
+      <div class="chart-controls">
+        <div class="range-group" role="group" aria-label="Timeframe">
+          <button class="range-btn" data-range="22">1M</button>
+          <button class="range-btn" data-range="63">3M</button>
+          <button class="range-btn active" data-range="all">6M</button>
+        </div>
+        <div class="range-group" role="group" aria-label="Series">
+          <button class="range-btn active" data-series="price">Price ($)</button>
+          <button class="range-btn" data-series="sentiment">Sentiment (0–100)</button>
+        </div>
+        <span class="chart-note" id="priceChartNote">Updated daily after 16:00 ET</span>
+      </div>
+    </section>
+
+    <!-- ============================== MODEL COMPARISON ============================== -->
+    <section class="section">
+      <div class="section-head">
+        <h2>Model Comparison - Baselines vs. Multi-Modal Fusion</h2>
+        <span class="meta" id="evalSummaryMeta">-</span>
+      </div>
+      <div class="table-wrap">
+        <table aria-label="Model performance comparison">
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th class="num">Acc</th>
+              <th class="num">Prec</th>
+              <th class="num">Rec</th>
+              <th class="num">F1</th>
+              <th class="num">CV Acc</th>
+            </tr>
+          </thead>
+          <tbody id="metricsTableBody"></tbody>
+        </table>
+      </div>
+      <div class="metrics-wrap">
+        <canvas id="metricsChart"></canvas>
+      </div>
+    </section>
+
+    <!-- ============================== BACKTEST ============================== -->
+    <section class="section">
+      <div class="section-head">
+        <h2>Cumulative Return Backtest - AI Strategy vs. Buy &amp; Hold</h2>
+        <span class="meta" id="backtestSub">-</span>
+      </div>
+      <div class="backtest-wrap">
+        <canvas id="backtestChart"></canvas>
+      </div>
+      <div class="backtest-summary" id="backtestSummary"></div>
+    </section>
+
+    <!-- ============================== FOOTER ============================== -->
+    <footer class="footer" id="footerStamp">-</footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
