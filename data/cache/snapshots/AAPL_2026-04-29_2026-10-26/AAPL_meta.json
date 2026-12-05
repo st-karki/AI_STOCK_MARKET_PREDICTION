@@ -1,0 +1,43 @@
+{
+  "ticker": "AAPL",
+  "generated_at": "2026-10-26T13:57:37.888067+00:00",
+  "window": {
+    "ticker": "AAPL",
+    "request_start": "2026-04-29",
+    "request_end": "2026-10-26",
+    "eval_start": "2026-04-29",
+    "eval_end": "2026-10-26",
+    "warmup_start": "2026-02-17",
+    "warmup_trading_days": 50,
+    "evaluation_trading_days": 125
+  },
+  "fundamentals_source": "yfinance",
+  "rows": {
+    "market": 175,
+    "warmup": 50,
+    "evaluation": 125,
+    "news": 11690
+  },
+  "news_sources": {
+    "finnhub": 11374,
+    "newsapi": 307,
+    "yfinance": 0,
+    "synthetic": 0,
+    "cached_previous": 8971,
+    "total_in_window": 11690
+  },
+  "files": {
+    "AAPL_market.csv": {
+      "bytes": 46631,
+      "sha256": "d604de32007c593c8bcdc60982727db7fd0984e0966069fa45bfed6ff5e08147"
+    },
+    "AAPL_fundamentals_daily.csv": {
+      "bytes": 16023,
+      "sha256": "646060da1c428e26bd951394542ed393d08af3f240b89ca2ded7dbadba52b0ed"
+    },
+    "AAPL_news_raw.json": {
+      "bytes": 3928138,
+      "sha256": "535a84ea489300827f0e64aa34e9829f0f14b6fca66a136ee7e5e9c4649cc081"
+    }
+  }
+}

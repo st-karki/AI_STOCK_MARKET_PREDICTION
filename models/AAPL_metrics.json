@@ -1,0 +1,2562 @@
+{
+  "ticker": "AAPL",
+  "generated_at": "2026-10-28T14:45:44.915357+00:00",
+  "fusion_mode": "weighted",
+  "fusion": {
+    "mode": "weighted",
+    "w_sent": 0.5,
+    "w_fund": 0.5,
+    "oof_auc_sent": null,
+    "oof_auc_fund": null,
+    "oof_rows": 0,
+    "skill_threshold": null,
+    "decision": "fixed weighted soft-voting"
+  },
+  "fusion_variants": {
+    "holdout": {
+      "weighted": {
+        "weights": {
+          "mode": "weighted",
+          "w_sent": 0.5,
+          "w_fund": 0.5,
+          "oof_auc_sent": null,
+          "oof_auc_fund": null,
+          "oof_rows": 0,
+          "skill_threshold": null,
+          "decision": "fixed weighted soft-voting"
+        },
+        "accuracy": 0.4594594594594595,
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1_score": 0.4444444444444444,
+        "auc": 0.4735294117647059,
+        "confusion_matrix": [
+          [
+            9,
+            8
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "support": 37,
+        "predicted_up": 16
+      },
+      "skill_gated": {
+        "weights": {
+          "mode": "skill_gated",
+          "w_sent": 0.5,
+          "w_fund": 0.5,
+          "oof_auc_sent": 0.4140625,
+          "oof_auc_fund": 0.46527777777777773,
+          "oof_rows": 68,
+          "skill_threshold": 0.55,
+          "decision": "neither clears the skill gate - keeping 50/50"
+        },
+        "accuracy": 0.4594594594594595,
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1_score": 0.4444444444444444,
+        "auc": 0.4735294117647059,
+        "confusion_matrix": [
+          [
+            9,
+            8
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "support": 37,
+        "predicted_up": 16
+      }
+    },
+    "cv": {
+      "weighted": {
+        "cv_accuracy_mean": 0.5200000000000001,
+        "cv_accuracy_std": 0.08717797887081348,
+        "cv_accuracy_folds": [
+          0.55,
+          0.65,
+          0.4,
+          0.45,
+          0.55
+        ],
+        "cv_f1_score_mean": 0.5606201101130107,
+        "cv_f1_score_std": 0.09675207364978397,
+        "cv_f1_score_folds": [
+          0.6896551724137931,
+          0.6666666666666666,
+          0.5,
+          0.47619047619047616,
+          0.47058823529411764
+        ],
+        "cv_f1_mean": 0.5606201101130107,
+        "cv_f1_std": 0.09675207364978397
+      },
+      "skill_gated": {
+        "cv_accuracy_mean": 0.5200000000000001,
+        "cv_accuracy_std": 0.08717797887081348,
+        "cv_accuracy_folds": [
+          0.55,
+          0.65,
+          0.4,
+          0.45,
+          0.55
+        ],
+        "cv_f1_score_mean": 0.5606201101130107,
+        "cv_f1_score_std": 0.09675207364978397,
+        "cv_f1_score_folds": [
+          0.6896551724137931,
+          0.6666666666666666,
+          0.5,
+          0.47619047619047616,
+          0.47058823529411764
+        ],
+        "cv_f1_mean": 0.5606201101130107,
+        "cv_f1_std": 0.09675207364978397
+      }
+    }
+  },
+  "weights": {
+    "w_sent": 0.5,
+    "w_fund": 0.5
+  },
+  "weight_source": "default (0.5 / 0.5)",
+  "features": {
+    "sentiment": [
+      "sentiment_raw",
+      "sentiment_momentum_3d",
+      "headline_volume"
+    ],
+    "fundamental": [
+      "pe_ratio",
+      "roe",
+      "debt_to_equity",
+      "profit_margin",
+      "rsi_14",
+      "sma_ratio"
+    ]
+  },
+  "window": {
+    "warmup_start": "2026-02-19",
+    "eval_start": "2026-05-01",
+    "eval_end": "2026-10-28",
+    "rows_total": 175,
+    "rows_labelled": 124
+  },
+  "holdout": {
+    "split": {
+      "train_rows": 87,
+      "test_rows": 37,
+      "train_start": "2026-05-01",
+      "train_end": "2026-09-03",
+      "test_start": "2026-09-04",
+      "test_end": "2026-10-27",
+      "test_size": 0.3
+    },
+    "fusion": {
+      "mode": "weighted",
+      "w_sent": 0.5,
+      "w_fund": 0.5,
+      "oof_auc_sent": null,
+      "oof_auc_fund": null,
+      "oof_rows": 0,
+      "skill_threshold": null,
+      "decision": "fixed weighted soft-voting"
+    },
+    "fusion_variants": {
+      "weighted": {
+        "weights": {
+          "mode": "weighted",
+          "w_sent": 0.5,
+          "w_fund": 0.5,
+          "oof_auc_sent": null,
+          "oof_auc_fund": null,
+          "oof_rows": 0,
+          "skill_threshold": null,
+          "decision": "fixed weighted soft-voting"
+        },
+        "accuracy": 0.4594594594594595,
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1_score": 0.4444444444444444,
+        "auc": 0.4735294117647059,
+        "confusion_matrix": [
+          [
+            9,
+            8
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "support": 37,
+        "predicted_up": 16
+      },
+      "skill_gated": {
+        "weights": {
+          "mode": "skill_gated",
+          "w_sent": 0.5,
+          "w_fund": 0.5,
+          "oof_auc_sent": 0.4140625,
+          "oof_auc_fund": 0.46527777777777773,
+          "oof_rows": 68,
+          "skill_threshold": 0.55,
+          "decision": "neither clears the skill gate - keeping 50/50"
+        },
+        "accuracy": 0.4594594594594595,
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1_score": 0.4444444444444444,
+        "auc": 0.4735294117647059,
+        "confusion_matrix": [
+          [
+            9,
+            8
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "support": 37,
+        "predicted_up": 16
+      }
+    },
+    "models": {
+      "model_1_sentiment": {
+        "accuracy": 0.4864864864864865,
+        "precision": 0.5185185185185185,
+        "recall": 0.7,
+        "f1_score": 0.5957446808510638,
+        "auc": 0.4705882352941177,
+        "confusion_matrix": [
+          [
+            4,
+            13
+          ],
+          [
+            6,
+            14
+          ]
+        ],
+        "support": 37,
+        "predicted_up": 27
+      },
+      "model_2_fundamental": {
+        "accuracy": 0.5135135135135135,
+        "precision": 0.75,
+        "recall": 0.15,
+        "f1_score": 0.25,
+        "auc": 0.4852941176470588,
+        "confusion_matrix": [
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            3
+          ]
+        ],
+        "support": 37,
+        "predicted_up": 4
+      },
+      "model_3_fusion": {
+        "accuracy": 0.4594594594594595,
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1_score": 0.4444444444444444,
+        "auc": 0.4735294117647059,
+        "confusion_matrix": [
+          [
+            9,
+            8
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "support": 37,
+        "predicted_up": 16
+      }
+    },
+    "test_predictions": [
+      {
+        "date": "2026-09-04",
+        "close": 319.9700012207031,
+        "next_return": -0.011719848691107093,
+        "p_sent": 0.5538046034269449,
+        "p_fund": 0.4898246974842696,
+        "p_fusion": 0.5218146504556073,
+        "p_weighted": 0.5218146504556073,
+        "p_skill_gated": 0.5218146504556073,
+        "signal": "HOLD",
+        "target_up": 0
+      },
+      {
+        "date": "2026-09-08",
+        "close": 316.2200012207031,
+        "next_return": -0.0027828881140200545,
+        "p_sent": 0.5176468610272336,
+        "p_fund": 0.5242173010966874,
+        "p_fusion": 0.5209320810619604,
+        "p_weighted": 0.5209320810619604,
+        "p_skill_gated": 0.5209320810619604,
+        "signal": "HOLD",
+        "target_up": 0
+      },
+      {
+        "date": "2026-09-09",
+        "close": 315.3399963378906,
+        "next_return": 0.03561239017170226,
+        "p_sent": 0.3879193844183012,
+        "p_fund": 0.6472227893535052,
+        "p_fusion": 0.5175710868859031,
+        "p_weighted": 0.5175710868859031,
+        "p_skill_gated": 0.5175710868859031,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-09-10",
+        "close": 326.57000732421875,
+        "next_return": 0.017454088133066703,
+        "p_sent": 0.38222882497774174,
+        "p_fund": 0.513801665691501,
+        "p_fusion": 0.44801524533462134,
+        "p_weighted": 0.44801524533462134,
+        "p_skill_gated": 0.44801524533462134,
+        "signal": "SELL",
+        "target_up": 1
+      },
+      {
+        "date": "2026-09-11",
+        "close": 332.2699890136719,
+        "next_return": 0.0024377692400032736,
+        "p_sent": 0.653922551477726,
+        "p_fund": 0.4106647028389194,
+        "p_fusion": 0.5322936271583227,
+        "p_weighted": 0.5322936271583227,
+        "p_skill_gated": 0.5322936271583227,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-09-14",
+        "close": 333.0799865722656,
+        "next_return": -0.005223941108804753,
+        "p_sent": 0.7481165165068359,
+        "p_fund": 0.4164943013449885,
+        "p_fusion": 0.5823054089259122,
+        "p_weighted": 0.5823054089259122,
+        "p_skill_gated": 0.5823054089259122,
+        "signal": "BUY",
+        "target_up": 0
+      },
+      {
+        "date": "2026-09-15",
+        "close": 331.3399963378906,
+        "next_return": 0.0032293334219983816,
+        "p_sent": 0.455768576774099,
+        "p_fund": 0.4674742266484431,
+        "p_fusion": 0.4616214017112711,
+        "p_weighted": 0.4616214017112711,
+        "p_skill_gated": 0.4616214017112711,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-09-16",
+        "close": 332.4100036621094,
+        "next_return": 0.01380823768034456,
+        "p_sent": 0.6037761522433409,
+        "p_fund": 0.5265935076941949,
+        "p_fusion": 0.5651848299687678,
+        "p_weighted": 0.5651848299687678,
+        "p_skill_gated": 0.5651848299687678,
+        "signal": "BUY",
+        "target_up": 1
+      },
+      {
+        "date": "2026-09-17",
+        "close": 337.0,
+        "next_return": -0.0025815878848294282,
+        "p_sent": 0.41598218394630243,
+        "p_fund": 0.4646177679306611,
+        "p_fusion": 0.4402999759384818,
+        "p_weighted": 0.4402999759384818,
+        "p_skill_gated": 0.4402999759384818,
+        "signal": "SELL",
+        "target_up": 0
+      },
+      {
+        "date": "2026-09-18",
+        "close": 336.1300048828125,
+        "next_return": 0.0084788803799567,
+        "p_sent": 0.46568053990876396,
+        "p_fund": 0.39830572909230655,
+        "p_fusion": 0.4319931345005352,
+        "p_weighted": 0.4319931345005352,
+        "p_skill_gated": 0.4319931345005352,
+        "signal": "SELL",
+        "target_up": 1
+      },
+      {
+        "date": "2026-09-21",
+        "close": 338.9800109863281,
+        "next_return": 0.002271487960105567,
+        "p_sent": 0.7063159833387995,
+        "p_fund": 0.41994224072881814,
+        "p_fusion": 0.5631291120338089,
+        "p_weighted": 0.5631291120338089,
+        "p_skill_gated": 0.5631291120338089,
+        "signal": "BUY",
+        "target_up": 1
+      },
+      {
+        "date": "2026-09-22",
+        "close": 339.75,
+        "next_return": -0.008035352424806796,
+        "p_sent": 0.5343525155240927,
+        "p_fund": 0.38855399863147994,
+        "p_fusion": 0.4614532570777863,
+        "p_weighted": 0.4614532570777863,
+        "p_skill_gated": 0.4614532570777863,
+        "signal": "HOLD",
+        "target_up": 0
+      },
+      {
+        "date": "2026-09-23",
+        "close": 337.0199890136719,
+        "next_return": -0.0032638289175568325,
+        "p_sent": 0.5701239541641026,
+        "p_fund": 0.33781363442990886,
+        "p_fusion": 0.4539687942970057,
+        "p_weighted": 0.4539687942970057,
+        "p_skill_gated": 0.4539687942970057,
+        "signal": "HOLD",
+        "target_up": 0
+      },
+      {
+        "date": "2026-09-24",
+        "close": 335.9200134277344,
+        "next_return": 0.015331012415526368,
+        "p_sent": 0.38852669047842014,
+        "p_fund": 0.3911445698343738,
+        "p_fusion": 0.389835630156397,
+        "p_weighted": 0.389835630156397,
+        "p_skill_gated": 0.389835630156397,
+        "signal": "SELL",
+        "target_up": 1
+      },
+      {
+        "date": "2026-09-25",
+        "close": 341.07000732421875,
+        "next_return": -0.007828344241351815,
+        "p_sent": 0.380696215397945,
+        "p_fund": 0.40851294900422347,
+        "p_fusion": 0.39460458220108424,
+        "p_weighted": 0.39460458220108424,
+        "p_skill_gated": 0.39460458220108424,
+        "signal": "SELL",
+        "target_up": 0
+      },
+      {
+        "date": "2026-09-28",
+        "close": 338.3999938964844,
+        "next_return": -0.026595745160542417,
+        "p_sent": 0.7362148973631,
+        "p_fund": 0.4167515045663086,
+        "p_fusion": 0.5764832009647043,
+        "p_weighted": 0.5764832009647043,
+        "p_skill_gated": 0.5764832009647043,
+        "signal": "BUY",
+        "target_up": 0
+      },
+      {
+        "date": "2026-09-29",
+        "close": 329.3999938964844,
+        "next_return": 0.01098966358306952,
+        "p_sent": 0.5033662504503643,
+        "p_fund": 0.39127080945901144,
+        "p_fusion": 0.4473185299546879,
+        "p_weighted": 0.4473185299546879,
+        "p_skill_gated": 0.4473185299546879,
+        "signal": "SELL",
+        "target_up": 1
+      },
+      {
+        "date": "2026-09-30",
+        "close": 333.0199890136719,
+        "next_return": -0.008107566448037673,
+        "p_sent": 0.6024588322190544,
+        "p_fund": 0.42793572791688655,
+        "p_fusion": 0.5151972800679705,
+        "p_weighted": 0.5151972800679705,
+        "p_skill_gated": 0.5151972800679705,
+        "signal": "HOLD",
+        "target_up": 0
+      },
+      {
+        "date": "2026-10-01",
+        "close": 330.32000732421875,
+        "next_return": 0.010202213134125282,
+        "p_sent": 0.5181796109505495,
+        "p_fund": 0.40285475986533015,
+        "p_fusion": 0.46051718540793984,
+        "p_weighted": 0.46051718540793984,
+        "p_skill_gated": 0.46051718540793984,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-02",
+        "close": 333.69000244140625,
+        "next_return": -0.002397398145331686,
+        "p_sent": 0.5184205940690647,
+        "p_fund": 0.38071358656643395,
+        "p_fusion": 0.44956709031774933,
+        "p_weighted": 0.44956709031774933,
+        "p_skill_gated": 0.44956709031774933,
+        "signal": "SELL",
+        "target_up": 0
+      },
+      {
+        "date": "2026-10-05",
+        "close": 332.8900146484375,
+        "next_return": 0.002222927098478822,
+        "p_sent": 0.6549554165912547,
+        "p_fund": 0.3987072341883927,
+        "p_fusion": 0.5268313253898237,
+        "p_weighted": 0.5268313253898237,
+        "p_skill_gated": 0.5268313253898237,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-06",
+        "close": 333.6300048828125,
+        "next_return": 0.009111915896142797,
+        "p_sent": 0.513747201254194,
+        "p_fund": 0.37413223736008466,
+        "p_fusion": 0.4439397193071394,
+        "p_weighted": 0.4439397193071394,
+        "p_skill_gated": 0.4439397193071394,
+        "signal": "SELL",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-07",
+        "close": 336.6700134277344,
+        "next_return": 0.011138503134924926,
+        "p_sent": 0.4980392355378019,
+        "p_fund": 0.36666772326268143,
+        "p_fusion": 0.43235347940024166,
+        "p_weighted": 0.43235347940024166,
+        "p_skill_gated": 0.43235347940024166,
+        "signal": "SELL",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-08",
+        "close": 340.4200134277344,
+        "next_return": -0.011103926415005905,
+        "p_sent": 0.44731754182185157,
+        "p_fund": 0.2896610293986715,
+        "p_fusion": 0.3684892856102615,
+        "p_weighted": 0.3684892856102615,
+        "p_skill_gated": 0.3684892856102615,
+        "signal": "SELL",
+        "target_up": 0
+      },
+      {
+        "date": "2026-10-09",
+        "close": 336.6400146484375,
+        "next_return": 0.012862364495758394,
+        "p_sent": 0.5001468610272335,
+        "p_fund": 0.2880821662328519,
+        "p_fusion": 0.3941145136300427,
+        "p_weighted": 0.3941145136300427,
+        "p_skill_gated": 0.3941145136300427,
+        "signal": "SELL",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-12",
+        "close": 340.9700012207031,
+        "next_return": 0.0008798069973745548,
+        "p_sent": 0.5262223180204272,
+        "p_fund": 0.30484407099475663,
+        "p_fusion": 0.4155331945075919,
+        "p_weighted": 0.4155331945075919,
+        "p_skill_gated": 0.4155331945075919,
+        "signal": "SELL",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-13",
+        "close": 341.2699890136719,
+        "next_return": 0.004952098033262908,
+        "p_sent": 0.5755326403254765,
+        "p_fund": 0.36842962802458623,
+        "p_fusion": 0.47198113417503135,
+        "p_weighted": 0.47198113417503135,
+        "p_skill_gated": 0.47198113417503135,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-14",
+        "close": 342.9599914550781,
+        "next_return": -0.0027991354064512697,
+        "p_sent": 0.6942779378617605,
+        "p_fund": 0.36367142302980837,
+        "p_fusion": 0.5289746804457844,
+        "p_weighted": 0.5289746804457844,
+        "p_skill_gated": 0.5289746804457844,
+        "signal": "HOLD",
+        "target_up": 0
+      },
+      {
+        "date": "2026-10-15",
+        "close": 342.0,
+        "next_return": 0.004268980862801586,
+        "p_sent": 0.629312196239668,
+        "p_fund": 0.37542962802458624,
+        "p_fusion": 0.5023709121321271,
+        "p_weighted": 0.5023709121321271,
+        "p_skill_gated": 0.5023709121321271,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-16",
+        "close": 343.4599914550781,
+        "next_return": -0.0015139725924667724,
+        "p_sent": 0.6598920607451698,
+        "p_fund": 0.40179047064885604,
+        "p_fusion": 0.530841265697013,
+        "p_weighted": 0.530841265697013,
+        "p_skill_gated": 0.530841265697013,
+        "signal": "HOLD",
+        "target_up": 0
+      },
+      {
+        "date": "2026-10-19",
+        "close": 342.94000244140625,
+        "next_return": -0.0100309162445813,
+        "p_sent": 0.5136008409548595,
+        "p_fund": 0.40213404111188855,
+        "p_fusion": 0.457867441033374,
+        "p_weighted": 0.457867441033374,
+        "p_skill_gated": 0.457867441033374,
+        "signal": "HOLD",
+        "target_up": 0
+      },
+      {
+        "date": "2026-10-20",
+        "close": 339.5,
+        "next_return": 0.01322530260493382,
+        "p_sent": 0.6049971799253955,
+        "p_fund": 0.37413223736008466,
+        "p_fusion": 0.48956470864274004,
+        "p_weighted": 0.48956470864274004,
+        "p_skill_gated": 0.48956470864274004,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-21",
+        "close": 343.989990234375,
+        "next_return": 0.012296901382060632,
+        "p_sent": 0.6269631814427268,
+        "p_fund": 0.41768725179009925,
+        "p_fusion": 0.522325216616413,
+        "p_weighted": 0.522325216616413,
+        "p_skill_gated": 0.522325216616413,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-22",
+        "close": 348.2200012207031,
+        "next_return": -0.0014071283460378448,
+        "p_sent": 0.5359509253291502,
+        "p_fund": 0.37455747392374844,
+        "p_fusion": 0.4552541996264493,
+        "p_weighted": 0.4552541996264493,
+        "p_skill_gated": 0.4552541996264493,
+        "signal": "HOLD",
+        "target_up": 0
+      },
+      {
+        "date": "2026-10-23",
+        "close": 347.7300109863281,
+        "next_return": -0.010985555469841035,
+        "p_sent": 0.37463706223606147,
+        "p_fund": 0.38455747392374845,
+        "p_fusion": 0.37959726807990496,
+        "p_weighted": 0.37959726807990496,
+        "p_skill_gated": 0.37959726807990496,
+        "signal": "SELL",
+        "target_up": 0
+      },
+      {
+        "date": "2026-10-26",
+        "close": 343.9100036621094,
+        "next_return": 0.009275689591572434,
+        "p_sent": 0.5992143962131043,
+        "p_fund": 0.41197819695604443,
+        "p_fusion": 0.5055962965845744,
+        "p_weighted": 0.5055962965845744,
+        "p_skill_gated": 0.5055962965845744,
+        "signal": "HOLD",
+        "target_up": 1
+      },
+      {
+        "date": "2026-10-27",
+        "close": 347.1000061035156,
+        "next_return": -0.005963720218435831,
+        "p_sent": 0.5966776844612057,
+        "p_fund": 0.41353411326196077,
+        "p_fusion": 0.5051058988615833,
+        "p_weighted": 0.5051058988615833,
+        "p_skill_gated": 0.5051058988615833,
+        "signal": "HOLD",
+        "target_up": 0
+      }
+    ],
+    "backtest": {
+      "dates": [
+        "2026-09-04",
+        "2026-09-08",
+        "2026-09-09",
+        "2026-09-10",
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28"
+      ],
+      "ai_equity": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.005223941108804753,
+        -0.005223941108804753,
+        0.008512163151081387,
+        0.008512163151081387,
+        0.008512163151081387,
+        0.010802986387299152,
+        0.010802986387299152,
+        0.010802986387299152,
+        0.010802986387299152,
+        0.010802986387299152,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694,
+        -0.016080072246172694
+      ],
+      "buy_hold_equity": [
+        0.0,
+        -0.011719848691107093,
+        -0.014470121777506506,
+        0.020626952771623186,
+        0.03844106555628235,
+        0.04097254524345173,
+        0.0355345659712174,
+        0.03887865235474286,
+        0.05322373570749317,
+        0.050504746071375894,
+        0.059411850151891876,
+        0.06181829141430506,
+        0.05328620723168487,
+        0.04984846125005826,
+        0.06594370104390412,
+        0.05759912681023183,
+        0.02947148995157467,
+        0.040785035294503835,
+        0.03234680146273039,
+        0.04287902355958573,
+        0.040378827322698596,
+        0.04269151361063783,
+        0.05219243098827975,
+        0.06391227967938695,
+        0.0520986760138058,
+        0.06563115267020025,
+        0.06656870241493973,
+        0.07185045518850863,
+        0.06885020062896952,
+        0.07341310168065629,
+        0.07178798366431693,
+        0.061036968168231454,
+        0.0750695031472779,
+        0.08828952680634083,
+        0.08675816376447543,
+        0.0748195216741383,
+        0.08478921392414995,
+        0.0783198345563294
+      ],
+      "daily_returns": [
+        -0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.005223941108804753,
+        0.0,
+        0.01380823768034456,
+        -0.0,
+        0.0,
+        0.002271487960105567,
+        -0.0,
+        -0.0,
+        0.0,
+        -0.0,
+        -0.026595745160542417,
+        0.0,
+        -0.0,
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "signals": [
+        "HOLD",
+        "HOLD",
+        "HOLD",
+        "SELL",
+        "HOLD",
+        "BUY",
+        "HOLD",
+        "BUY",
+        "SELL",
+        "SELL",
+        "BUY",
+        "HOLD",
+        "HOLD",
+        "SELL",
+        "SELL",
+        "BUY",
+        "SELL",
+        "HOLD",
+        "HOLD",
+        "SELL",
+        "HOLD",
+        "SELL",
+        "SELL",
+        "SELL",
+        "SELL",
+        "SELL",
+        "HOLD",
+        "HOLD",
+        "HOLD",
+        "HOLD",
+        "HOLD",
+        "HOLD",
+        "HOLD",
+        "HOLD",
+        "SELL",
+        "HOLD",
+        "HOLD"
+      ],
+      "summary": {
+        "ai_cumulative_return": -0.016080072246172694,
+        "buy_hold_cumulative_return": 0.0783198345563294,
+        "ai_total_return_pct": -1.6080072246172694,
+        "buy_hold_total_return_pct": 7.83198345563294,
+        "trades": 4,
+        "days_in_market": 4,
+        "exposure": 0.10810810810810811
+      }
+    },
+    "feature_importance": {
+      "model_1_sentiment": {
+        "headline_volume": 0.36589718661879034,
+        "sentiment_raw": 0.32790841216582417,
+        "sentiment_momentum_3d": 0.30619440121538555
+      },
+      "model_2_fundamental": {
+        "sma_ratio": 0.354914626357157,
+        "pe_ratio": 0.34506583344277514,
+        "rsi_14": 0.3000195402000679,
+        "roe": 0.0,
+        "debt_to_equity": 0.0,
+        "profit_margin": 0.0
+      }
+    }
+  },
+  "cv": {
+    "n_splits": 5,
+    "folds_completed": 5,
+    "folds": [
+      {
+        "fold": 1,
+        "train_rows": 24,
+        "test_rows": 20,
+        "test_start": "2026-06-05",
+        "test_end": "2026-07-06",
+        "fusion": {
+          "mode": "weighted",
+          "w_sent": 0.5,
+          "w_fund": 0.5,
+          "oof_auc_sent": null,
+          "oof_auc_fund": null,
+          "oof_rows": 0,
+          "skill_threshold": null,
+          "decision": "fixed weighted soft-voting"
+        },
+        "metrics": {
+          "model_1_sentiment": {
+            "accuracy": 0.55,
+            "precision": 0.5294117647058824,
+            "recall": 0.9,
+            "f1_score": 0.6666666666666666,
+            "auc": 0.475,
+            "confusion_matrix": [
+              [
+                2,
+                8
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 17
+          },
+          "model_2_fundamental": {
+            "accuracy": 0.55,
+            "precision": 0.5263157894736842,
+            "recall": 1.0,
+            "f1_score": 0.6896551724137931,
+            "auc": 0.545,
+            "confusion_matrix": [
+              [
+                1,
+                9
+              ],
+              [
+                0,
+                10
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 19
+          },
+          "model_3_fusion": {
+            "accuracy": 0.55,
+            "precision": 0.5263157894736842,
+            "recall": 1.0,
+            "f1_score": 0.6896551724137931,
+            "auc": 0.46,
+            "confusion_matrix": [
+              [
+                1,
+                9
+              ],
+              [
+                0,
+                10
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 19
+          },
+          "weighted": {
+            "accuracy": 0.55,
+            "precision": 0.5263157894736842,
+            "recall": 1.0,
+            "f1_score": 0.6896551724137931,
+            "auc": 0.46,
+            "confusion_matrix": [
+              [
+                1,
+                9
+              ],
+              [
+                0,
+                10
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 19
+          },
+          "skill_gated": {
+            "accuracy": 0.55,
+            "precision": 0.5263157894736842,
+            "recall": 1.0,
+            "f1_score": 0.6896551724137931,
+            "auc": 0.46,
+            "confusion_matrix": [
+              [
+                1,
+                9
+              ],
+              [
+                0,
+                10
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 19
+          }
+        }
+      },
+      {
+        "fold": 2,
+        "train_rows": 44,
+        "test_rows": 20,
+        "test_start": "2026-07-07",
+        "test_end": "2026-08-03",
+        "fusion": {
+          "mode": "weighted",
+          "w_sent": 0.5,
+          "w_fund": 0.5,
+          "oof_auc_sent": null,
+          "oof_auc_fund": null,
+          "oof_rows": 0,
+          "skill_threshold": null,
+          "decision": "fixed weighted soft-voting"
+        },
+        "metrics": {
+          "model_1_sentiment": {
+            "accuracy": 0.6,
+            "precision": 0.6153846153846154,
+            "recall": 0.7272727272727273,
+            "f1_score": 0.6666666666666666,
+            "auc": 0.5555555555555556,
+            "confusion_matrix": [
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                8
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 13
+          },
+          "model_2_fundamental": {
+            "accuracy": 0.5,
+            "precision": 1.0,
+            "recall": 0.09090909090909091,
+            "f1_score": 0.16666666666666666,
+            "auc": 0.5757575757575757,
+            "confusion_matrix": [
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 1
+          },
+          "model_3_fusion": {
+            "accuracy": 0.65,
+            "precision": 0.7,
+            "recall": 0.6363636363636364,
+            "f1_score": 0.6666666666666666,
+            "auc": 0.6262626262626263,
+            "confusion_matrix": [
+              [
+                6,
+                3
+              ],
+              [
+                4,
+                7
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 10
+          },
+          "weighted": {
+            "accuracy": 0.65,
+            "precision": 0.7,
+            "recall": 0.6363636363636364,
+            "f1_score": 0.6666666666666666,
+            "auc": 0.6262626262626263,
+            "confusion_matrix": [
+              [
+                6,
+                3
+              ],
+              [
+                4,
+                7
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 10
+          },
+          "skill_gated": {
+            "accuracy": 0.65,
+            "precision": 0.7,
+            "recall": 0.6363636363636364,
+            "f1_score": 0.6666666666666666,
+            "auc": 0.6262626262626263,
+            "confusion_matrix": [
+              [
+                6,
+                3
+              ],
+              [
+                4,
+                7
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 10
+          }
+        }
+      },
+      {
+        "fold": 3,
+        "train_rows": 64,
+        "test_rows": 20,
+        "test_start": "2026-08-04",
+        "test_end": "2026-08-31",
+        "fusion": {
+          "mode": "weighted",
+          "w_sent": 0.5,
+          "w_fund": 0.5,
+          "oof_auc_sent": null,
+          "oof_auc_fund": null,
+          "oof_rows": 0,
+          "skill_threshold": null,
+          "decision": "fixed weighted soft-voting"
+        },
+        "metrics": {
+          "model_1_sentiment": {
+            "accuracy": 0.4,
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1_score": 0.4,
+            "auc": 0.3645833333333333,
+            "confusion_matrix": [
+              [
+                4,
+                4
+              ],
+              [
+                8,
+                4
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 8
+          },
+          "model_2_fundamental": {
+            "accuracy": 0.55,
+            "precision": 0.6153846153846154,
+            "recall": 0.6666666666666666,
+            "f1_score": 0.64,
+            "auc": 0.5625,
+            "confusion_matrix": [
+              [
+                3,
+                5
+              ],
+              [
+                4,
+                8
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 13
+          },
+          "model_3_fusion": {
+            "accuracy": 0.4,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1_score": 0.5,
+            "auc": 0.3020833333333333,
+            "confusion_matrix": [
+              [
+                2,
+                6
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 12
+          },
+          "weighted": {
+            "accuracy": 0.4,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1_score": 0.5,
+            "auc": 0.3020833333333333,
+            "confusion_matrix": [
+              [
+                2,
+                6
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 12
+          },
+          "skill_gated": {
+            "accuracy": 0.4,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1_score": 0.5,
+            "auc": 0.3020833333333333,
+            "confusion_matrix": [
+              [
+                2,
+                6
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 12
+          }
+        }
+      },
+      {
+        "fold": 4,
+        "train_rows": 84,
+        "test_rows": 20,
+        "test_start": "2026-09-01",
+        "test_end": "2026-09-29",
+        "fusion": {
+          "mode": "weighted",
+          "w_sent": 0.5,
+          "w_fund": 0.5,
+          "oof_auc_sent": null,
+          "oof_auc_fund": null,
+          "oof_rows": 0,
+          "skill_threshold": null,
+          "decision": "fixed weighted soft-voting"
+        },
+        "metrics": {
+          "model_1_sentiment": {
+            "accuracy": 0.35,
+            "precision": 0.38461538461538464,
+            "recall": 0.5,
+            "f1_score": 0.43478260869565216,
+            "auc": 0.33000000000000007,
+            "confusion_matrix": [
+              [
+                2,
+                8
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 13
+          },
+          "model_2_fundamental": {
+            "accuracy": 0.55,
+            "precision": 0.5454545454545454,
+            "recall": 0.6,
+            "f1_score": 0.5714285714285714,
+            "auc": 0.605,
+            "confusion_matrix": [
+              [
+                5,
+                5
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 11
+          },
+          "model_3_fusion": {
+            "accuracy": 0.45,
+            "precision": 0.45454545454545453,
+            "recall": 0.5,
+            "f1_score": 0.47619047619047616,
+            "auc": 0.42999999999999994,
+            "confusion_matrix": [
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 11
+          },
+          "weighted": {
+            "accuracy": 0.45,
+            "precision": 0.45454545454545453,
+            "recall": 0.5,
+            "f1_score": 0.47619047619047616,
+            "auc": 0.42999999999999994,
+            "confusion_matrix": [
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 11
+          },
+          "skill_gated": {
+            "accuracy": 0.45,
+            "precision": 0.45454545454545453,
+            "recall": 0.5,
+            "f1_score": 0.47619047619047616,
+            "auc": 0.42999999999999994,
+            "confusion_matrix": [
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 11
+          }
+        }
+      },
+      {
+        "fold": 5,
+        "train_rows": 104,
+        "test_rows": 20,
+        "test_start": "2026-09-30",
+        "test_end": "2026-10-27",
+        "fusion": {
+          "mode": "weighted",
+          "w_sent": 0.5,
+          "w_fund": 0.5,
+          "oof_auc_sent": null,
+          "oof_auc_fund": null,
+          "oof_rows": 0,
+          "skill_threshold": null,
+          "decision": "fixed weighted soft-voting"
+        },
+        "metrics": {
+          "model_1_sentiment": {
+            "accuracy": 0.55,
+            "precision": 0.5714285714285714,
+            "recall": 0.7272727272727273,
+            "f1_score": 0.64,
+            "auc": 0.5151515151515151,
+            "confusion_matrix": [
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                8
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 14
+          },
+          "model_2_fundamental": {
+            "accuracy": 0.5,
+            "precision": 0.6,
+            "recall": 0.2727272727272727,
+            "f1_score": 0.375,
+            "auc": 0.696969696969697,
+            "confusion_matrix": [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                3
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 5
+          },
+          "model_3_fusion": {
+            "accuracy": 0.55,
+            "precision": 0.6666666666666666,
+            "recall": 0.36363636363636365,
+            "f1_score": 0.47058823529411764,
+            "auc": 0.606060606060606,
+            "confusion_matrix": [
+              [
+                7,
+                2
+              ],
+              [
+                7,
+                4
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 6
+          },
+          "weighted": {
+            "accuracy": 0.55,
+            "precision": 0.6666666666666666,
+            "recall": 0.36363636363636365,
+            "f1_score": 0.47058823529411764,
+            "auc": 0.606060606060606,
+            "confusion_matrix": [
+              [
+                7,
+                2
+              ],
+              [
+                7,
+                4
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 6
+          },
+          "skill_gated": {
+            "accuracy": 0.55,
+            "precision": 0.6666666666666666,
+            "recall": 0.36363636363636365,
+            "f1_score": 0.47058823529411764,
+            "auc": 0.606060606060606,
+            "confusion_matrix": [
+              [
+                7,
+                2
+              ],
+              [
+                7,
+                4
+              ]
+            ],
+            "support": 20,
+            "predicted_up": 6
+          }
+        }
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-06-05",
+        "close": 307.3399963378906,
+        "p_sent": 0.6021966089466089,
+        "p_fund": 0.713648268398268,
+        "p_fusion": 0.6579224386724385,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-08",
+        "close": 301.5400085449219,
+        "p_sent": 0.8447301587301584,
+        "p_fund": 0.7159816017316014,
+        "p_fusion": 0.7803558802308799,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-09",
+        "close": 290.54998779296875,
+        "p_sent": 0.514382756132756,
+        "p_fund": 0.781003968253968,
+        "p_fusion": 0.647693362193362,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-10",
+        "close": 291.5799865722656,
+        "p_sent": 0.8007918470418468,
+        "p_fund": 0.7830277777777774,
+        "p_fusion": 0.7919098124098121,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-11",
+        "close": 295.6300048828125,
+        "p_sent": 0.6036966089466089,
+        "p_fund": 0.8275833333333328,
+        "p_fusion": 0.7156399711399708,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-12",
+        "close": 291.1300048828125,
+        "p_sent": 0.5482936507936508,
+        "p_fund": 0.8034444444444442,
+        "p_fusion": 0.6758690476190474,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-15",
+        "close": 296.4200134277344,
+        "p_sent": 0.3927777777777778,
+        "p_fund": 0.8545833333333328,
+        "p_fusion": 0.6236805555555553,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-16",
+        "close": 299.239990234375,
+        "p_sent": 0.42430555555555555,
+        "p_fund": 0.7600238095238093,
+        "p_fusion": 0.5921646825396825,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-17",
+        "close": 295.95001220703125,
+        "p_sent": 0.5720101010101009,
+        "p_fund": 0.7603174603174604,
+        "p_fusion": 0.6661637806637806,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-18",
+        "close": 298.010009765625,
+        "p_sent": 0.8397301587301584,
+        "p_fund": 0.6972380952380953,
+        "p_fusion": 0.7684841269841269,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-22",
+        "close": 297.010009765625,
+        "p_sent": 0.567819264069264,
+        "p_fund": 0.6975714285714286,
+        "p_fusion": 0.6326953463203463,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-23",
+        "close": 294.29998779296875,
+        "p_sent": 0.7827720057720058,
+        "p_fund": 0.7004404761904763,
+        "p_fusion": 0.7416062409812411,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-24",
+        "close": 293.0799865722656,
+        "p_sent": 0.24869841269841264,
+        "p_fund": 0.5944563492063492,
+        "p_fusion": 0.4215773809523809,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-06-25",
+        "close": 275.1499938964844,
+        "p_sent": 0.5845454545454545,
+        "p_fund": 0.5995674603174602,
+        "p_fusion": 0.5920564574314573,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-26",
+        "close": 283.7799987792969,
+        "p_sent": 0.8398968253968252,
+        "p_fund": 0.6010674603174602,
+        "p_fusion": 0.7204821428571426,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-29",
+        "close": 281.739990234375,
+        "p_sent": 0.8397301587301584,
+        "p_fund": 0.6010674603174602,
+        "p_fusion": 0.7203988095238093,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-06-30",
+        "close": 289.3599853515625,
+        "p_sent": 0.6858769841269841,
+        "p_fund": 0.5747301587301586,
+        "p_fusion": 0.6303035714285714,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-07-01",
+        "close": 294.3800048828125,
+        "p_sent": 0.6602561327561327,
+        "p_fund": 0.596797619047619,
+        "p_fusion": 0.6285268759018758,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-07-02",
+        "close": 308.6300048828125,
+        "p_sent": 0.8439087301587297,
+        "p_fund": 0.5743333333333331,
+        "p_fusion": 0.7091210317460315,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-07-06",
+        "close": 312.6600036621094,
+        "p_sent": 0.5785454545454546,
+        "p_fund": 0.45622619047619034,
+        "p_fusion": 0.5173858225108224,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-07",
+        "close": 310.6600036621094,
+        "p_sent": 0.5063449599935665,
+        "p_fund": 0.5368466518861256,
+        "p_fusion": 0.521595805939846,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-08",
+        "close": 313.3900146484375,
+        "p_sent": 0.6456920263259271,
+        "p_fund": 0.39788591671486406,
+        "p_fusion": 0.5217889715203956,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-09",
+        "close": 316.2200012207031,
+        "p_sent": 0.5915676915104158,
+        "p_fund": 0.40988591671486413,
+        "p_fusion": 0.5007268041126399,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-10",
+        "close": 315.32000732421875,
+        "p_sent": 0.3185312247092433,
+        "p_fund": 0.39788591671486406,
+        "p_fusion": 0.3582085707120537,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-07-13",
+        "close": 317.30999755859375,
+        "p_sent": 0.40776322288822286,
+        "p_fund": 0.4210525833815308,
+        "p_fusion": 0.41440790313487685,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-07-14",
+        "close": 314.8599853515625,
+        "p_sent": 0.5845074462001704,
+        "p_fund": 0.4059974455369192,
+        "p_fusion": 0.4952524458685448,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-15",
+        "close": 327.5,
+        "p_sent": 0.6241511872630292,
+        "p_fund": 0.4929414722704196,
+        "p_fusion": 0.5585463297667244,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-07-16",
+        "close": 333.260009765625,
+        "p_sent": 0.5852373190534955,
+        "p_fund": 0.4898550061050061,
+        "p_fusion": 0.5375461625792508,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-17",
+        "close": 333.739990234375,
+        "p_sent": 0.7456400978622335,
+        "p_fund": 0.48556929181929176,
+        "p_fusion": 0.6156046948407626,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-07-20",
+        "close": 326.5899963378906,
+        "p_sent": 0.5933717730497916,
+        "p_fund": 0.4128859167148641,
+        "p_fusion": 0.5031288448823279,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-21",
+        "close": 327.739990234375,
+        "p_sent": 0.7223387584637581,
+        "p_fund": 0.42405258338153073,
+        "p_fusion": 0.5731956709226445,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-07-22",
+        "close": 325.8900146484375,
+        "p_sent": 0.31262759402620083,
+        "p_fund": 0.37835813893708625,
+        "p_fusion": 0.34549286648164357,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-07-23",
+        "close": 321.6600036621094,
+        "p_sent": 0.3870003046489115,
+        "p_fund": 0.35046966775914146,
+        "p_fusion": 0.36873498620402645,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-07-24",
+        "close": 333.0199890136719,
+        "p_sent": 0.7005490630800223,
+        "p_fund": 0.3622163640453114,
+        "p_fusion": 0.5313827135626669,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-27",
+        "close": 336.9100036621094,
+        "p_sent": 0.47941884444245103,
+        "p_fund": 0.37847069304964037,
+        "p_fusion": 0.4289447687460457,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-07-28",
+        "close": 340.0799865722656,
+        "p_sent": 0.5347681675050094,
+        "p_fund": 0.37394688352583083,
+        "p_fusion": 0.45435752551542014,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-29",
+        "close": 338.19000244140625,
+        "p_sent": 0.46113353253213923,
+        "p_fund": 0.31605799463694206,
+        "p_fusion": 0.3885957635845406,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-07-30",
+        "close": 333.42999267578125,
+        "p_sent": 0.6381881868131866,
+        "p_fund": 0.2649909520304257,
+        "p_fusion": 0.45158956942180617,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-07-31",
+        "close": 308.9100036621094,
+        "p_sent": 0.40187866300366304,
+        "p_fund": 0.4325231449836713,
+        "p_fusion": 0.41720090399366716,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-08-03",
+        "close": 303.4200134277344,
+        "p_sent": 0.7841317155067152,
+        "p_fund": 0.4100281954887218,
+        "p_fusion": 0.5970799554977185,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-08-04",
+        "close": 309.3800048828125,
+        "p_sent": 0.635805286650124,
+        "p_fund": 0.4361192780874831,
+        "p_fusion": 0.5359622823688035,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-05",
+        "close": 311.0,
+        "p_sent": 0.47088354829170515,
+        "p_fund": 0.35879587926408435,
+        "p_fusion": 0.41483971377789475,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-08-06",
+        "close": 312.4100036621094,
+        "p_sent": 0.5214755682521043,
+        "p_fund": 0.2947689083849461,
+        "p_fusion": 0.40812223831852523,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-08-07",
+        "close": 313.3299865722656,
+        "p_sent": 0.7299995331465919,
+        "p_fund": 0.28846840333444107,
+        "p_fusion": 0.5092339682405165,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-10",
+        "close": 308.260009765625,
+        "p_sent": 0.8234665410306481,
+        "p_fund": 0.4347013582879843,
+        "p_fusion": 0.6290839496593161,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-08-11",
+        "close": 304.9100036621094,
+        "p_sent": 0.7435788982259569,
+        "p_fund": 0.45528093999659824,
+        "p_fusion": 0.5994299191112775,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-08-12",
+        "close": 302.25,
+        "p_sent": 0.4488914446287091,
+        "p_fund": 0.4937801693534126,
+        "p_fusion": 0.47133580699106087,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-13",
+        "close": 305.260009765625,
+        "p_sent": 0.41056343417178476,
+        "p_fund": 0.528309631593626,
+        "p_fusion": 0.46943653288270537,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-14",
+        "close": 305.92999267578125,
+        "p_sent": 0.5140469915500792,
+        "p_fund": 0.5605823588663532,
+        "p_fusion": 0.5373146752082162,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-17",
+        "close": 305.5899963378906,
+        "p_sent": 0.5038128349966834,
+        "p_fund": 0.5742490255330198,
+        "p_fusion": 0.5390309302648516,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-18",
+        "close": 310.0299987792969,
+        "p_sent": 0.4327771404061431,
+        "p_fund": 0.5220024942864887,
+        "p_fusion": 0.4773898173463159,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-19",
+        "close": 316.8299865722656,
+        "p_sent": 0.4555664476944123,
+        "p_fund": 0.5102256435142819,
+        "p_fusion": 0.48289604560434707,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-20",
+        "close": 311.29998779296875,
+        "p_sent": 0.46643511778319613,
+        "p_fund": 0.5284426226136139,
+        "p_fusion": 0.497438870198405,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-21",
+        "close": 309.3500061035156,
+        "p_sent": 0.385254259245957,
+        "p_fund": 0.6076933426538075,
+        "p_fusion": 0.49647380094988225,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-24",
+        "close": 310.3399963378906,
+        "p_sent": 0.4161326933118912,
+        "p_fund": 0.6872724818225052,
+        "p_fusion": 0.5517025875671981,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-08-25",
+        "close": 309.8999938964844,
+        "p_sent": 0.42192733616903405,
+        "p_fund": 0.6482521178798268,
+        "p_fusion": 0.5350897270244305,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-26",
+        "close": 313.45001220703125,
+        "p_sent": 0.4298044154127661,
+        "p_fund": 0.658766551158966,
+        "p_fusion": 0.544285483285866,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-27",
+        "close": 314.5799865722656,
+        "p_sent": 0.5038803248834126,
+        "p_fund": 0.6597189321113468,
+        "p_fusion": 0.5817996284973797,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-08-28",
+        "close": 319.70001220703125,
+        "p_sent": 0.4029159603280514,
+        "p_fund": 0.6152430191354339,
+        "p_fusion": 0.5090794897317427,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-08-31",
+        "close": 316.8500061035156,
+        "p_sent": 0.4745298285781862,
+        "p_fund": 0.5867975756899906,
+        "p_fusion": 0.5306637021340884,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-09-01",
+        "close": 325.1300048828125,
+        "p_sent": 0.7069695354244635,
+        "p_fund": 0.5827382961124354,
+        "p_fusion": 0.6448539157684494,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-02",
+        "close": 324.9599914550781,
+        "p_sent": 0.658749973532486,
+        "p_fund": 0.5827382961124354,
+        "p_fusion": 0.6207441348224607,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-03",
+        "close": 328.2099914550781,
+        "p_sent": 0.6537048440083193,
+        "p_fund": 0.5414847428701322,
+        "p_fusion": 0.5975947934392257,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-04",
+        "close": 319.9700012207031,
+        "p_sent": 0.5759793269001589,
+        "p_fund": 0.588469271531626,
+        "p_fusion": 0.5822242992158924,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-08",
+        "close": 316.2200012207031,
+        "p_sent": 0.5078864408454,
+        "p_fund": 0.5971038095696359,
+        "p_fusion": 0.552495125207518,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-09",
+        "close": 315.3399963378906,
+        "p_sent": 0.3651132936434881,
+        "p_fund": 0.6780638193311163,
+        "p_fusion": 0.5215885564873022,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-09-10",
+        "close": 326.57000732421875,
+        "p_sent": 0.36374965727985176,
+        "p_fund": 0.6246748040489435,
+        "p_fusion": 0.4942122306643976,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-09-11",
+        "close": 332.2699890136719,
+        "p_sent": 0.6350338118133368,
+        "p_fund": 0.5639530727858305,
+        "p_fusion": 0.5994934422995837,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-14",
+        "close": 333.0799865722656,
+        "p_sent": 0.7673455730553448,
+        "p_fund": 0.5539133902461478,
+        "p_fusion": 0.6606294816507463,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-15",
+        "close": 331.3399963378906,
+        "p_sent": 0.4327329887752871,
+        "p_fund": 0.5021176170838618,
+        "p_fusion": 0.46742530292957446,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-09-16",
+        "close": 332.4100036621094,
+        "p_sent": 0.6201673540099637,
+        "p_fund": 0.560617956613613,
+        "p_fusion": 0.5903926553117884,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-17",
+        "close": 337.0,
+        "p_sent": 0.46282774947593347,
+        "p_fund": 0.47210795308957854,
+        "p_fusion": 0.46746785128275603,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-09-18",
+        "close": 336.1300048828125,
+        "p_sent": 0.48360944955528157,
+        "p_fund": 0.42746326444488986,
+        "p_fusion": 0.4555363570000857,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-09-21",
+        "close": 338.9800109863281,
+        "p_sent": 0.7173256193699014,
+        "p_fund": 0.43383366431528975,
+        "p_fusion": 0.5755796418425956,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-22",
+        "close": 339.75,
+        "p_sent": 0.5431614580210057,
+        "p_fund": 0.3912952623932561,
+        "p_fusion": 0.4672283602071309,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-09-23",
+        "close": 337.0199890136719,
+        "p_sent": 0.5961415229441226,
+        "p_fund": 0.3510631835223388,
+        "p_fusion": 0.4736023532332307,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-09-24",
+        "close": 335.9200134277344,
+        "p_sent": 0.418071541162772,
+        "p_fund": 0.4033778541458329,
+        "p_fusion": 0.4107246976543024,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-09-25",
+        "close": 341.07000732421875,
+        "p_sent": 0.40148496107619186,
+        "p_fund": 0.4066698818392773,
+        "p_fusion": 0.4040774214577346,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-09-28",
+        "close": 338.3999938964844,
+        "p_sent": 0.7677046973448011,
+        "p_fund": 0.40988632393691143,
+        "p_fusion": 0.5887955106408562,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-09-29",
+        "close": 329.3999938964844,
+        "p_sent": 0.5007380315848766,
+        "p_fund": 0.4422133565620085,
+        "p_fusion": 0.4714756940734426,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-09-30",
+        "close": 333.0199890136719,
+        "p_sent": 0.6030437288312045,
+        "p_fund": 0.614739429472282,
+        "p_fusion": 0.6088915791517433,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-10-01",
+        "close": 330.32000732421875,
+        "p_sent": 0.5698853773814028,
+        "p_fund": 0.6226594956531737,
+        "p_fusion": 0.5962724365172882,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-10-02",
+        "close": 333.69000244140625,
+        "p_sent": 0.5500931531191042,
+        "p_fund": 0.580997929470541,
+        "p_fusion": 0.5655455412948226,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-10-05",
+        "close": 332.8900146484375,
+        "p_sent": 0.6703312720358235,
+        "p_fund": 0.5951468601641955,
+        "p_fusion": 0.6327390661000095,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-10-06",
+        "close": 333.6300048828125,
+        "p_sent": 0.49972663779059373,
+        "p_fund": 0.5767122151848266,
+        "p_fusion": 0.5382194264877102,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-10-07",
+        "close": 336.6700134277344,
+        "p_sent": 0.6206184107340958,
+        "p_fund": 0.49482562235790906,
+        "p_fusion": 0.5577220165460024,
+        "signal": "BUY"
+      },
+      {
+        "date": "2026-10-08",
+        "close": 340.4200134277344,
+        "p_sent": 0.4867169046984511,
+        "p_fund": 0.25451051506119854,
+        "p_fusion": 0.3706137098798248,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-09",
+        "close": 336.6400146484375,
+        "p_sent": 0.3986497569269369,
+        "p_fund": 0.4418423512716969,
+        "p_fusion": 0.4202460540993169,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-12",
+        "close": 340.9700012207031,
+        "p_sent": 0.41385717163125546,
+        "p_fund": 0.270529033579717,
+        "p_fusion": 0.34219310260548624,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-13",
+        "close": 341.2699890136719,
+        "p_sent": 0.5674432348926224,
+        "p_fund": 0.29463267503629964,
+        "p_fusion": 0.431037954964461,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-14",
+        "close": 342.9599914550781,
+        "p_sent": 0.6495339419820019,
+        "p_fund": 0.24711076652542058,
+        "p_fusion": 0.44832235425371125,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-15",
+        "close": 342.0,
+        "p_sent": 0.5299047454402317,
+        "p_fund": 0.29463267503629964,
+        "p_fusion": 0.41226871023826567,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-16",
+        "close": 343.4599914550781,
+        "p_sent": 0.6285406742596084,
+        "p_fund": 0.2734520363666904,
+        "p_fusion": 0.4509963553131494,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-10-19",
+        "close": 342.94000244140625,
+        "p_sent": 0.46429904531102983,
+        "p_fund": 0.3103239448775695,
+        "p_fusion": 0.38731149509429963,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-20",
+        "close": 339.5,
+        "p_sent": 0.5533015269130349,
+        "p_fund": 0.2885414051950298,
+        "p_fusion": 0.42092146605403236,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-21",
+        "close": 343.989990234375,
+        "p_sent": 0.6739861708006295,
+        "p_fund": 0.3178239448775695,
+        "p_fusion": 0.4959050578390995,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-10-22",
+        "close": 348.2200012207031,
+        "p_sent": 0.5629896432128692,
+        "p_fund": 0.20037593449675975,
+        "p_fusion": 0.38168278885481444,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-23",
+        "close": 347.7300109863281,
+        "p_sent": 0.47531376200361136,
+        "p_fund": 0.1966177645621192,
+        "p_fusion": 0.3359657632828653,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-26",
+        "close": 343.9100036621094,
+        "p_sent": 0.5912184723530192,
+        "p_fund": 0.29716922474390195,
+        "p_fusion": 0.44419384854846056,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-10-27",
+        "close": 347.1000061035156,
+        "p_sent": 0.5763399094427963,
+        "p_fund": 0.3114517644264416,
+        "p_fusion": 0.443895836934619,
+        "signal": "SELL"
+      }
+    ],
+    "model_1_sentiment": {
+      "cv_accuracy_mean": 0.49000000000000005,
+      "cv_accuracy_std": 0.09695359714832659,
+      "cv_accuracy_folds": [
+        0.55,
+        0.6,
+        0.4,
+        0.35,
+        0.55
+      ],
+      "cv_f1_score_mean": 0.5616231884057972,
+      "cv_f1_score_std": 0.11867752688493144,
+      "cv_f1_score_folds": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.4,
+        0.43478260869565216,
+        0.64
+      ],
+      "cv_f1_mean": 0.5616231884057972,
+      "cv_f1_std": 0.11867752688493144
+    },
+    "model_2_fundamental": {
+      "cv_accuracy_mean": 0.53,
+      "cv_accuracy_std": 0.024494897427831803,
+      "cv_accuracy_folds": [
+        0.55,
+        0.5,
+        0.55,
+        0.55,
+        0.5
+      ],
+      "cv_f1_score_mean": 0.4885500821018063,
+      "cv_f1_score_std": 0.19326237774143543,
+      "cv_f1_score_folds": [
+        0.6896551724137931,
+        0.16666666666666666,
+        0.64,
+        0.5714285714285714,
+        0.375
+      ],
+      "cv_f1_mean": 0.4885500821018063,
+      "cv_f1_std": 0.19326237774143543
+    },
+    "model_3_fusion": {
+      "cv_accuracy_mean": 0.5200000000000001,
+      "cv_accuracy_std": 0.08717797887081348,
+      "cv_accuracy_folds": [
+        0.55,
+        0.65,
+        0.4,
+        0.45,
+        0.55
+      ],
+      "cv_f1_score_mean": 0.5606201101130107,
+      "cv_f1_score_std": 0.09675207364978397,
+      "cv_f1_score_folds": [
+        0.6896551724137931,
+        0.6666666666666666,
+        0.5,
+        0.47619047619047616,
+        0.47058823529411764
+      ],
+      "cv_f1_mean": 0.5606201101130107,
+      "cv_f1_std": 0.09675207364978397
+    },
+    "weighted": {
+      "cv_accuracy_mean": 0.5200000000000001,
+      "cv_accuracy_std": 0.08717797887081348,
+      "cv_accuracy_folds": [
+        0.55,
+        0.65,
+        0.4,
+        0.45,
+        0.55
+      ],
+      "cv_f1_score_mean": 0.5606201101130107,
+      "cv_f1_score_std": 0.09675207364978397,
+      "cv_f1_score_folds": [
+        0.6896551724137931,
+        0.6666666666666666,
+        0.5,
+        0.47619047619047616,
+        0.47058823529411764
+      ],
+      "cv_f1_mean": 0.5606201101130107,
+      "cv_f1_std": 0.09675207364978397
+    },
+    "skill_gated": {
+      "cv_accuracy_mean": 0.5200000000000001,
+      "cv_accuracy_std": 0.08717797887081348,
+      "cv_accuracy_folds": [
+        0.55,
+        0.65,
+        0.4,
+        0.45,
+        0.55
+      ],
+      "cv_f1_score_mean": 0.5606201101130107,
+      "cv_f1_score_std": 0.09675207364978397,
+      "cv_f1_score_folds": [
+        0.6896551724137931,
+        0.6666666666666666,
+        0.5,
+        0.47619047619047616,
+        0.47058823529411764
+      ],
+      "cv_f1_mean": 0.5606201101130107,
+      "cv_f1_std": 0.09675207364978397
+    }
+  },
+  "latest": {
+    "date": "2026-10-28",
+    "current_price": 345.0299987792969,
+    "p_sent": 0.5013666738811174,
+    "p_fund": 0.6397320026950892,
+    "p_fusion": 0.5705493382881033,
+    "signal": "BUY",
+    "confidence": 0.5705493382881033,
+    "fusion": {
+      "mode": "weighted",
+      "w_sent": 0.5,
+      "w_fund": 0.5,
+      "oof_auc_sent": null,
+      "oof_auc_fund": null,
+      "oof_rows": 0,
+      "skill_threshold": null,
+      "decision": "fixed weighted soft-voting"
+    },
+    "scores": {
+      "sentiment_score": 49.405606504296884,
+      "fundamental_score": 70.45,
+      "raw_sentiment": -0.011887869914062321,
+      "weights": {
+        "w_sent": 0.5,
+        "w_fund": 0.5
+      }
+    },
+    "fundamentals_table": {
+      "pe_ratio": 42.701732522190206,
+      "roe": 1.108221726190476,
+      "debt_to_equity": 0.7844494047619047,
+      "profit_margin": 0.2722520266503377,
+      "rsi_14": 57.84932796362167,
+      "sma_20": 340.66700286865233,
+      "sma_50": 331.75660034179685
+    },
+    "recent_headlines": [
+      {
+        "title": "KPN nominates Mayte Oosterveld and Natasja Laheij to Supervisory Board",
+        "label": "neutral",
+        "confidence": 0.9012135863304138,
+        "published_utc": "2026-10-28T07:00:00Z",
+        "source": "Finnhub/Yahoo"
+      },
+      {
+        "title": "Steve Jobs Thought They Were \u2018Ergonomically Terrible,\u2019 but Apple Is Reportedly Betting You\u2019ll Pay a Premium for the Touchscreen MacBook Pro",
+        "label": "neutral",
+        "confidence": 0.7098274230957031,
+        "published_utc": "2026-10-28T04:30:36Z",
+        "source": "Finnhub/Yahoo"
+      },
+      {
+        "title": "Kevin O'Leary Warns Investors Could Get 'Slaughtered' by Ignoring Diversification, Shares His 5% Stock and 20% Sector Rule",
+        "label": "negative",
+        "confidence": 0.8770802617073059,
+        "published_utc": "2026-10-28T04:06:22Z",
+        "source": "Finnhub/Benzinga"
+      },
+      {
+        "title": "Apple Is Breaking Away From Big Tech in a Way Wall Street Has Rarely Seen: \u2018Unprecedented\u2019",
+        "label": "neutral",
+        "confidence": 0.7430189251899719,
+        "published_utc": "2026-10-28T02:46:31Z",
+        "source": "Finnhub/Benzinga"
+      },
+      {
+        "title": "Anthropic Held More Cash Than Nvidia and Apple Combined Ahead of IPO",
+        "label": "neutral",
+        "confidence": 0.7355351448059082,
+        "published_utc": "2026-10-28T00:39:58Z",
+        "source": "Finnhub/Yahoo"
+      },
+      {
+        "title": "Best Buy keeps a key customer perk Target dropped",
+        "label": "neutral",
+        "confidence": 0.6833548545837402,
+        "published_utc": "2026-10-27T23:17:00Z",
+        "source": "Finnhub/Yahoo"
+      },
+      {
+        "title": "Warren Buffett's Successor, Greg Abel, Has $114.4 Billion Invested in These 3 Tech Stocks. None Is a Pure-Play Artificial Intelligence (AI) Company.",
+        "label": "neutral",
+        "confidence": 0.952086329460144,
+        "published_utc": "2026-10-27T20:35:00Z",
+        "source": "Finnhub/Yahoo"
+      },
+      {
+        "title": "Goldman Sachs Sees Investors De-Risking From AI Stocks. At 63, She Finds the Same Crowded Trade Inside Her $900,000 401(k)",
+        "label": "neutral",
+        "confidence": 0.9032787680625916,
+        "published_utc": "2026-10-27T20:33:26Z",
+        "source": "Finnhub/Yahoo"
+      },
+      {
+        "title": "First Wall Street checks show iPhone Duo demand holding despite early display issues",
+        "label": "positive",
+        "confidence": 0.8512804508209229,
+        "published_utc": "2026-10-26T22:45:07Z",
+        "source": "Finnhub/CNBC"
+      },
+      {
+        "title": "S&P 500, Nasdaq, Dow Begin Week Higher As Anthropic IPO Filing Rekindles AI Enthusiasm \u2014 MSFT, AAPL, CART, VZ In Focus",
+        "label": "positive",
+        "confidence": 0.4866112172603607,
+        "published_utc": "2026-10-26T22:35:16Z",
+        "source": "Finnhub/Yahoo"
+      }
+    ]
+  },
+  "label_balance": {
+    "up": 68,
+    "down": 56,
+    "up_share": 0.5483870967741935
+  }
+}

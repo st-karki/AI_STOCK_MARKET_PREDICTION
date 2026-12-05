@@ -1,0 +1,2370 @@
+{
+  "ticker": "AAPL",
+  "window": {
+    "start": "2026-02-17",
+    "end": "2026-10-23"
+  },
+  "fetched_at": "2026-10-26T13:26:33.243891+00:00",
+  "sources": {
+    "finnhub": 245,
+    "newsapi": 99,
+    "yfinance": 0,
+    "synthetic": 0,
+    "cached_previous": 226,
+    "total_in_window": 336
+  },
+  "items": [
+    {
+      "title": "What's Going On With Intel Stock Monday?",
+      "published_utc": "2026-10-19T05:55:57Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=716b6710f57bbee66b7be3e2a986eda78751fd959ad07c62538766691728e0e7",
+      "is_synthetic": false
+    },
+    {
+      "title": "Analyzing Apple In Comparison To Competitors In Technology Hardware, Storage &amp; Peripherals Industry",
+      "published_utc": "2026-10-19T05:58:59Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=c29d2342713f7d48d06c08a89ce05edbd2cfc78d116ffbae5a6547bee6b19494",
+      "is_synthetic": false
+    },
+    {
+      "title": "The Pre-Market Rundown: October 19, 2026",
+      "published_utc": "2026-10-19T06:53:50Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=89cbbb187773faf572edbf86cb9853a4d62fc42510264c2532350201a820c16a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Nasdaq futures gain as investors buy the dip in the AI trade",
+      "published_utc": "2026-10-19T06:59:53Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=d640cab241e9d7bd98137659be816ec27b509863a4a88307846de6b21c8ded66",
+      "is_synthetic": false
+    },
+    {
+      "title": "UK regulator set to push Apple to open iPhone payment technology \u2013 report",
+      "published_utc": "2026-10-19T08:13:45Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=97c8f6aabf002d4a77bbfecc42fb9df15f623f8782804bcb353bd734c684cdc0",
+      "is_synthetic": false
+    },
+    {
+      "title": "QQQ Pulled In $1.66 Billion. The Same Index Trades Under a Cheaper Ticker.",
+      "published_utc": "2026-10-19T08:45:56Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=906fc32f2a7f70b360ec244c06b372a2e87dbed09b662f4329287b9bf5dd6d82",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple (NASDAQ:AAPL) Sets Up for Breakout With Perfect Technical Rating and Tight Base",
+      "published_utc": "2026-10-19T09:20:35Z",
+      "source": "Finnhub/ChartMill",
+      "url": "https://finnhub.io/api/news?id=f8c91624c7dd2b2a73c4d464d996cb0f8e46e9ca1a1903634eccf3203b2c4043",
+      "is_synthetic": false
+    },
+    {
+      "title": "Germany Digital Health Market Size, Share, Trends, and Forecast, 2026-2033 | DiGA Reimbursement, AI, mHealth, and Telehealth Unlock Growth Opportunities",
+      "published_utc": "2026-10-19T10:28:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e0341d38289e9a930b339d075277caabefdb854e6bd351307e13d37f48eed197",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla\u2019s rocket-thrusted Roadster hints at a SpaceX merger",
+      "published_utc": "2026-10-19T11:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=afd13c2733ef4bcefa771363148be94519665f1680628c2f05295d50d9b68592",
+      "is_synthetic": false
+    },
+    {
+      "title": "Putin\u2019s Proposed Trump-Xi Summit In China Could Hurt US Stocks Long Term; Meta And Tesla Earnings Ahead",
+      "published_utc": "2026-10-19T11:31:43Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=0e29d4e79ba8323f8fc62577bea896764d66288be05e5202a4a0eaa424e7a797",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple iPhone Duo Has 82-Day Lead Time: Analyst Names Tech Giant 'Eventual' AI Winner",
+      "published_utc": "2026-10-19T12:07:41Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=20d7da75ac51a8db0f94be7f1dce5273cbdaa02eaba40c772ceed4895123d8d1",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Is Apple (AAPL) Telling The Market With Its Biggest Smart Home Push?",
+      "published_utc": "2026-10-19T12:11:18Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c7ae8a9d76c79f7ddcbe40e4e822c6a1e8da0d004c641b0dd000f7ce950c8480",
+      "is_synthetic": false
+    },
+    {
+      "title": "Analyst says iPhone 18 demand weakness is \"intensifying\"",
+      "published_utc": "2026-10-19T12:25:48Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b9d16fbc4d5a6e72e6623e436bdf252ca8f13e1e0e71948d8abcbe5629cf5cf3",
+      "is_synthetic": false
+    },
+    {
+      "title": "NYSE Introduces Extended Trading Hours for NYSE American Options",
+      "published_utc": "2026-10-19T12:30:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=9ad2b4ed580b28b956dce9c81d92e90e4e96eb2e43410274285a0067126863f2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple SVP Marketing Greg Joswiak, On Social Media, Hints At New Product Announcement Next Week",
+      "published_utc": "2026-10-19T12:40:25Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=99798105a6ac15dc2b800e8ef3dc28bdf2d365a51040cc3087b5e7af2e5de2f5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Stock Escaped the AI Downturn. Now It Faces a 27% Plunge, Says Analyst.",
+      "published_utc": "2026-10-19T12:42:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=bdbbea08914f2d80eb35c65f503f1da6ef5afff7a2ad77bb71437cef38b9736e",
+      "is_synthetic": false
+    },
+    {
+      "title": "'Apple Announces Oct. 28 Event for Touch-Screen MacBook Pro' - Bloomberg",
+      "published_utc": "2026-10-19T12:49:59Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=b9e62ee9a00f9c8033d30375040951fe7ae45f72aa529e3eb3c6bb919d12459a",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Has The Market Missed In Netflix Stock's Drop?",
+      "published_utc": "2026-10-19T12:55:59Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=19530acf3c2902edc81a411eb1393429ac84201decf27f071abcf4eae6c674fb",
+      "is_synthetic": false
+    },
+    {
+      "title": "Wildfire and Badge Partner to Bring Personalized Merchant Offers and Rewards to Mobile Wallets",
+      "published_utc": "2026-10-19T13:01:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=62054144b77646c9bede0a5fbcc1266127889a4005bf2a16d87b91d78d7a50d4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple extends iPhone Duo delivery, disappointing eager customers",
+      "published_utc": "2026-10-19T13:03:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=76449f21ae47970a7251e911083af8bbbecb39a36a54763bf62c1660deda0ede",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Has Outperformed the S&P 500, but is AAPL\u2019s 35x Valuation Getting Ahead of its Growth?",
+      "published_utc": "2026-10-19T13:33:12Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=175d24ebf27bed9d8eaaa5d4e8551aed15c392a0382ff25d6a2cb9347863ea94",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple stock staged a rally to $5T \"that no one liked\": Melius",
+      "published_utc": "2026-10-19T13:51:17Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=30a8874f6384ffb5dd91ee9718488e0a087d9676074e38e09429aff70c85d7f8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple stock is at a record high \u2014 but is it warranted given slowing iPhone 18 demand?",
+      "published_utc": "2026-10-19T14:34:20Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=671f3bf06f08feac4493d21e4e2aa6a91042bb0900155da4a005597958f1d8ba",
+      "is_synthetic": false
+    },
+    {
+      "title": "If Apple Cuts iPhone Units in 2027, This Stock Could Be a Big Loser",
+      "published_utc": "2026-10-19T15:05:15Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=43de9d73dcb467fee9a24308fcd1f786c485db5c419dc6d5eaf181b2c4dfe604",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple stays quiet on walk-in iPhone Duo stock as supply tightens",
+      "published_utc": "2026-10-19T15:29:05Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=4a26cb1cc9f19431ad713db0d6cdad8ad684dd7247dcd02fbe3c6c42cebe6c19",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple\u2019s iPhone Duo Sold Out In Minutes. The Last Time Apple Reinvented The Phone, One Apple Supplier\u2019s Stock Soared About 1,200% In A Decade",
+      "published_utc": "2026-10-19T15:49:32Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=be543a17be5106ef8b558cbca354f40a162ea4d5229232db1805928a920295e3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple announces another event \u2013 with a whole new kind of MacBook expected",
+      "published_utc": "2026-10-19T16:19:20Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=6dfe0600d35ccac68dafd0a74e3b97555e30d8902c43daa35a684cf195e14a2a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Nine Public Companies Object to OKX-ICE Tokenized Stock Plans",
+      "published_utc": "2026-10-19T16:29:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=955434f5e6e47215b21ab196357894dc9fea2253d4f3842136ca8b609a2650f0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Deep Hardware-Software Integration Drives Apple\u2019s (AAPL) Underappreciated AI Advantage",
+      "published_utc": "2026-10-19T16:31:10Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=6603e72ba1b0c4cfc0db5a8cdd77edbbc14ddb2f184f66a7d93195b9ae996704",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Announces Oct. 28 Event for Touch-Screen MacBook Pro",
+      "published_utc": "2026-10-19T16:33:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=44dbe180f27b5f24addf0ef04591778e23a073145e1f611375f1a9b7a7105a55",
+      "is_synthetic": false
+    },
+    {
+      "title": "Samsung is making an unexpected move against Apple",
+      "published_utc": "2026-10-19T16:47:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ecb7c2f0b0a7c98c24458d1a1cf080551eea20cc42535e12176a3c21576a56bb",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Stock Holds Strong Amid Healthy iPhone Duo Preorders",
+      "published_utc": "2026-10-19T16:49:45Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=53d96b99202235fd653bfa19301c852941b2056b69abc7ad0c27eb8edfb2fad5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Confirms October 28 \u2018Pro And Tell\u2019 Event \u2014 First Touchscreen MacBook Pro Expected",
+      "published_utc": "2026-10-19T17:43:20Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=522773942a919b923a94eb66756e848a851f89569c35a3e3afdb53e4bc65736e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Mag 7 Pull Dow Back to Breakeven Line",
+      "published_utc": "2026-10-19T17:48:49Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4b3795852bcfc5e18255fceff8619cb04cde136310b2dd1219a6d93cc477c373",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Already Developing Higher-End HomeView",
+      "published_utc": "2026-10-19T18:11:19Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=93151bbdd963709760dcf63b5152a707492015e6ccdcd16e1902beb224c069a4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Want to live off dividends in retirement? Here\u2019s how much you\u2019d need to invest \u2014 and 5 strategies to generate income",
+      "published_utc": "2026-10-19T18:40:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f3053df93a24267af425acc0ce965f38bf52dd19434dea4410adcebb468aa3ff",
+      "is_synthetic": false
+    },
+    {
+      "title": "This High-Yielding Dividend Stock Has Soared Past the \"Magnificent Seven\" in 2026",
+      "published_utc": "2026-10-19T19:10:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=9c0b7d5f7a42a4079aea07e4a9ffd3aa84ed9ab9a9d726a383b08cb6eec22c99",
+      "is_synthetic": false
+    },
+    {
+      "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+      "published_utc": "2026-10-19T19:46:54Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=3de7006c404a02abe84ed0a390bbfeb500e86b524026545c03a4ca76a719f421",
+      "is_synthetic": false
+    },
+    {
+      "title": "GPIX Out-Yielded JEPI and Returned 17.37% to Its 9.33%. JEPI Is Still 9.5 Times Bigger",
+      "published_utc": "2026-10-19T22:03:37Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=474d8c1a04257bccad1db173261e20deb67dc3db0abecc7bc43f02656bded33a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Dividend Aristocrats or Quality Factor: Which ETF Fits Retirement?",
+      "published_utc": "2026-10-19T22:33:06Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c4d41b8006dc876987869d4d324eadfd34a584e792db6cc616669398562b59b7",
+      "is_synthetic": false
+    },
+    {
+      "title": "Nasdaq 100 Sees Best Day In Nearly A Month As AI Rout Cools \u2014 AMZN, BE, CRWV, AAPL, PLTR In Focus",
+      "published_utc": "2026-10-19T23:00:23Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b2c49c35a756adb72db9233d431d447e8200033fa768a6a031f1d0857617d958",
+      "is_synthetic": false
+    },
+    {
+      "title": "Jim Cramer\u2019s 4-word Apple rule could save you real money",
+      "published_utc": "2026-10-19T23:17:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=8af1f349627621ce5897627495d007a201ae041dee9421ff43b45be9a3f038a0",
+      "is_synthetic": false
+    },
+    {
+      "title": "\u2018Obviously This Is a Finger\u2019: Apple\u2019s \u2018Pro and Tell\u2019 Teaser Has Everyone Talking \u2014 MacBook Pro Buzz Intensifies",
+      "published_utc": "2026-10-19T23:17:23Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=09d87800dd376e9687095f4c07fb224ed82ddddb9f89bbfaa7461c36b24da92b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Meet the Dividend King Stock That Yields More Than Quintuple the Nasdaq-100. Here's Why It's a Buy in October.",
+      "published_utc": "2026-10-19T23:50:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=3662b0b01932967bf839eb4e4d7f7803679863dfb0f752a99292f079a773a980",
+      "is_synthetic": false
+    },
+    {
+      "title": "Robot Wars \u2013 How China Has the Robotics Industry in Its Grip",
+      "published_utc": "2026-10-20T00:41:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=41724bb84af09d9cea19cdbbd4d08b92bcd0b2aaf3e28f6c099dc9c83b772282",
+      "is_synthetic": false
+    },
+    {
+      "title": "Poland\u2019s Competition Office Orders Apple To Change App Tracking Transparency Policy With Neutral Consent Notices, Fair Terms For Polish Developers And Liaison Officer Within Two Months Of Final Decision",
+      "published_utc": "2026-10-20T04:44:23Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=c0f33b8122bacd06676855df73dd416a43f7cad3f6d0038bd7a207d7c77b202d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Loop Capital Downgrades Apple to Hold, Lowers Price Target to $330",
+      "published_utc": "2026-10-20T05:48:22Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=1641d43fb38071c83b49c343aa01ae888e303d8f8be85ecc884fbb0d7a532673",
+      "is_synthetic": false
+    },
+    {
+      "title": "Comparing Apple With Industry Competitors In Technology Hardware, Storage &amp; Peripherals Industry",
+      "published_utc": "2026-10-20T05:59:03Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=6277f3bc327dea1234c22874971a45cb3ba707efe8f509180c885a808e47fd66",
+      "is_synthetic": false
+    },
+    {
+      "title": "UK CMA Outlines Proposals To Unlock Contactless Technology On Apple iPhone; Apple\u2019s Fees And Rules Are Blocking UJ Fintechs And Other Businesses From Innovating And Growing",
+      "published_utc": "2026-10-20T06:06:25Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=96565995ad151e971523de97e66bb0d8d630377143b5effa0c20549c16781296",
+      "is_synthetic": false
+    },
+    {
+      "title": "Zuckerberg spent years building on Apple\u2019s terms. His $100 billion-plus AI bet is about owning everything",
+      "published_utc": "2026-10-20T07:30:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1fba0f96d47eb8530ba1a51b2c071989a4541a495ba3aea633b9b1435453d610",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple adds U.S. titanium supplier for iPhone Duo as supply stays tight",
+      "published_utc": "2026-10-20T08:00:02Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=072f3f65eddc332a9842df12edc048dad002edcf4a8ed178b7ad04010ce95789",
+      "is_synthetic": false
+    },
+    {
+      "title": "This Apple Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Tuesday",
+      "published_utc": "2026-10-20T08:22:04Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=9df19a92ed5225c2d2520bf1aebe36be86c2affd9111f135926648a2fcf3b683",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple expands U.S. manufacturing footprint with new iPhone suppliers",
+      "published_utc": "2026-10-20T08:27:40Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=720c3871a42530fdabfc245a5711bb85832aa05b58239dec94672bf2a024dec9",
+      "is_synthetic": false
+    },
+    {
+      "title": "Nothing\u2019s brand chief is fed up of \u2018boring and generic\u2019 smartphone ads\u2014he shares his marketing strategy for taking on Samsung and Apple",
+      "published_utc": "2026-10-20T08:49:12Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=79db74502ce6ba90da2c05c0e0d055dbc534875a0124af1be0ec72fd3a277c92",
+      "is_synthetic": false
+    },
+    {
+      "title": "Occidental Petroleum To Rally Over 18%? Here Are 10 Top Analyst Forecasts For Tuesday",
+      "published_utc": "2026-10-20T08:52:24Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=99d063196428f6c2f2e3856ac7cfac93d97b89dca2d195b9c5166b4d06a1c3b0",
+      "is_synthetic": false
+    },
+    {
+      "title": "How options traders can go long on Apple for less",
+      "published_utc": "2026-10-20T09:41:38Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=d60b86cb9448ad9ee5e30732476583e941e75a9b0c6006131965de57976b5599",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple shares aren't cheap. Here's how to get long for less",
+      "published_utc": "2026-10-20T09:43:53Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=96f5f3b2b5bc58c269e1fbae19b569debe67659b01b1780d7d84023bc25f6f12",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Stock in Focus as iPhone Duo Launch, U.S. Expansion and Earnings Loom",
+      "published_utc": "2026-10-20T09:49:40Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=d1a68c82407618bbd67a2816e80a36ef1d441814da813d6cf86db902412fba31",
+      "is_synthetic": false
+    },
+    {
+      "title": "Cramer\u2019s Stop Trading: Apple",
+      "published_utc": "2026-10-20T10:00:36Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=5d7eb1e47d6e21387f85d228315a76920dcb6bfbbc9a6f010eaa748b5586c9d3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Pay rivals to be allowed on iPhones under crackdown",
+      "published_utc": "2026-10-20T10:17:13Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=9bdf93158ad25a4f6139b4cfe5701f9c920ff9ca90ea3776e74c57f09fcfd662",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Could Derail Dell Stock?",
+      "published_utc": "2026-10-20T11:02:19Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=05582c5bfdd95b066de2f09083b85c49f874ad6c59ff45e9b5378f6e29bf6e27",
+      "is_synthetic": false
+    },
+    {
+      "title": "When Beating Estimates Isn't Enough Anymore",
+      "published_utc": "2026-10-20T11:29:41Z",
+      "source": "Finnhub/SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=9cc43e0fa0af64573e8570f747ec5e7b408ef6b7306bd2fc52af6388fc8dd469",
+      "is_synthetic": false
+    },
+    {
+      "title": "'A Surprisingly Large Amount Of Your Investment Is Divided Across Just 7 Companies' \u2014 Former Investment Banker Says She's Changing How She Invests",
+      "published_utc": "2026-10-20T11:39:56Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=cab4f4e636236cfbfdaa44faeb51b0587223804022dda1bffdc4499b240a0cc5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Michael Burry Sees a 2000-Style Rotation Out of the Market's Winners",
+      "published_utc": "2026-10-20T11:45:26Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=9816a337539e91246653d279418c78070a6d2da9291aee91cba35942342af5ac",
+      "is_synthetic": false
+    },
+    {
+      "title": "Which Stocks Are Paying For $4.33 Gas?",
+      "published_utc": "2026-10-20T11:49:22Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4c294c2186f68de6d35c76536ee6b21b4d81b3621db570d25c5ea79d0970fcb6",
+      "is_synthetic": false
+    },
+    {
+      "title": "Loop Capital downgrades Apple, sees no recovery of cut iPhone shipments",
+      "published_utc": "2026-10-20T11:53:05Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=336930b423aca9a37d14b785f3848a917323a33e16dca6c909c614433ea964b2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Here Are Tuesday\u2019s Top Wall Street Analyst Research Calls: Akamai Technolgies, Apple, Blackrock, Ford Motor, Healthcare Realty Trust, Noble, Sunoco LP, Venture Global, Western Midstream Partners, Zoetis, and More",
+      "published_utc": "2026-10-20T11:57:53Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2cc7648c72c62fa7256c9fbc3b0d5751d2543999f3305473540e1577e4f158c0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple announces new American Manufacturing Program partners for iPhone Duo and iPhone 18 Pro",
+      "published_utc": "2026-10-20T12:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=fd52c05b4942f8c3d34b20a3a4fb122c58ac4df94f5bf517d6d28478f35323f7",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple vs. ASML: Which Tech Stock Is a Better Buy in 2026?",
+      "published_utc": "2026-10-20T12:00:01Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=fbc85a70aebb4549f22f8c830881dc7ff6d9e4916c01327b354afe1c8e058ef7",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple adds American suppliers: Here's what you need to know",
+      "published_utc": "2026-10-20T12:02:48Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=ff5a2a6362001463b912bdff0dcb33a22ff1caff3ad90c00736ffb93b5e3e06b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Now Trades at Twice Nvidia\u2019s Forward P/E",
+      "published_utc": "2026-10-20T12:07:40Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c1ebb091c1ad4afd2705ebe85bd0c17ab352066f3d8c205d5259df4d4001cb60",
+      "is_synthetic": false
+    },
+    {
+      "title": "408x Oversubscribed AI IPO Crashes 32%\u2014Democratic Sweep Prospects Trigger Selling in Data Center Stocks",
+      "published_utc": "2026-10-20T12:21:11Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=ae0c675183ba8565cd0e7f7aebcba9ab485f07a9166b359cbfdc01a377c7ead4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Qualcomm Plans Global Layoffs Starting November",
+      "published_utc": "2026-10-20T12:27:54Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=cc3ab468aa7e41cbc169e2b133015782c4d70bc0d64e4cc655f48ab6319bc23b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Latest News In Cloud AI - Advancing Security With Virtual Patching Against AI Threats",
+      "published_utc": "2026-10-20T12:37:28Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a3003fd1fc210b97fe430738953e49aee2de202c5cc6d841e9e4ba3f4cf917f4",
+      "is_synthetic": false
+    },
+    {
+      "title": "AAPL Stock Downgraded As iPhone Shipment Concerns Mount \u2014 Analysts Flag Sales Growth Slowing",
+      "published_utc": "2026-10-20T12:38:14Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=39ee21b69b008a2a3649595c9409b850919568246badf1b6c3ff98ea510e0bfd",
+      "is_synthetic": false
+    },
+    {
+      "title": "Firefly Raises $20M Series A to Build a New Standard for Safety",
+      "published_utc": "2026-10-20T13:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=6b9473593195508184cf6f780f90e516420e0d56c7e75079e235b8a0159dd571",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Schedules Launch Event For New Pro Macs Under Leadership Of John Ternus",
+      "published_utc": "2026-10-20T13:09:36Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=cd7b2faa60af4ed849b3083a42831afee17c5d3009829a9c11356449ace14d77",
+      "is_synthetic": false
+    },
+    {
+      "title": "Parks Associates: 37% of Recent Home Security System Buyers are Renters as Apple Enters The Smart Home Market",
+      "published_utc": "2026-10-20T13:12:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1b1cc389852f74369297d552caf707ead5f3e6285d4026ec875aade83fb7f15b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Netflix has hit a wall \u2014 and Wall Street wants to know what's next",
+      "published_utc": "2026-10-20T13:17:04Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=645886495a379b5329cab71a6b2cad426924d4b09e5385095df107e0711b9f96",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple downgraded, Akamai upgraded: Wall Street's top analyst calls",
+      "published_utc": "2026-10-20T13:35:15Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4bfb8d37828d880b69512fa556a6e88025420ce344389cf75c07778d1668b3de",
+      "is_synthetic": false
+    },
+    {
+      "title": "Sandisk Stock: The Market Is Panicking - I'm Not Selling",
+      "published_utc": "2026-10-20T13:35:18Z",
+      "source": "Finnhub/SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=32ab23df70c6279dfe011ce12e20da18d803448182313256b6801ecfdcb9087a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Stock Downgraded As Analysts Turn Cautious On iPhone Maker",
+      "published_utc": "2026-10-20T13:48:10Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=92fa7bb756a7aea8ad47dc20ff241b30723421dee46c3cdd1e862a167dd43f2b",
+      "is_synthetic": false
+    },
+    {
+      "title": "CII: Strong Recent Performance, But AI Exposure Could Trigger Losses",
+      "published_utc": "2026-10-20T13:53:43Z",
+      "source": "Finnhub/SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=42860f4227d9d09fbf7723d6a9cf279bfc70b2d318719ca1043a2799de1b8bf1",
+      "is_synthetic": false
+    },
+    {
+      "title": "Chips Are Selling Off and Apple Just Hit a New High. What Splits the AI Trade",
+      "published_utc": "2026-10-20T14:00:19Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=be337a3761b6250b037e04979d7eae9dc8869c17eb85aa9ca7eb8c55288c2244",
+      "is_synthetic": false
+    },
+    {
+      "title": "MoffettNathanson Maintains Neutral on Apple, Lowers Price Target to $283",
+      "published_utc": "2026-10-20T14:01:16Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=0f946b1762669ed1650dcd7f6cf68ac045a0b34309f6556f78c029af4b5175d3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Stock Is the Best Performer in the Mag 7. An Analyst Downgrade Signals It\u2019s Time to Pump the Brakes.",
+      "published_utc": "2026-10-20T14:23:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=629024c0ad4c3d5ad399d0a02bbf58b7a13a9055f3960ca69882fa43fca7e570",
+      "is_synthetic": false
+    },
+    {
+      "title": "Laurene Powell Jobs\u2019 $250 Million Skydance Stock Buy Is Already Underwater",
+      "published_utc": "2026-10-20T14:30:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=770e69d88fd7de6d3e56aeda06a5c37a203e198b7acf90093ed0255e3013690d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Mark Zuckerberg once trashed Apple. Now he\u2019s thanking its new CEO \u2014 and had to do it on Elon Musk\u2019s X, not Threads",
+      "published_utc": "2026-10-20T15:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b88918e723a1b66a3500e3d72ec5b4742c19f7e6d66a9d373ca7eebc9d7cae3d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Should You Buy Apple Stock Now or Wait for a Dip?",
+      "published_utc": "2026-10-20T15:19:01Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=d900116cb4f7aa1c70fb3b960f3e6b2e95c1c557cc1fa75f77385a8693392631",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Today: Dow Wavers As Oil Prices Surge; Netflix, SpaceX Mixed Ahead Of Earnings (Live Coverage)",
+      "published_utc": "2026-10-20T15:45:52Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=330472cc71f8433d714365f94ca2fbe69ef31315a465c9f13558b35669b289c2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Expected to Report Fiscal Q4 Results In Line With Consensus, UBS Says",
+      "published_utc": "2026-10-20T15:47:21Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2fd190cb41e9b23b7c5bddb09066f0e231afb6a44a99b0b2248cae60bd5e44a6",
+      "is_synthetic": false
+    },
+    {
+      "title": "Berkshire Hathaway Stock Nears a Record. It\u2019s the Ultimate Anti-AI Play.",
+      "published_utc": "2026-10-20T16:51:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0448fadd57d0cdeecf8ebb5b102b4e069f292e7368d92bf165691dcbe1d2edeb",
+      "is_synthetic": false
+    },
+    {
+      "title": "Sector Update: Tech Stocks Mixed Tuesday Afternoon",
+      "published_utc": "2026-10-20T17:28:06Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4e846b78f324a0a73c93fbf1504222b451a76e4c746d0647043d719e7ccb2317",
+      "is_synthetic": false
+    },
+    {
+      "title": "Most Active S&P 500 Stocks in Today's Session",
+      "published_utc": "2026-10-20T18:05:58Z",
+      "source": "Finnhub/ChartMill",
+      "url": "https://finnhub.io/api/news?id=7a8988392bd2d135c2ac2c92d98b1a5b3a99249e4b33855c229ecd63766a3596",
+      "is_synthetic": false
+    },
+    {
+      "title": "Laurene Powell Jobs Bought $250 Million of Skydance Stock. Now She Is Down $100 Million.",
+      "published_utc": "2026-10-20T18:37:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=493839a590695f8e6d4bc0bd1dce53b34c3fe6357ee8f7be951deb79eaed4fd7",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple faces gross margin pressure as UBS flags slowing iPhone growth ahead of earnings",
+      "published_utc": "2026-10-20T18:46:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=689fb5883c02a5dc568b7900df437e467926a35a939da5a2bcfec21138a4ca9e",
+      "is_synthetic": false
+    },
+    {
+      "title": "AI: A Global Financial Trap With No Easy Way Out",
+      "published_utc": "2026-10-20T19:38:09Z",
+      "source": "Finnhub/SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=20f3d5ba75be20abdaf228fa1be917a2fd05c0f5618dab5ef85d19b4e3fcf218",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Today: Dow Pops, Oil Falls On U.S.-Iran Hopes; Hasbro Rockets, Toys With An Entry (Live Coverage)",
+      "published_utc": "2026-10-20T19:46:38Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=10fb269e33b023d8073c62e1faebefa902225f99bb0b26c309d18defaf3718a0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Prediction: Apple\u2019s Stock Is Due for a Reality Check on Nov. 2",
+      "published_utc": "2026-10-20T20:03:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=25e721f7c2967c46da1ad31d6fb8cc0b623083d44e0145195b6af4a498e0c28c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Visa partners with Mesh for seamless stablecoin payments at stores",
+      "published_utc": "2026-10-20T20:13:34Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c69ab764f6ced8fe93e612850e2d329e149ebca659ba84338020ed0a0a9d6c31",
+      "is_synthetic": false
+    },
+    {
+      "title": "How major US stock indexes fared Tuesday 10/20/2026",
+      "published_utc": "2026-10-20T20:25:06Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a56ce9020dfb8b8f93b9967ac519a5c0e70ad3af5e122860e156c292e40092d2",
+      "is_synthetic": false
+    },
+    {
+      "title": "This Analyst Is Losing Faith in Apple Stock. Here's Why",
+      "published_utc": "2026-10-20T20:31:48Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f765fa4ce380f1428c214c1a6e555dec75959c7005b41745abfd2111787431fe",
+      "is_synthetic": false
+    },
+    {
+      "title": "Unretired at 68 and the Paycheck Is Back? These 3 ETFs Decide What the New Money Should Do",
+      "published_utc": "2026-10-20T20:33:22Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=9869a184d7da11c4e925310107bdb86270b769183e33b0e1df973c9e01aa4d54",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple (AAPL) Stock Sinks As Market Gains: What You Should Know",
+      "published_utc": "2026-10-20T20:45:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2a10b481ee769cb429748d30a0d48b786c3f5c96d4b1f5b27739a1bb7c2cb1ae",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Today: Dow Jumps On U.S.-Iran Hopes; This Warren Buffett Stock Offers Entry (Live Coverage)",
+      "published_utc": "2026-10-20T20:48:17Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=6efcf496b49209d6d230e15917e232276b948288ff21a77503c61ee118c38eb5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple\u2019s $1,999 foldable phone is set to hit stores Friday, are you buying one?",
+      "published_utc": "2026-10-20T21:05:36Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=94acab55f66bc8142e2cd2ab1d4b0e3100568ea60acb0eb51954f0387279a823",
+      "is_synthetic": false
+    },
+    {
+      "title": "Amazon vs Alphabet: Which \"Magnificent Seven\" Stock Is the Better Buy Right Now?",
+      "published_utc": "2026-10-20T22:15:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=d48ac5d0639424d1a7b3caec6ecf5b2b7ddf99ab2287fbc0de0ea40172572acb",
+      "is_synthetic": false
+    },
+    {
+      "title": "Meta Pauses Muse AI Sharing After Researchers Say 6,800 Chats Were Exposed \u2018Like a Table Of Contents\u2019",
+      "published_utc": "2026-10-20T23:37:15Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=2d7df9fed07bb0a7fde6dfb2f52603a38a0e94b71baebb25f4024fd1b7b25621",
+      "is_synthetic": false
+    },
+    {
+      "title": "Bank of America finds a quicker path to Apple's iPhone Duo",
+      "published_utc": "2026-10-21T00:37:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=efb6905a99469ba57435a227a3af577737383eba4bcdb5f7d4b3c54bd807d3d0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Mar Vista U.S. Quality Strategy Q3 2026 Portfolio Review",
+      "published_utc": "2026-10-21T02:15:00Z",
+      "source": "Finnhub/SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=cde67259d7b8ea9aaf7ed890e32ea06e6d906e9f36db663d2403a52511792e47",
+      "is_synthetic": false
+    },
+    {
+      "title": "Ahead Of Schedule: Meta's Early Earnings Shift Driven By Muse AI Enthusiasm",
+      "published_utc": "2026-10-21T04:20:00Z",
+      "source": "Finnhub/SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=d99e978a958d43d3b5e0f3939271d88cde072ac381ec4c6a199854fe7c992064",
+      "is_synthetic": false
+    },
+    {
+      "title": "Industry Comparison: Evaluating Apple Against Competitors In Technology Hardware, Storage &amp; Peripherals Industry",
+      "published_utc": "2026-10-21T05:58:31Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=76a8b4f9a61cb1d99bf587df9802963770d299a150cb499b5e6a26f7f5dec42c",
+      "is_synthetic": false
+    },
+    {
+      "title": "The Top 15 Stocks in the S&P 500 Are Now 47% of the Value. In 2000 Bubble, It Was 27%",
+      "published_utc": "2026-10-21T06:12:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b83ea48b8d359b5fd1baa812c2e033245f7c2e58066c80cc1422407b61641453",
+      "is_synthetic": false
+    },
+    {
+      "title": "CII: The Distribution Is Likely Covered Through 2027 (Rating Upgrade)",
+      "published_utc": "2026-10-21T07:55:58Z",
+      "source": "Finnhub/SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=be2c4ed360e2c64f92b5471f05d328936851d59b7dcd9acf13cc17edf29bffe7",
+      "is_synthetic": false
+    },
+    {
+      "title": "The Next Generation of Crypto Winners Could Be Very Different",
+      "published_utc": "2026-10-21T08:54:19Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5f67e0ac0d94a25d28c7e3950edcac2385db6c84d502e2949f742aae3acbf0a4",
+      "is_synthetic": false
+    },
+    {
+      "title": "The massive risk hiding inside your S&P 500 index fund",
+      "published_utc": "2026-10-21T10:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=917a8b7559ed671bc269c4026f0411980c8de8f45d8d2dc9ed87ca3443dd097b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Meta and Google are about to have a consumer AI showdown",
+      "published_utc": "2026-10-21T10:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=79e93d5d83ba260983cfb381b4e24d4578d94d4b307f86c25153ed5af2904afd",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Says It Will Have 'Limited' iPhone Duo Units Available For Walk-In Customers On October 23 Launch Date",
+      "published_utc": "2026-10-21T10:01:57Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=9c05c8dee59427da32fad842656037210bba601411658be2db25c1e0d65ae979",
+      "is_synthetic": false
+    },
+    {
+      "title": "Cyclicals Top Sectors In Wednesday Trading As Defensives Trail",
+      "published_utc": "2026-10-21T11:00:39Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=72ec799b62eba6edcc9f3e7f04cc4da801cbd0327eecf4bb3f34e9267a270cee",
+      "is_synthetic": false
+    },
+    {
+      "title": "Prediction: Apple Will Soar After Oct. 28",
+      "published_utc": "2026-10-21T11:30:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=8c509a6c23ca3fca528ee2fd20b9b7f6345e5f0aa8a6ef7a226385890eb96901",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX's Strong AI Computing Returns And Hidden Risk",
+      "published_utc": "2026-10-21T11:32:22Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=8751ed91d823c0172d1fd565a90fc724d3653393f991e226d94d62374943b0d0",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Tesla Stock Has Been Doing Lately",
+      "published_utc": "2026-10-21T11:32:46Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=425788f087992c6aba1141e391a78d8a3447174f5dda851114345fdf0b027435",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Stock Falls Following Loop Capital Downgrade Over Valuation Concerns",
+      "published_utc": "2026-10-21T11:50:58Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7f09a489959fb5a8889ca10db46bee6f2117573ac28e9d22019ea0c0cd0b467d",
+      "is_synthetic": false
+    },
+    {
+      "title": "I Tested Apple\u2019s iPhone Duo for a Week. Is It Worth $2,000?",
+      "published_utc": "2026-10-21T12:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=9a8df123c9e20c029a29ef05e2c8693fc6cf39e556b03b95aff2cc4d7c35079d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Railtown AI Open Sources Railtracks Swift ADK, Expanding Apple Developer Access and Creating New Pathways to Conductr Platform Adoption",
+      "published_utc": "2026-10-21T12:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ef1281318824f24888af4ddf36e4001d5846c4c307986a7fb097786106e7be85",
+      "is_synthetic": false
+    },
+    {
+      "title": "What it\u2019s like to use the iPhone Duo for a week",
+      "published_utc": "2026-10-21T12:24:35Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0e89d61245fc2d302abe5a5411939d1de41ad535a46c9eb6b31122a16c94545c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Should You Be Worried About Apple Stock?",
+      "published_utc": "2026-10-21T12:27:35Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=000d09cac5e6b9a7bd0c6554a92c2d21a4c3a4091238e5d57ef806473d066dd4",
+      "is_synthetic": false
+    },
+    {
+      "title": "AT&T Wireless Subscriber Growth Underwhelms. Will It Spark IPhone 18 Battle?",
+      "published_utc": "2026-10-21T12:34:12Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f9ecd88230548c41e72956e5ad1650c539c693f48e9013e4bce6a10b8d54e8ef",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple vs. Broadcom: Which Tech Stock Is a Better Buy in 2026?",
+      "published_utc": "2026-10-21T12:52:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=289575aff4f1af4bc127de6d96ba6be4e28486061b9b98d8e450a596b9bfd508",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX Jumps 10%, Nasdaq 100 Rises as AI Trade Returns: Stock Market Today",
+      "published_utc": "2026-10-21T13:02:19Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=40a002bac31f89e89aeb12faf4369cb5c13b8e81859c5403ce5c45d49494b244",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple vs. Intel: Which Tech Stock Is a Better Buy in 2026?",
+      "published_utc": "2026-10-21T13:20:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=61e6782c0290ae7071c4c0d953a461699d4571767ade50f9a1e358c15ed52f71",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Did It Take To Hold Microsoft Stock?",
+      "published_utc": "2026-10-21T13:21:21Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4311d812195e6200b7b858f341d4eed5cd9c7870cc015ddb7751e65073f28d69",
+      "is_synthetic": false
+    },
+    {
+      "title": "Billionaire Ken Fisher and Jim Cramer Still Like Apple (AAPL). Should You?",
+      "published_utc": "2026-10-21T13:24:36Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a7307e073dc81404619fb541f83f62c705c833b9087935f0ceba509ca6f7db01",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple\u2019s iPhone Supply Chain Risk Spells Trouble for This Semiconductor Stock",
+      "published_utc": "2026-10-21T14:19:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7db0fb86eed6bf850243a7b84c2eabda79b9eb5a67ee8fa73e9a18e5f0fb9b74",
+      "is_synthetic": false
+    },
+    {
+      "title": "\u2018Ergonomically Terrible\u2019 \u2014 Steve Jobs Said Touchscreen MacBook Wouldn\u2019t Work, but Apple Is Finally Doing It Anyway",
+      "published_utc": "2026-10-21T15:00:22Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=d581aef00c2534d49ff33adab354650243c91accf09ce89f4c8ffa89fc53295e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple expands US supplier network for iPhone materials, components",
+      "published_utc": "2026-10-21T15:05:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=cf835681acbd9faef8d8c8bcbc9c70eae912544eb4eb96678464303517d091e5",
+      "is_synthetic": false
+    },
+    {
+      "title": "The November Deadline: Holiday Peak vs. Liability Shift",
+      "published_utc": "2026-10-21T15:24:52Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=9189b448ccaae49a3dd99f10f7d5f22edfea4b352739a9ee79f9ca7416deb533",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Faces \u2018Slightly Challenging\u2019 Earnings Setup Near Record Highs, Morgan Stanley Says \u2014 Sees Limited Upside Potential",
+      "published_utc": "2026-10-21T15:41:17Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=174bf79384ee37d903843cee747059678f975c5150e72c9e31e7652dff7ea247",
+      "is_synthetic": false
+    },
+    {
+      "title": "Alphabet Has Lost About $860 Billion Since Its Peak, Nearly a Whole Walmart. Apple Has Avoided the AI Race and Is Near All-Time Highs.",
+      "published_utc": "2026-10-21T16:06:18Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=38f1ac5655414ebb9f503108f276a5e1b66747bba211d0fc9a6c65815630b771",
+      "is_synthetic": false
+    },
+    {
+      "title": "Mark Zuckerberg just made his boldest AI move yet",
+      "published_utc": "2026-10-21T16:17:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=cd4e76633b06026df2f1ca66f45f701b5c59ba1ccc42df0ba55dadff13683a02",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple vs. SK hynix: Which Tech Stock Is a Better Buy in 2026?",
+      "published_utc": "2026-10-21T16:53:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2461f787aa0d833bbe8552b28a586e7d204ad0d3df7dfa46304235ebd2634b98",
+      "is_synthetic": false
+    },
+    {
+      "title": "Dear Apple Stock Fans, Mark Your Calendars for October 28",
+      "published_utc": "2026-10-21T17:16:18Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=6f8f6bbd614d556be551e44ce4f0557d924f7d19004110c84b73435992fa6c12",
+      "is_synthetic": false
+    },
+    {
+      "title": "Hop-on Targets Full Digitalage Commercial Launch Before Year-End 2026",
+      "published_utc": "2026-10-21T18:20:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c489f49282c0b933a7e247534d7c7dff9e4ac3c2bc807ba9b049c766011a8aa9",
+      "is_synthetic": false
+    },
+    {
+      "title": "Steve Ballmer Is Worth $164 Billion, After Being Kicked Out Of Microsoft",
+      "published_utc": "2026-10-21T18:51:59Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=684c170a8af7eb567f99eb3901ed2614de11e7fd938138bb53463cdfeccbf327",
+      "is_synthetic": false
+    },
+    {
+      "title": "XRP Price Prediction: What Would It Actually Take for XRP to Hit $210?",
+      "published_utc": "2026-10-21T19:00:08Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=53abe6b9580d2da7c20ec0f573d5dd3a2789a84e536e0288a26bf4cff0c6f713",
+      "is_synthetic": false
+    },
+    {
+      "title": "Here Are 5 ETFs Retirees Use to Get Paid Without Leaning on the Magnificent Seven",
+      "published_utc": "2026-10-21T20:33:17Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=fb91f3c8488283334bc1ab635ee4c4641751361ec1d9c08c640fc498b9e305de",
+      "is_synthetic": false
+    },
+    {
+      "title": "Kazakhstan\u2019s AIFC Regulator Turns to Apple and Google to Enforce Coinbase, HTX Injunctions",
+      "published_utc": "2026-10-21T20:42:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0537f70210129aee0bbb1e00c5dc17da8c4b3f81a75e14c6007f42e0ce6c56a8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why Meta didn't offer 2027 revenue guidance: Q3 earnings takeaways",
+      "published_utc": "2026-10-21T20:44:12Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ca88020fef488eacece103c3012651aef4ccfc774f800df4015354b83bb15ae2",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX shares soar on possible tie-up with Tesla",
+      "published_utc": "2026-10-21T23:23:23Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=967b3ef0d1aba9da774b5b149d41199f4daa474a56479b401e1fc6c437a12667",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Country is Next to Depart the AAA Club?",
+      "published_utc": "2026-10-22T02:21:12Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=316e59ec4d9ed0f6f0412efc34d5a2e7e588c69fb5b7bac4f2984add7b5b8ff1",
+      "is_synthetic": false
+    },
+    {
+      "title": "Was There Any Sign Snap Stock Would Run?",
+      "published_utc": "2026-10-22T02:22:56Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=43233b64d7da8fe64bcd94302e873c538f9458faaaa38da419e0bbbbde9dea0a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Investigating Apple's Standing In Technology Hardware, Storage &amp; Peripherals Industry Compared To Competitors",
+      "published_utc": "2026-10-22T05:58:59Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=aa4b57748309faae1d876f3aa85a17301812cc43a59f4f17ffb92f00fe171743",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple\u2019s Cash Flow Machine Makes It Investors\u2019 Favorite AI Hedge",
+      "published_utc": "2026-10-22T08:45:38Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=fcaa7ae493316958eca1767bb41de8795de82645c9a4e85dbc1a122f4d4ef3d2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Is Product Launches And US Supply Deals Altering The Investment Case For Apple (AAPL)?",
+      "published_utc": "2026-10-22T09:17:21Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=bd0f6da674a6ee3d6dcffb01e7f3f17e88573eb48b3e4f4f58b6d45ee9470dca",
+      "is_synthetic": false
+    },
+    {
+      "title": "Schneider Electric (ENXTPA:SU) Teams Up On Smart Home Energy Products",
+      "published_utc": "2026-10-22T10:11:23Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b8fc21bed34047dd3f25fde770a18bc7ef7e84d77a0c62f332a99cecbcb2d63b",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Intel, Boeing, Nike Have In Common With Each Other \u2014 And Apple",
+      "published_utc": "2026-10-22T11:00:40Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=93501ae263c4a65a24587bcf55b27ed550437430d4706725baf5013a461b0a79",
+      "is_synthetic": false
+    },
+    {
+      "title": "Meta Muse Wants to Run Your Life, and Analyst Says the Winner Will Be Whoever You Trust \u2018With Their Card and Their Habits\u2019",
+      "published_utc": "2026-10-22T11:30:27Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=6ad4409467d19545d5ca1b5e04a9479c9b7e48fe2864efc3052a7de290c6b23c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Guidance Raise And Momentum - Garmin Stock Has Both",
+      "published_utc": "2026-10-22T11:45:39Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c5856fb01d45610bcbda3c033f8c735a05698594e88bd2c43f6c5849a6811c57",
+      "is_synthetic": false
+    },
+    {
+      "title": "Warren Buffett Who? Berkshire Stock Hits Records as These Holdings Drive Gains Under Greg Abel",
+      "published_utc": "2026-10-22T12:17:59Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=03a9ab2036865ff332d68809d38f85a38578e7733414904ac8f3e968839a5df3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Should You Buy Snap Stock For Its Cash?",
+      "published_utc": "2026-10-22T12:32:41Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b2ba543698ffb1bbd008577ef0609848297bf7f371c62d4b7d6d11d1cca05a63",
+      "is_synthetic": false
+    },
+    {
+      "title": "Are You Sure You Understand Dell Stock's Risk?",
+      "published_utc": "2026-10-22T12:37:06Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=bf3b7746f7e19ca9ee5ee38a5ebb63e592140aff140d7f4804e9f7f786895031",
+      "is_synthetic": false
+    },
+    {
+      "title": "If Netflix Can\u2019t Shine in Show Business, Who Can?",
+      "published_utc": "2026-10-22T12:41:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f7ce2eae26f243dee74f6556fc9c5ed206433787ec59ebd5af79f204a6ef894f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Forbes editor urges Fed to cut printing, shrink balance sheet and appreciate dollar to combat import-driven inflation",
+      "published_utc": "2026-10-22T12:50:44Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=04d6fb08062dd7d6a722523968519ec3401881a781edca4713f58b9ecc13a871",
+      "is_synthetic": false
+    },
+    {
+      "title": "10 Information Technology Stocks With Whale Alerts In Today\u2019s Session",
+      "published_utc": "2026-10-22T13:35:12Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=a63595e39797231c4a9a6962a3b03fe36a52cdcf98f94b02af2022ab8ce2f87d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple's $1,999 iPhone Duo hits stores Friday amid limited supplies",
+      "published_utc": "2026-10-22T13:41:17Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=53040484e292da91b6a75d7383b29583eb958466af86a148f18979e31334b2a5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Stock Could Have Another Major Growth Chapter Ahead",
+      "published_utc": "2026-10-22T14:00:43Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=872a9549a7519b7af569410997f7577cd4bb30ebb99b08a67317dcef7fd3d807",
+      "is_synthetic": false
+    },
+    {
+      "title": "Nvidia, Apple, Alphabet, Microsoft, and Amazon Now Make Up 30.8% of VOO and 49.2% of VUG. Here's a Better Low-Cost Vanguard ETF to Buy Now.",
+      "published_utc": "2026-10-22T14:05:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=36f99411ae8ecd18fa47bee5747037181e55eb937eb50772a1ddd77629538b1c",
+      "is_synthetic": false
+    },
+    {
+      "title": "One Reason Alphabet Stock Looks Better Than Its Price",
+      "published_utc": "2026-10-22T14:07:54Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c0bebb04db08f71942e6e6bae6d933647465badd1d7d433e9547049ce2c2e5c3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Alliance for Open Media Sees Rapid AV2 Adoption Across the Video Ecosystem Just Four Months After Release",
+      "published_utc": "2026-10-22T15:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0849194a2bce0d93d4d6f93fd6a20a9a646113d815edad1362dc209d2059fc51",
+      "is_synthetic": false
+    },
+    {
+      "title": "iPhone Duo preorder surge prompts Apple to raise shipment targets, DigiTimes says",
+      "published_utc": "2026-10-22T15:00:43Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2a6b6612a52023d3cef576cdeea704724fa698c603666478f03089cb0013bff2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Meta Analysts Revise Price Target After Q3 Core Ad Strength, Muse Concerns Remain",
+      "published_utc": "2026-10-22T15:36:24Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=c7d683b814cb43234c0a396c6577f085c0b5696352479846be3de9eba194c80b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple (AAPL) Stock Could Be 25% Overvalued Despite New Device Launch Plans",
+      "published_utc": "2026-10-22T16:14:15Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c785ec2d2ccbb6a1d93701c9fbe9946dc56441d1f1e692f26b3f22507bbadde1",
+      "is_synthetic": false
+    },
+    {
+      "title": "Meta Vs. Apple: Divergent Edge AI Inference Strategies and Spending",
+      "published_utc": "2026-10-22T16:45:26Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=571b4061cb5f6d1cfe04c1275187e1ddaa6a4a3f339bbe5a4ca6c9c98de85617",
+      "is_synthetic": false
+    },
+    {
+      "title": "Verizon customers face monthly fee for new iPhone feature",
+      "published_utc": "2026-10-22T17:07:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e256f7b07eb58d0cd72372578b6d345f0d70080eadca7a89de843470d57310b1",
+      "is_synthetic": false
+    },
+    {
+      "title": "How much MSFT stock does Microsoft CEO Satya Nadella actually own?",
+      "published_utc": "2026-10-22T17:07:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=403878c8709158c7d342bc584981ffcbb2fc097f0d3e44f269154f936792a7e3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Investors are punishing Big Tech's biggest spenders. Meta is the latest casualty.",
+      "published_utc": "2026-10-22T17:42:36Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7864d2a28b721d265065058e0ba6bd382d54269f271e2aed93dd36deb9962ab8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Quest Diagnostics: 3 Key Takeaways for Long-Term Investors",
+      "published_utc": "2026-10-22T18:24:28Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=89928f2caccbbd904ebe7cbcaf9a005ccada72b9c1790b16d99e543367422afc",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk reportedly invests $1B in Skydance as debt mounts",
+      "published_utc": "2026-10-22T19:03:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c5bcf09a97d942f0bc9cea19d2db02c6093c9ce12d5e54b4604831219f419a6c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Better Buffett Stock: Alphabet vs. Apple",
+      "published_utc": "2026-10-22T19:05:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=fa5cb76eff5b363fcec2b7513f817c3604956306ad87ffdd6fdade675cc0a8b1",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk invests $1bn in CNN-owner Skydance",
+      "published_utc": "2026-10-22T19:35:46Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e746788bcc681b52f4aa9e60f7288d7e896f346623c5dae1c545baa277e46065",
+      "is_synthetic": false
+    },
+    {
+      "title": "How much Apple stock does CEO John Ternus actually own?",
+      "published_utc": "2026-10-22T19:51:39Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=dae2f32d7ba5fd11bc1ca540d62ea5dd3c7511fbdfc8926d0f949249c6760828",
+      "is_synthetic": false
+    },
+    {
+      "title": "Resideo Announces Expected Q1 Software Update to Honeywell Home Smart Thermostats for Compatibility with Apple HomeView",
+      "published_utc": "2026-10-22T20:11:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=be95b1d3419bc390707345cd2c8deeea8eb9697cac24e777bac99b9d249291ce",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Reportedly Raised Its iPhone Duo Target 44%. Here\u2019s What November 2 Has to Show",
+      "published_utc": "2026-10-22T20:32:05Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4fe983b29a7fa808125e898fb5812a9bb07bb8e5b67c2d399786bc6e494da761",
+      "is_synthetic": false
+    },
+    {
+      "title": "Here Are 4 ETFs That Run an Entire Retirement Portfolio for Less Than $50 a Year on $100,000",
+      "published_utc": "2026-10-22T20:33:38Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=33a11f53c903d790959d41305ae4a56d2d9e5ab2f42dbc2a3c537e65f6f42b91",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple\u2019s foldable iPhone has a $2,000 app problem",
+      "published_utc": "2026-10-22T20:34:18Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=44f7e2c85ac670d2eca210b86d3ddd07a722d4b77e3c3685c25fb464e0f88e87",
+      "is_synthetic": false
+    },
+    {
+      "title": "Meta Eyes an Early Equity Deal for Its AI War Chest\u2014and Berkshire Could Be a Buyer",
+      "published_utc": "2026-10-22T20:44:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=03304755e1669e8fa539e66a0f637158ca3612fb620abed9e8de2eade97bf3b5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Dow Jones Futures: Moderna Crashes, Meta Fuels AI Meltdown, But Warren Buffett Market Thriving",
+      "published_utc": "2026-10-22T21:53:23Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f2043248724c6702d304287d04dbb5fe81c19e5c040b5136715db0bbddd5dc4f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Will Apple (AAPL) Change Macs With Its First Touchscreen MacBook Pro?",
+      "published_utc": "2026-10-22T23:13:46Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2eed7344507f1c52444e8c625ec3f23de6288e5daf36d2ce89c4975433ce7e3c",
+      "is_synthetic": false
+    },
+    {
+      "title": "MKBHD drops a blunt verdict on Apple\u2019s $1,999 iPhone Duo",
+      "published_utc": "2026-10-23T02:03:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e00e695c3411bb51fe8938caa3cb7e8c2fca3562cd6e032f1f2deb406afbf09d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why Did AAPL, KO, KDP Stocks Hit 52-Week Highs Today?",
+      "published_utc": "2026-10-23T03:23:22Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=81b7fbd8e46072edd05fce7d2b98bbaec041c21516d1fec84eb20761b09ff8df",
+      "is_synthetic": false
+    },
+    {
+      "title": "S&P 500 best performers: Zero mag 7 stocks past 13 weeks",
+      "published_utc": "2026-10-23T04:03:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=201dc3e3782a2d9fafb0e7c3e964347533b2afb44d55ea3f7b721097c0708489",
+      "is_synthetic": false
+    },
+    {
+      "title": "Anthropic\u2019s Path to $1.5 Trillion Demands 30% Margins: Plausible, but Delivering Is Another Matter",
+      "published_utc": "2026-10-23T05:55:50Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=d4b9eb8fc6b110826fedc212f814637ccbd6f20c22a9e568e084072ed7df6328",
+      "is_synthetic": false
+    },
+    {
+      "title": "Assessing Apple's Performance Against Competitors In Technology Hardware, Storage &amp; Peripherals Industry",
+      "published_utc": "2026-10-23T05:58:28Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=b140657d72e282528e91252ba6f41c192dddd5fb3dc721e5c10bfd4d73b01bb3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Can Netflix Stock Fall 50%?",
+      "published_utc": "2026-10-23T08:02:41Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f43fb890181016bac2b9d1cb8b4461e6b9ed9d19cefcbb87f3bfaa6eac102618",
+      "is_synthetic": false
+    },
+    {
+      "title": "Could You Have Seen The Run In Microsoft Stock Coming?",
+      "published_utc": "2026-10-23T09:01:53Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=d2b1c0af1de2ab92b38536d7cce6f82fae6ce2b9cf8d500ccaeb0ae964669ea2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Can Apple Top Nvidia? iPhone Duo and Nov. 2 Earnings Hold the Key",
+      "published_utc": "2026-10-23T09:11:45Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=b14e4e4ab197c59737f4ce9152a5393f2ec90cc3256cf9383f3a9331aac69de6",
+      "is_synthetic": false
+    },
+    {
+      "title": "Warren Buffett's Successor, Greg Abel, Has 32% of Berkshire Hathaway's $364 Billion Portfolio Invested in 3 Unstoppable AI Stocks",
+      "published_utc": "2026-10-23T09:26:01Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5869c31ebbd906bee0b5a029869b823ba5828c65c6baa2f9d25e7da98c4efd8c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple could be about to dethrone Nvidia as world's most valuable company",
+      "published_utc": "2026-10-23T10:38:26Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=86d3ad44bbc346140011e969daf58cd802da31906fd90a28740c5fd2813cf651",
+      "is_synthetic": false
+    },
+    {
+      "title": "Develop A Critical Thinking Mindset When You Make Decisions",
+      "published_utc": "2026-10-23T11:00:42Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f851f16a8a47d2b7c47c298fb34435ab06d187d17134d101311a4499586f0d9c",
+      "is_synthetic": false
+    },
+    {
+      "title": "3 Investment Grade Bond Ideas Riding Big Tech AI Capex Plans",
+      "published_utc": "2026-10-23T11:16:14Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=10484f97b5b04ec706bf39dbae4ee6a1f5602644fdd0d973936c3d601c58713d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Is Just $42 Billion Away From Passing Nvidia as the World\u2019s Most Valuable Company",
+      "published_utc": "2026-10-23T11:30:52Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=cad8ba691c56aa10c19e18b4ea348d1d5da4d5b1e0ba290409c2dd73b52fafd0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Dow Jones Futures Fall After Moderna Crashes, Meta Fuels AI Meltdown. Warren Buffett Market Is Thriving.",
+      "published_utc": "2026-10-23T11:40:51Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=842775a4a00dd1343a36615933b5601d7e4c8059640d2be7c19396a352aeedeb",
+      "is_synthetic": false
+    },
+    {
+      "title": "IBD's 50 Most Sustainable Companies For 2026",
+      "published_utc": "2026-10-23T12:30:45Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=394683e385af296f2800015891724eab30dc87f5176ff6093737f9ecc125998f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Cloud AI Update - Military Cloud Market Soars with Advanced Network Solutions",
+      "published_utc": "2026-10-23T12:37:48Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=aa82bb0989135f572634e7318649365c4de1702aa1859c5b01c3ff50d78da60b",
+      "is_synthetic": false
+    },
+    {
+      "title": "MP vs. LYSDY: Which Rare Earth Stock Has an Edge Right Now?",
+      "published_utc": "2026-10-23T12:39:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=16c623c4c4ba43aeb4c153d96b381d11fef0cabcc63f61cad7cc621af1bfb964",
+      "is_synthetic": false
+    },
+    {
+      "title": "Shifting sentiment and sliding semis: The Investment Committee's strategy",
+      "published_utc": "2026-10-23T12:39:57Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=b3487801677e34d9e87bf22582e89e0d5f426e1ef40b6f5c37c3c460a48f75b0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Nvidia Analyst Warns 45% of AI Data Center Capacity Planned for 2027 May Not Get Built",
+      "published_utc": "2026-10-23T12:47:08Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=b27b5a8a7c6192eb1af7f453a1df3516fbe6f72df0c78a5b55b50eb88d705847",
+      "is_synthetic": false
+    },
+    {
+      "title": "Want Rising Income in Retirement? Invest in These 4 Dividend Growers Whose Free Cash Flow Covers Every Payout",
+      "published_utc": "2026-10-23T12:51:26Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c77c83484c29d47212abc7370c65f9b1e4d0f873f1cb04586c6f817fc4a243aa",
+      "is_synthetic": false
+    },
+    {
+      "title": "Michael Burry Warns Washington Has Little Room Left to Fight the Next Crisis",
+      "published_utc": "2026-10-23T12:58:06Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=982054bd20ac3a90ae39dd19c954eb3ed7f9c00e1627e5590682f6f68252f99d",
+      "is_synthetic": false
+    },
+    {
+      "title": "S&P 500 Near Record Highs, But 60% of Stocks Are in a Bear Market. Is SPY Hiding a Bigger Problem?",
+      "published_utc": "2026-10-23T13:06:50Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=b24f9d17fdd49d334cca8aaa7a72590e36c71dee9ecac724118449ec8951f4ac",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple releases $2,000 iPhone Duo \u2013 but customers struggle to actually buy one",
+      "published_utc": "2026-10-23T13:08:23Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=8b08d2b3690699b2eafedbe3c9bfbbeae9ac921acce31e3d0e24a856d39d5bc0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Pre-Q3 Earnings: Is Alphabet Stock a Portfolio Must-Have?",
+      "published_utc": "2026-10-23T13:10:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=6002f5ad33464b5e0b7f7792607348e219a5debc26adef29fae8072f0b840625",
+      "is_synthetic": false
+    },
+    {
+      "title": "CFOs On the Move: Week ending Oct. 23",
+      "published_utc": "2026-10-23T13:29:03Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e5fcdd50bd1d845d2dffbc608b677cad7d81e8ba3bed4e9ee87001de93231bce",
+      "is_synthetic": false
+    },
+    {
+      "title": "Time To Start Deploying Cash In The AI Trade?",
+      "published_utc": "2026-10-23T13:45:15Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=3fb4061b960b4e4d2542fd1bb5e485b823c5a555fc4a8b1997597eab4a44f772",
+      "is_synthetic": false
+    },
+    {
+      "title": "Mixed reviews don't stop lines for iPhone Duo in NYC",
+      "published_utc": "2026-10-23T13:51:57Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=268c16aa8448edcc07ce0c1e0ed226f40ad1183bde2ccf669145bd94dff2f70b",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX is raising debt for AI, and Apple's new iPhone Duo has been released",
+      "published_utc": "2026-10-23T13:58:40Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e2bbee7c9c5261575ed1996e672beb51d391a76865d641d38c8881a0c86f03bc",
+      "is_synthetic": false
+    },
+    {
+      "title": "iPhone Duo arrives at Apple Retail Stores worldwide",
+      "published_utc": "2026-10-23T14:00:08Z",
+      "source": "NewsAPI/Macdailynews.com",
+      "url": "https://macdailynews.com/2026/10/23/iphone-duo-arrives-at-apple-retail-stores-worldwide/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Prediction: This Chip Stock Could Be a Sleeper AI Winner",
+      "published_utc": "2026-10-23T14:00:40Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=bce71f6291037cb112d279ee21e61b3ed9d7d72e2d3c9116cdfb6b729d8808da",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Duo goes on sale in-store as iPhone 18 demand disappoints",
+      "published_utc": "2026-10-23T14:01:47Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2b3c854993bec6596ebd03181361386ea9e5d615fceec03ef4b9de773cd38910",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple is catching up to Nvidia's market cap, and investors are waiting on Anthropic's IPO",
+      "published_utc": "2026-10-23T14:01:54Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=22c6cfe7d8dceeff28163eb03e53c601dd94522269f309cdc6dcf277207c3695",
+      "is_synthetic": false
+    },
+    {
+      "title": "How to Watch Apple TV on an Android Phone or Tablet",
+      "published_utc": "2026-10-23T14:06:18Z",
+      "source": "NewsAPI/Online-tech-tips.com",
+      "url": "https://www.online-tech-tips.com/how-to-watch-apple-tv-on-android-phone-or-tablet/#article",
+      "is_synthetic": false
+    },
+    {
+      "title": "Fleetwood Mac Documentary \"The Chain\" Coming to Apple TV in January",
+      "published_utc": "2026-10-23T14:07:09Z",
+      "source": "NewsAPI/Bleeding Cool News",
+      "url": "https://bleedingcool.com/tv/fleetwood-mac-documentary-the-chain-coming-to-apple-tv-in-january/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Overtakes Nvidia As World's Most Valuable Company \u2014 iPhone Duo Hits Stores Amid Strong Demand",
+      "published_utc": "2026-10-23T14:09:16Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b68cdc1970874be60f719e555b14965454b9ded224d58a17d87aa704f11a81ab",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple revives the original iPod as an Apple Music easter egg",
+      "published_utc": "2026-10-23T14:11:01Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/ff5419d7b9a07c41",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Music Has a Hidden iPod You Can Play With",
+      "published_utc": "2026-10-23T14:11:16Z",
+      "source": "NewsAPI/MacRumors",
+      "url": "https://www.macrumors.com/2026/10/23/apple-music-has-a-hidden-ipod-you-can-play-with/",
+      "is_synthetic": false
+    },
+    {
+      "title": "$2,349.00 Apple MacBook Air 15-Inch, Apple M5 Chip with 10-Core CPU and 10-Core GPU, 16GB Unified Memory, 1TB Midnight",
+      "published_utc": "2026-10-23T14:12:45Z",
+      "source": "NewsAPI/Ozbargain.com.au",
+      "url": "https://www.ozbargain.com.au/node/980164",
+      "is_synthetic": false
+    },
+    {
+      "title": "Samsung Rides Apple iPhone Duo Hype As Galaxy Z Fold 8 Sales Surge 45%",
+      "published_utc": "2026-10-23T14:25:00Z",
+      "source": "NewsAPI/Hot Hardware",
+      "url": "https://hothardware.com/news/samsung-rides-iphone-duo-hype-galaxy-z-fold-8-sales-surge",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple is taking Wall Street's top spot back from Nvidia \u2014 for the fifth time",
+      "published_utc": "2026-10-23T14:26:54Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=78507bba730e854e746e2f83463b7bf328e94eeded8d098c9c94b8f47d3c02b0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Polygon's Russ Frushtick previews the new iPhone Duo",
+      "published_utc": "2026-10-23T14:39:32Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=7bd840b5249c7b8d3566dd6fc65858451948e6e48b3979adf7d053b6cd4db2f8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple shows off iPhone Duo apps built for the foldable",
+      "published_utc": "2026-10-23T14:40:11Z",
+      "source": "NewsAPI/Cult of Mac",
+      "url": "https://www.cultofmac.com/news/iphone-duo-apps-release-date",
+      "is_synthetic": false
+    },
+    {
+      "title": "The iPod, which set Apple on its course, turns 25",
+      "published_utc": "2026-10-23T14:42:00Z",
+      "source": "NewsAPI/sixcolors.com",
+      "url": "https://sixcolors.com/post/2026/10/the-ipod-which-set-apple-on-its-course-turns-25/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Securitize lists Apple, Nvidia, Tesla as tokens on Solana platform",
+      "published_utc": "2026-10-23T14:53:38Z",
+      "source": "NewsAPI/Crypto Briefing",
+      "url": "https://cryptobriefing.com/securitize-lists-apple-nvidia-tesla-as-tokens-on-solana-platform/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Will Do Anything But Actually Bring the iPod Back",
+      "published_utc": "2026-10-23T14:55:34Z",
+      "source": "NewsAPI/Gizmodo.com",
+      "url": "https://gizmodo.com/ipod-25th-anniversary-apple-music-easter-egg-2000829837",
+      "is_synthetic": false
+    },
+    {
+      "title": "The AI Boom Isn't 1999\u2014and Big Tech Could Cushion a Market Crash, This CEO Says",
+      "published_utc": "2026-10-23T15:02:28Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=3f60afe3f4b71fd8d37a21e2a7d4007f6f0c196af8121ab48d969f0d870f049b",
+      "is_synthetic": false
+    },
+    {
+      "title": "In 1966, her father invested in a Michigan cherry farm. 60 years later, she unknowingly bought the company. The 257-acre land now has 20,000 cherry and apple trees",
+      "published_utc": "2026-10-23T15:05:35Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://economictimes.indiatimes.com/magazines/panache/in-1966-her-father-invested-in-a-michigan-cherry-farm-60-years-later-she-unknowingly-bought-the-company-it-now-has-20000-cherry-and-apple-trees/articleshow/135149284.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "How Apple dethroned Nvidia to become world's most valuable company",
+      "published_utc": "2026-10-23T15:08:19Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=eabc5f90f77eac6f4f03f5e2f6fba873383507277d5869ce259a4c44ee87062b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Released iOS 27.1 for iPhone Duo Only",
+      "published_utc": "2026-10-23T15:20:00Z",
+      "source": "NewsAPI/MacRumors",
+      "url": "https://www.macrumors.com/2026/10/23/apple-releases-ios-27-1/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Stock Hits Record High On iPhone Duo Launch",
+      "published_utc": "2026-10-23T15:20:35Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b695769e2d8271cf63ed62d97916cf1a3cb3dc147d9ec2be12c0aafa0048a068",
+      "is_synthetic": false
+    },
+    {
+      "title": "Refurb Like-New Apple iPad Pro 11\" 256GB WiFi + Cellular Tablet (2024) for $779 + free shipping",
+      "published_utc": "2026-10-23T15:24:57Z",
+      "source": "NewsAPI/Dealnews.com",
+      "url": "https://www.dealnews.com/Refurb-Like-New-Apple-iPad-Pro-11-256-GB-Wi-Fi-Cellular-Tablet-2024-for-779-free-shipping/22307972.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "iPhone Duo release is first major test of Apple's push under new CEO",
+      "published_utc": "2026-10-23T15:28:20Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=5e3b28cf18d9ffe61ee77350869a6278d1f4fb1d7cd89e2be5e2a3d5a1a6254a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple iPhone 18 Pro Max Review: Killer Cameras, Speed And Smarts",
+      "published_utc": "2026-10-23T15:30:00Z",
+      "source": "NewsAPI/Hot Hardware",
+      "url": "https://hothardware.com/reviews/apple-iphone-18-pro-max-review-a20-pro-variable-aperture-siri-ai",
+      "is_synthetic": false
+    },
+    {
+      "title": "The 25 Best Movies on Apple TV",
+      "published_utc": "2026-10-23T15:30:54Z",
+      "source": "NewsAPI/esquire.com",
+      "url": "https://www.esquire.com/entertainment/movies/g74229616/best-apple-tv-movies/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple is taking Wall Street's top spot back from Nvidia",
+      "published_utc": "2026-10-23T15:31:00Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/cecad6fe27a4f67e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple once again the world\u2019s most valuable company",
+      "published_utc": "2026-10-23T15:32:09Z",
+      "source": "NewsAPI/Macdailynews.com",
+      "url": "https://macdailynews.com/2026/10/23/apple-once-again-the-worlds-most-valuable-company/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Deals: iPhone Duo cases, Apple Pencil, AirPods Pro 3, Apple TV 4K, power banks, more",
+      "published_utc": "2026-10-23T15:33:26Z",
+      "source": "NewsAPI/9to5Mac",
+      "url": "https://9to5mac.com/2026/10/23/deals-duo-cases-apple-pencil-airpods-apple-tv-4k/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple\u2019s iPhone Duo gets good response in China despite eye-popping price tag",
+      "published_utc": "2026-10-23T15:34:18Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=c4abd7a123c1973685ce1724844d90d4726a07159bc0ddc28f5d46c46ed8a44f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Closes Paris Stores as Retailers Ready for Weekend Protests",
+      "published_utc": "2026-10-23T15:34:58Z",
+      "source": "NewsAPI/WWD",
+      "url": "http://wwd.com/business-news/retail/apple-paris-store-closures-protests-art-basel-early-end-1239383228/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple iPhone 16e 128GB for Metro by T-Mobile for $100 w/ $100 Mastercard gift card + free shipping",
+      "published_utc": "2026-10-23T15:43:27Z",
+      "source": "NewsAPI/Dealnews.com",
+      "url": "https://www.dealnews.com/Apple-iPhone-16-e-128-GB-for-Metro-by-T-Mobile-for-100-w-100-Mastercard-gift-card-free-shipping/22307999.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Music honors the iPod with\u2026 an iPod \u21a6",
+      "published_utc": "2026-10-23T15:48:26Z",
+      "source": "NewsAPI/sixcolors.com",
+      "url": "https://sixcolors.com/link/2026/10/apple-music-honors-the-ipod-with-an-ipod/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Music has a fun Easter egg for the iPod's 25th anniversary",
+      "published_utc": "2026-10-23T15:52:13Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186427810",
+      "is_synthetic": false
+    },
+    {
+      "title": "(Open Box Pristine) Apple Magic Keyboard Case for 13\" iPad Pro (M4 & M5) $199 & More + Free S&H w/ Prime",
+      "published_utc": "2026-10-23T15:55:31Z",
+      "source": "NewsAPI/Slickdeals.net",
+      "url": "https://slickdeals.net/f/20191023-199-apple-magic-keyboard-for-13-ipad-pro-m4-m5-pristine-more-at-woot",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tech-to-Defensive Rotation, GM Stock Logs Worst Week Since 2023: This Week on Wall Street",
+      "published_utc": "2026-10-23T15:58:33Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=d26a1ddc02d6ab8b4688df9cd7269057ba5db07807aa1cdc0c2df7a97cc0c407",
+      "is_synthetic": false
+    },
+    {
+      "title": "David Zayas Joins Dakota Fanning In Apple TV\u2019s Alex Cary Thriller Series",
+      "published_utc": "2026-10-23T16:00:00Z",
+      "source": "NewsAPI/Deadline",
+      "url": "http://deadline.com/2026/10/david-zayas-cast-apple-tv-alex-cary-series-1237171754/",
+      "is_synthetic": false
+    },
+    {
+      "title": "My experience suggests Apple Glasses will only sell to existing eyeglasses wearers",
+      "published_utc": "2026-10-23T16:00:00Z",
+      "source": "NewsAPI/9to5Mac",
+      "url": "https://9to5mac.com/2026/10/23/my-experience-suggests-apple-glasses-will-only-be-for-existing-eyeglass-wearers/",
+      "is_synthetic": false
+    },
+    {
+      "title": "(Sponsor) Magic Lasso Adblock: Effortlessly block ads on your iPhone, iPad, Mac and Apple TV",
+      "published_utc": "2026-10-23T16:00:24Z",
+      "source": "NewsAPI/sixcolors.com",
+      "url": "https://sixcolors.com/sponsor/2026/10/magic-lasso-adblock-effortlessly-block-ads-on-your-iphone-ipad-mac-and-apple-tv-11/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple releases iOS 27.1 for iPhone Duo only",
+      "published_utc": "2026-10-23T16:00:38Z",
+      "source": "NewsAPI/Macdailynews.com",
+      "url": "https://macdailynews.com/2026/10/23/apple-releases-ios-27-1-for-iphone-duo-only/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Scalpers offer Apple iPhone Duo buyers hundreds extra outside Beijing launch",
+      "published_utc": "2026-10-23T16:04:37Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=4191f409d8188606b4706b272497ede0b0b49117d90e8fa35b201fe185e7fea3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple fanatics line up overnight for new foldable iPhone Duo \u2014 but stores sell out within hours",
+      "published_utc": "2026-10-23T16:09:49Z",
+      "source": "NewsAPI/New York Post",
+      "url": "https://nypost.com/2026/10/23/business/apple-fanatics-line-up-overnight-for-new-foldable-iphone-duo-but-stores-sell-out-within-hours/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Friday\u2019s Apple TV deals up to 75% off: Batman, Batman Returns Django, F1 Movie, Fast X, more",
+      "published_utc": "2026-10-23T16:10:43Z",
+      "source": "NewsAPI/9to5Toys",
+      "url": "http://9to5toys.com/2026/10/23/apple-tv-movie-deals-batman-django/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Here\u2019s everything new Apple TV has coming in November",
+      "published_utc": "2026-10-23T16:11:42Z",
+      "source": "NewsAPI/9to5Mac",
+      "url": "https://9to5mac.com/2026/10/23/heres-everything-new-apple-tv-has-coming-in-november-2/",
+      "is_synthetic": false
+    },
+    {
+      "title": "New magnetic Apple Watch band drops to $17.50 for the first time (Save 23%)",
+      "published_utc": "2026-10-23T16:28:45Z",
+      "source": "NewsAPI/9to5Toys",
+      "url": "http://9to5toys.com/2026/10/23/astorgos-magnetic-apple-watch-band/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Ti West\u2019s New Short \u2018Remnants\u2019 Is the First Fully Immersive Apple Horror Film. What Does It Say About the Future of Movies?",
+      "published_utc": "2026-10-23T16:30:00Z",
+      "source": "NewsAPI/Variety",
+      "url": "https://variety.com/2026/digital/columns/ti-west-remnants-review-apple-immersive-horror-film-1236918255/",
+      "is_synthetic": false
+    },
+    {
+      "title": "How to enable sign language support for Apple TV",
+      "published_utc": "2026-10-23T16:30:10Z",
+      "source": "NewsAPI/Idownloadblog.com",
+      "url": "https://www.idownloadblog.com/2026/10/23/apple-tv-sign-language/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple's $2,000 iPhone Duo Debuts With Limited Supply",
+      "published_utc": "2026-10-23T16:40:40Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=8175bd6bfd1f6eac64b0c837b4d2ce5f7db41d23ffbe510d04ffb1134b87bed3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple and Alphabet are sending Wall Street different signals",
+      "published_utc": "2026-10-23T16:47:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7182ddbddfea65c505aa6f1f6f1b0c911331c5dbc3c07b80ad66f48ab3b55690",
+      "is_synthetic": false
+    },
+    {
+      "title": "6' Xnewcable 3-in-1 USB-A Nylon Braided Charging Cable (Apple Watch, Lighting & USB-C) $3.99 + Free Shipping w/ Prime or on $35+",
+      "published_utc": "2026-10-23T17:06:49Z",
+      "source": "NewsAPI/Slickdeals.net",
+      "url": "https://slickdeals.net/f/20198262-6-xnewcable-3-in-1-usb-a-nylon-braided-charging-cable-apple-watch-lighting-usb-c-3-99-free-shipping-w-prime-or-on-35",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Music\u2019s iPod easter egg",
+      "published_utc": "2026-10-23T17:08:24Z",
+      "source": "NewsAPI/Aresluna.org",
+      "url": "https://unsung.aresluna.org/apples-ipod-recreation/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple revives the original iPod as an Apple Music easter egg - The Verge",
+      "published_utc": "2026-10-23T17:12:39Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186428662",
+      "is_synthetic": false
+    },
+    {
+      "title": "iPhone Duo arrives at Apple Store locations worldwide - Apple",
+      "published_utc": "2026-10-23T17:12:49Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186428670",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple India revenue crosses \u20b91 lakh crore in FY26, net profit rises 66%",
+      "published_utc": "2026-10-23T17:14:44Z",
+      "source": "NewsAPI/BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/apple-india-revenue-crosses-1-lakh-crore-in-fy26-net-profit-rises-66/article71617571.ece",
+      "is_synthetic": false
+    },
+    {
+      "title": "The Apple iPhone Duo Is a \u2018Productivity Powerhouse.\u2019 Here\u2019s Why It\u2019s So Useful, Despite 2 Main Flaws",
+      "published_utc": "2026-10-23T17:16:53Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/e9079c29e0bdc69f",
+      "is_synthetic": false
+    },
+    {
+      "title": "$1399 | 13-Inch Apple MacBook Air Laptop with M5 chip (16GB RAM, 1TB SSD, Starlight) at Amazon (0 replies)",
+      "published_utc": "2026-10-23T17:17:33Z",
+      "source": "NewsAPI/Slickdeals.net",
+      "url": "https://slickdeals.net/f/20198316-1399-13-inch-apple-macbook-air-laptop-with-m5-chip-16gb-ram-1tb-ssd-starlight-at-amazon",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple\u2019s iPhone Duo shows encouraging early demand signals, with third-party sales data still to come",
+      "published_utc": "2026-10-23T17:22:03Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=a6bab19642566178d15d4edf4aa40e11b973da68c50afa407e0c88dddd21b697",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple finally folded!",
+      "published_utc": "2026-10-23T17:27:01Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/752959d3c4c46312",
+      "is_synthetic": false
+    },
+    {
+      "title": "Here\u2019s How Much You Would Have Made Owning Apple Stock In The Last 15 Years",
+      "published_utc": "2026-10-23T17:30:14Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=49d695d820e8ff64ad1f0cb0007756eab14599730ce1d4ec93cd85149e2c8e3d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Stock Looks Ripe For A High-Risk, Short-Term Options Trade",
+      "published_utc": "2026-10-23T17:32:13Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1b360e374f5d7ee8a2af030bbe757be3dab341fb64ed23df5e6d27e2926432b0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Excited Apple fans flip out over new iPhone Duo release - 6abc Philadelphia",
+      "published_utc": "2026-10-23T17:32:35Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186428850",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple publishes iPhone Duo support documents covering hinge, Touch ID, cases, more",
+      "published_utc": "2026-10-23T17:34:43Z",
+      "source": "NewsAPI/9to5Mac",
+      "url": "https://9to5mac.com/2026/10/23/apple-publishes-iphone-duo-support-documents-covering-hinge-touch-id-cases-more/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple iPad Duo foldable tablet taking design cues from Huawei MateBook Fold",
+      "published_utc": "2026-10-23T17:41:00Z",
+      "source": "NewsAPI/Notebookcheck.net",
+      "url": "https://www.notebookcheck.net/Apple-iPad-Duo-foldable-tablet-taking-design-cues-from-Huawei-MateBook-Fold.1432455.0.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple foldable tablet taking cues from Huawei",
+      "published_utc": "2026-10-23T17:41:00Z",
+      "source": "NewsAPI/Notebookcheck.net",
+      "url": "https://www.notebookcheck.net/Apple-foldable-tablet-taking-cues-from-Huawei.1432455.0.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple taking foldable tablet cues from Huawei",
+      "published_utc": "2026-10-23T17:41:00Z",
+      "source": "NewsAPI/Notebookcheck.net",
+      "url": "https://www.notebookcheck.net/Apple-taking-foldable-tablet-cues-from-Huawei.1432455.0.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "You can still score a single 2026 Apple AirTag 2 down at Amazon all-time low pricing",
+      "published_utc": "2026-10-23T17:46:00Z",
+      "source": "NewsAPI/9to5Toys",
+      "url": "http://9to5toys.com/2026/10/23/single-2026-apple-airtag-2-amazon-best-price/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple India revenue grows 32% to cross \u20b91 trillion mark in FY26: Tofler",
+      "published_utc": "2026-10-23T17:46:00Z",
+      "source": "NewsAPI/Business Standard",
+      "url": "https://www.business-standard.com/companies/news/apple-india-revenue-grows-32-to-cross-1-trillion-mark-in-fy26-tofler-126102301658_1.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple invests in 14,000 acres of California redwood forest; How tech giant is helping restore wildlife habitats",
+      "published_utc": "2026-10-23T17:47:09Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://economictimes.indiatimes.com/magazines/panache/apple-invests-in-14000-acres-of-california-redwood-forest-how-tech-giant-is-helping-restore-wildlife-habitats/articleshow/135151326.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple India revenue grows 32% to cross Rs 1 lakh crore mark in FY26",
+      "published_utc": "2026-10-23T17:48:57Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://economictimes.indiatimes.com/tech/technology/apple-india-revenue-grows-32-to-cross-rs-1-lakh-crore-mark-in-fy26/articleshow/135152541.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "How to watch FORMULA 1 this weekend, stream 2026 F1 Austin race on Apple TV",
+      "published_utc": "2026-10-23T17:52:56Z",
+      "source": "NewsAPI/USA Today",
+      "url": "https://www.usatoday.com/story/shopping/sports/streaming/2026/10/23/how-to-watch-f1-austin-race-stream-2026-us-grand-prix-apple-tv/92395385007/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple fanatics line up overnight for new foldable iPhone Duo \u2014 but not everyone left a happy customer - New York Post",
+      "published_utc": "2026-10-23T17:53:06Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186429034",
+      "is_synthetic": false
+    },
+    {
+      "title": "iPhone Duo Brings Back Long Lines at Apple Stores",
+      "published_utc": "2026-10-23T17:56:01Z",
+      "source": "NewsAPI/MacRumors",
+      "url": "https://www.macrumors.com/2026/10/23/iphone-duo-long-lines-at-apple-stores/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Is About to Overtake Nvidia Again as the World\u2019s Most Valuable Stock as AI Rout Grows",
+      "published_utc": "2026-10-23T17:56:22Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2dbc8dbaf1b3a3f2c3ec9d1e01141232feb177edfa56e4f5c1fd28ca04bc5ca8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Check Out Apple Music\u2019s Hidden, Fully Interactive iPod Page",
+      "published_utc": "2026-10-23T18:04:19Z",
+      "source": "NewsAPI/iPhone in Canada",
+      "url": "https://www.iphoneincanada.ca/2026/10/23/check-out-apple-musics-hidden-fully-interactive-ipod-page/",
+      "is_synthetic": false
+    },
+    {
+      "title": "HomeKit Weekly: SwitchBot\u2019s new light bars bring 12-zone color to Apple Home",
+      "published_utc": "2026-10-23T18:07:00Z",
+      "source": "NewsAPI/9to5Mac",
+      "url": "https://9to5mac.com/2026/10/23/switchbots-new-light-bars-bring-12-zone-color-to-apple-home/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Other Barks & Bites for Friday, October 23: EUIPO Announces Record Number of Counterfeits Seized in 2025; EPO Study Shows Growing Importance of Tech Transfer Offices; and Taction Seeks to Add Damages to $5.7 Billion Apple Infringement Verdict",
+      "published_utc": "2026-10-23T18:15:05Z",
+      "source": "NewsAPI/IPWatchdog.com",
+      "url": "https://ipwatchdog.com/2026/10/23/other-barks-epo-study-shows-growing-importance-of-tech-transfer-offices-and-taction-seeks-to-add-damages/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple India Revenue Jumps 32 Per Cent To Cross \u20b91 Lakh Crore In FY26; Net Profit Rises 66 Pc",
+      "published_utc": "2026-10-23T18:22:48Z",
+      "source": "NewsAPI/Free Press Journal",
+      "url": "https://www.freepressjournal.in/business/apple-india-revenue-jumps-32-per-cent-to-cross-1-lakh-crore-in-fy26-net-profit-rises-66-pc",
+      "is_synthetic": false
+    },
+    {
+      "title": "Australian court orders Apple to open iPhone to rival App Stores and alternative payments",
+      "published_utc": "2026-10-23T18:25:11Z",
+      "source": "NewsAPI/Macdailynews.com",
+      "url": "https://macdailynews.com/2026/10/23/australian-court-orders-apple-to-open-iphone-to-rival-app-stores-and-alternative-payments/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk's $1B Skydance Investment",
+      "published_utc": "2026-10-23T18:33:20Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b3aadcf4a09065b9098ca881b17e73120bf61ceec03f614c1957fa813c27b13e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Is Up 28% This Year: Take Profits, or Hold On for the Ride?",
+      "published_utc": "2026-10-23T18:33:48Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f679afade98b1b481cd4eef606cf94d0bc9749abd42071bfae07349f3f1d5683",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Named Qnity as a New Domestic Manufacturing Partner. This Is a Meaningful Win for Q Stock... But It Must Pass 1 More Test.",
+      "published_utc": "2026-10-23T18:35:23Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7dba4830ed8f9a2838029151f84e3d719a25604ffd989af5aabac3730ac23da4",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Apple Health Data Revealed About My Cycling Crash",
+      "published_utc": "2026-10-23T18:53:57Z",
+      "source": "NewsAPI/TidBITS",
+      "url": "https://tidbits.com/2026/10/23/what-apple-health-data-revealed-about-my-cycling-crash/",
+      "is_synthetic": false
+    },
+    {
+      "title": "The iPhone Duo Launch Kicks Off a Crucial Few Weeks for Apple",
+      "published_utc": "2026-10-23T19:03:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=d785010198f95cde7609b110185876b490a53c6cc083289353e226aeb037f1b1",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Store in UK Reopens With New Design on iPhone Duo Launch Day",
+      "published_utc": "2026-10-23T19:10:52Z",
+      "source": "NewsAPI/MacRumors",
+      "url": "https://www.macrumors.com/2026/10/23/apple-southgate-reopens/",
+      "is_synthetic": false
+    },
+    {
+      "title": "25 Years of Apple iPod: A Visual History",
+      "published_utc": "2026-10-23T19:19:50Z",
+      "source": "NewsAPI/PCMag.com",
+      "url": "https://uk.pcmag.com/apple-serie/136475/apple-ipod-25th-anniversary-visual-history",
+      "is_synthetic": false
+    },
+    {
+      "title": "This week\u2019s best Apple deals: Apple TV 4K, MacBook Pro $900 off, AirPods, Pencil, AirPods, more",
+      "published_utc": "2026-10-23T19:21:32Z",
+      "source": "NewsAPI/9to5Toys",
+      "url": "http://9to5toys.com/2026/10/23/this-week-best-apple-deals-tv-4k-airpods/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Amazon - MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Apple Cider, 12.5 fl oz, 3 Pack $11.97",
+      "published_utc": "2026-10-23T19:22:06Z",
+      "source": "NewsAPI/Dealcatcher.com",
+      "url": "https://www.dealcatcher.com/deals/health-beauty/personal-care/clean-day-liquid-hand-apple-fl-pack-436760",
+      "is_synthetic": false
+    },
+    {
+      "title": "Top Stock Reports for Apple, Berkshire Hathaway & Goldman Sachs",
+      "published_utc": "2026-10-23T19:25:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=545b3fc8aeb74968aa0ef0b69987b1cd4e7d014a0b4efcd8da0706b2f6ab895e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Seeds Updated watchOS 27.2 Release Candidate",
+      "published_utc": "2026-10-23T19:28:10Z",
+      "source": "NewsAPI/MacRumors",
+      "url": "https://www.macrumors.com/2026/10/23/apple-seeds-watchos-27-2-rc-2/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Watch Ultra 4 review: Another triumph",
+      "published_utc": "2026-10-23T19:30:00Z",
+      "source": "NewsAPI/TechRadar",
+      "url": "https://www.techradar.com/health-fitness/smartwatches/apple-watch-ultra-4-review",
+      "is_synthetic": false
+    },
+    {
+      "title": "DEPH Labs Appoints Lisa Loud as CEO to Accelerate Privacy-Centric Precision Health and Biological Age Testing",
+      "published_utc": "2026-10-23T19:36:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=d144ce0342728dc74cf435d393f5cf78efd38b1d429af5f38dd095335a047035",
+      "is_synthetic": false
+    },
+    {
+      "title": "A throwback to early iPhone launches: iPhone Duo brings back Apple Store queues",
+      "published_utc": "2026-10-23T19:43:00Z",
+      "source": "NewsAPI/Notebookcheck.net",
+      "url": "https://www.notebookcheck.net/A-throwback-to-early-iPhone-launches-iPhone-Duo-brings-back-Apple-Store-queues.1432489.0.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Report: Apple gains ground in China as smartphone shipments hit 14-year low in Q3",
+      "published_utc": "2026-10-23T19:50:23Z",
+      "source": "NewsAPI/9to5Mac",
+      "url": "https://9to5mac.com/2026/10/23/report-apple-gains-ground-in-china-as-smartphone-shipments-hit-14-year-low-in-q3/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Show HN: Apple-design-hig agent skill, DocC updater CLI, and MCP server",
+      "published_utc": "2026-10-23T19:51:52Z",
+      "source": "NewsAPI/Github.com",
+      "url": "https://github.com/mr8lu/apple-design-hig",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple tests iPhone Duo 2 prototypes with under-display Face ID",
+      "published_utc": "2026-10-23T20:00:13Z",
+      "source": "NewsAPI/Macdailynews.com",
+      "url": "https://macdailynews.com/2026/10/23/apple-tests-iphone-duo-2-prototypes-with-under-display-face-id/",
+      "is_synthetic": false
+    },
+    {
+      "title": "I tried a $20 AirTag alternative, and Apple has some catching up to do",
+      "published_utc": "2026-10-23T20:01:18Z",
+      "source": "NewsAPI/MakeUseOf",
+      "url": "https://www.makeuseof.com/i-tried-a-20-airtag-alternative-and-apple-has-some-catching-up-to-do/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple iPhone Duo Made for Hollywood Streaming Services like Netflix",
+      "published_utc": "2026-10-23T20:03:59Z",
+      "source": "NewsAPI/Hollywood Reporter",
+      "url": "http://www.hollywoodreporter.com/business/digital/apple-iphone-duo-hollywood-streaming-optimized-1236739014/",
+      "is_synthetic": false
+    },
+    {
+      "title": "iPhone Duos listed for resale up to $10K as Apple stores sell out within hours on launch day",
+      "published_utc": "2026-10-23T20:06:24Z",
+      "source": "NewsAPI/New York Post",
+      "url": "https://nypost.com/2026/10/23/tech/iphone-duos-listed-for-10k-resale-amid-launch-day-buying-binge/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Store Pickup for iPhone Duo Starting to Resume But Very Limited",
+      "published_utc": "2026-10-23T20:16:18Z",
+      "source": "NewsAPI/MacRumors",
+      "url": "https://www.macrumors.com/2026/10/23/iphone-duo-apple-store-pickup-resuming/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Formula 1 gets Dolby Atmos support on Apple TV in the U.S. starting today",
+      "published_utc": "2026-10-23T20:23:43Z",
+      "source": "NewsAPI/9to5Mac",
+      "url": "https://9to5mac.com/2026/10/23/formula-1-gets-dolby-atmos-support-on-apple-tv-in-the-u-s-starting-today/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple celebrates iPod\u2019s 25th anniversary with virtual music player",
+      "published_utc": "2026-10-23T20:36:52Z",
+      "source": "NewsAPI/Cult of Mac",
+      "url": "https://www.cultofmac.com/news/ipod-25th-anniversary-virtual-music-player",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Music\u2019s New Look",
+      "published_utc": "2026-10-23T20:37:43Z",
+      "source": "NewsAPI/Mjtsai.com",
+      "url": "https://mjtsai.com/blog/2026/10/23/apple-musics-new-look/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Friday\u2019s Apple Books and audiobook deals from $1",
+      "published_utc": "2026-10-23T20:49:37Z",
+      "source": "NewsAPI/9to5Toys",
+      "url": "http://9to5toys.com/2026/10/23/apple-books-deals-elen-for-camelots-honor/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Using an Apple Pencil With the iPhone Duo: What to Know",
+      "published_utc": "2026-10-23T20:49:57Z",
+      "source": "NewsAPI/MacRumors",
+      "url": "https://www.macrumors.com/2026/10/23/iphone-duo-apple-pencil/",
+      "is_synthetic": false
+    },
+    {
+      "title": "3 Portfolio-Worthy Stocks Hitting 52-Week Highs: AAPL, LLY & KO",
+      "published_utc": "2026-10-23T20:59:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f04a55b6b65dc12f321f20143f46b49e8a787cce7587a12230c7a35976fc91f9",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Music hides interactive iPod as 25th anniversary Easter egg \u2014 you can even play Breakout",
+      "published_utc": "2026-10-23T21:00:03Z",
+      "source": "NewsAPI/Macdailynews.com",
+      "url": "https://macdailynews.com/2026/10/23/apple-music-hides-interactive-ipod-as-25th-anniversary-easter-egg-you-can-even-play-breakout/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Stock Lags Apple Because Of \u2018Communications Problem,\u2019 Says Investor Gary Black",
+      "published_utc": "2026-10-23T21:11:56Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1a32ae511329471acda20b1207114e05fe001cf6483bfd786481844cbe82e4f7",
+      "is_synthetic": false
+    },
+    {
+      "title": "$1599* | 13-Inch Apple MacBook Air Laptop with M5 chip (24GB RAM, 1TB SSD, Midnight) at Amazon",
+      "published_utc": "2026-10-23T21:24:06Z",
+      "source": "NewsAPI/Slickdeals.net",
+      "url": "https://slickdeals.net/f/20199135-1599-13-inch-apple-macbook-air-laptop-with-m5-chip-24gb-ram-1tb-ssd-midnight-at-amazon",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple TV - Kiki's Delivery Service - $5.99 (lowest ever)",
+      "published_utc": "2026-10-23T21:46:40Z",
+      "source": "NewsAPI/Slickdeals.net",
+      "url": "https://slickdeals.net/f/20199207-apple-tv-kiki-s-delivery-service-5-99-lowest-ever",
+      "is_synthetic": false
+    },
+    {
+      "title": "Will Apple Take Over Your (Smart) Home?",
+      "published_utc": "2026-10-23T21:50:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e146adee7ed6f5dcffaccda44facbc11367a369e42aa36fbcdec298f9cc6f6e9",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Watch Series 12 review: The best (mainline) Apple Watch in years?",
+      "published_utc": "2026-10-23T22:00:00Z",
+      "source": "NewsAPI/TechRadar",
+      "url": "https://www.techradar.com/health-fitness/smartwatches/apple-watch-series-12-review",
+      "is_synthetic": false
+    },
+    {
+      "title": "Dark Matter season 2's penultimate episode teases that the Apple TV series could end forever next week",
+      "published_utc": "2026-10-23T22:00:01Z",
+      "source": "NewsAPI/Winter is Coming",
+      "url": "https://winteriscoming.net/dark-matter-season-2-penultimate-episode-teases-apple-tv-series-end-forever-next-week",
+      "is_synthetic": false
+    },
+    {
+      "title": "Lines wrap around Apple flagship store on Fifth Avenue in Midtown for new iPhone Duo release - ABC7 New York",
+      "published_utc": "2026-10-23T22:12:41Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186431334",
+      "is_synthetic": false
+    },
+    {
+      "title": "Couple buy a California apple farm and build a cider business",
+      "published_utc": "2026-10-23T22:28:00Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://timesofindia.indiatimes.com/real-estate/news/an-la-advertising-couple-bought-a-925000-california-farm-with-no-house-turned-its-barn-loft-into-a-home-for-100000-and-built-an-apple-orchard-and-cider-business-into-a-family-destination/articleshow/135122821.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "S&P 500, Dow Drop As Elevated Oil Prices Stoke Inflation Fears Ahead Of Fed Meeting Next Week \u2014 AAPL, AXP, CART, UBER In Focus",
+      "published_utc": "2026-10-23T22:35:57Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=80bbd637676f4f2dc8208719fb33387328a1fb3edcd3295ba57ccef3aea9c748",
+      "is_synthetic": false
+    },
+    {
+      "title": "YMMV Apple iPhone 18 Pro Max Silicone Case with MagSafe \u00e2\u0080\u0093 Navy Blue \u00e2\u0080\u008b\u00e2\u0080\u008b\u00e2\u0080\u008b\u00e2\u0080\u008b\u00e2\u0080\u008b\u00e2\u0080\u008b\u00e2\u0080\u008b | Lightweight Phone Case, Wireless Charging Compatible, Smooth Matte Finish $22.98 (1 replies)",
+      "published_utc": "2026-10-23T22:47:07Z",
+      "source": "NewsAPI/Slickdeals.net",
+      "url": "https://slickdeals.net/f/20199399-ymmv-apple-iphone-18-pro-max-silicone-case-with-magsafe-navy-blue-lightweight-phone-case-wireless-charging-compatible-smooth-matte-finish-22-98",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple Store Pickup for iPhone Duo Starting to Resume But Very Limited - MacRumors",
+      "published_utc": "2026-10-23T22:53:12Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186431702",
+      "is_synthetic": false
+    },
+    {
+      "title": "NVIDIA vs. AMD vs. Apple \u2014 Here\u2019s What the Numbers Actually Say About Which AI Machine Is Right For You",
+      "published_utc": "2026-10-23T23:30:00Z",
+      "source": "NewsAPI/Entrepreneur",
+      "url": "https://www.entrepreneur.com/business-news/nvidia-vs-amd-vs-apple-heres-what-the-numbers-actually-say-about-which-ai-machine-is-right-for-you",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple exploring fix for Safari\u2019s cramped layout on the iPhone Duo\u2019s outer display",
+      "published_utc": "2026-10-23T23:50:49Z",
+      "source": "NewsAPI/9to5Mac",
+      "url": "https://9to5mac.com/2026/10/23/apple-exploring-fix-for-safaris-cramped-layout-on-the-iphone-duos-outer-display/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Scalpers offer Apple iPhone Duo buyers hundreds extra outside Beijing launch - CNBC",
+      "published_utc": "2026-10-23T23:52:26Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186432116",
+      "is_synthetic": false
+    }
+  ]
+}

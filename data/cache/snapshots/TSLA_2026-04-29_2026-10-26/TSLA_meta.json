@@ -1,0 +1,43 @@
+{
+  "ticker": "TSLA",
+  "generated_at": "2026-10-26T14:08:01.593990+00:00",
+  "window": {
+    "ticker": "TSLA",
+    "request_start": "2026-04-29",
+    "request_end": "2026-10-26",
+    "eval_start": "2026-04-29",
+    "eval_end": "2026-10-26",
+    "warmup_start": "2026-02-17",
+    "warmup_trading_days": 50,
+    "evaluation_trading_days": 125
+  },
+  "fundamentals_source": "yfinance",
+  "rows": {
+    "market": 175,
+    "warmup": 50,
+    "evaluation": 125,
+    "news": 11719
+  },
+  "news_sources": {
+    "finnhub": 11431,
+    "newsapi": 420,
+    "yfinance": 0,
+    "synthetic": 0,
+    "cached_previous": 319,
+    "total_in_window": 11719
+  },
+  "files": {
+    "TSLA_market.csv": {
+      "bytes": 47540,
+      "sha256": "b845c074116213ad1d6596ec31a2985b62c2f51c8900066b6587fb9768f40d4c"
+    },
+    "TSLA_fundamentals_daily.csv": {
+      "bytes": 17092,
+      "sha256": "cd3044a35b9bcab899cd2da6035e5c526ae1b8d75771fc4e2f3e1f0931b33bc2"
+    },
+    "TSLA_news_raw.json": {
+      "bytes": 3970854,
+      "sha256": "91038a5d113f1e932895661f89a070a84ecbc17e42a7c92bc02b1214634d2152"
+    }
+  }
+}

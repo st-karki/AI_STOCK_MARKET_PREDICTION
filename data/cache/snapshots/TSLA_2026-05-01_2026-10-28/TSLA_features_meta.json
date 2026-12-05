@@ -1,0 +1,46 @@
+{
+  "ticker": "TSLA",
+  "generated_at": "2026-10-28T14:52:57.645283+00:00",
+  "scorer": "ProsusAI/finbert",
+  "rows": {
+    "total": 175,
+    "warmup": 50,
+    "evaluation": 125,
+    "labelled_evaluation": 124
+  },
+  "label_balance": {
+    "up": 61,
+    "down": 63,
+    "up_share": 0.4919
+  },
+  "news": {
+    "raw": 12521,
+    "scored": 1399,
+    "scored_input": 1399,
+    "max_per_day": 8,
+    "coverage_days": 175,
+    "evaluation_days": 125,
+    "evaluation_days_with_news": 125,
+    "total": 12521,
+    "rolled_after_close": 2505,
+    "rolled_non_trading": 1476,
+    "dropped": 0,
+    "kept": 12521
+  },
+  "features": [
+    "sentiment_raw",
+    "sentiment_momentum_3d",
+    "headline_volume",
+    "pe_ratio",
+    "roe",
+    "debt_to_equity",
+    "profit_margin",
+    "rsi_14",
+    "sma_ratio"
+  ],
+  "window": {
+    "eval_start": "2026-05-01",
+    "eval_end": "2026-10-28",
+    "warmup_start": "2026-02-19"
+  }
+}

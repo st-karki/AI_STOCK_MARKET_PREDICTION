@@ -1,0 +1,2251 @@
+{
+  "ticker": "TSLA",
+  "window": {
+    "start": "2026-02-17",
+    "end": "2026-10-23"
+  },
+  "fetched_at": "2026-10-26T13:26:36.547721+00:00",
+  "sources": {
+    "finnhub": 247,
+    "newsapi": 98,
+    "yfinance": 0,
+    "synthetic": 0,
+    "cached_previous": 237,
+    "total_in_window": 319
+  },
+  "items": [
+    {
+      "title": "Tesla's Third Quarter Was Just OK. These Numbers Show How.",
+      "published_utc": "2026-10-21T22:16:29Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=52c805495d9a894806f287127c87933bdaa5e50461e30b3a91a2b36d8d77e879",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla's OK Quarter: High Valuation Meets Big AI Ambitions",
+      "published_utc": "2026-10-21T22:26:19Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=46cfe28cceb5b1ad3d6ec1f6082421a553da782802e8c40113ef48615c3e5db9",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Earnings Beat, FSD Revenue Strong, But TSLA Falls With Elon Musk On Call (Live Coverage)",
+      "published_utc": "2026-10-21T22:44:52Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0ad9aa2f4751e73ae4353ed8418da0e2221b38dd4d5fa66a45edeaa90f2ebc5e",
+      "is_synthetic": false
+    },
+    {
+      "title": "S&P 500, Nasdaq Gain, Powered By Meta, Tesla Stock \u2014 SPCX, META, TSLA, SKYD, IBM In Focus",
+      "published_utc": "2026-10-21T23:15:19Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=cb984dff87c16cb0fb9dc5bdb0ae874b9a3b6de4e0696a3acc91bdec5631af8e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Teradyne, Vishay Intertechnology, Allegro MicroSystems, Entegris, and AMD shares are soaring, what you need to know",
+      "published_utc": "2026-10-21T23:18:39Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=9c16256bf7810db8a068f4b7675cb5e907b1469fdd3a824ee1c0a29e605ef853",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX shares soar on possible tie-up with Tesla",
+      "published_utc": "2026-10-21T23:23:23Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=967b3ef0d1aba9da774b5b149d41199f4daa474a56479b401e1fc6c437a12667",
+      "is_synthetic": false
+    },
+    {
+      "title": "Dow Jones Futures Fall; Meta, Tesla Are Earnings Movers After SpaceX Leads Bullish Nasdaq Move",
+      "published_utc": "2026-10-21T23:47:05Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=bb8894261797409579740ca7fe2a2822b7f753b5728daf56ca42e37c64858526",
+      "is_synthetic": false
+    },
+    {
+      "title": "Western Digital, Nova, Amtech, Monolithic Power Systems, and Texas Instruments shares skyrocket, what you need to know",
+      "published_utc": "2026-10-21T23:50:39Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f6fa8dce563dd44a89d9545727c15418eeed7e26bb6ebcb4cc0785938862fe44",
+      "is_synthetic": false
+    },
+    {
+      "title": "Review & Preview: Here We Go Ag-AI-n",
+      "published_utc": "2026-10-21T23:55:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=096eedeac1e21063ea6537d00468ca4bd3afed74e2910f5cc971dc0b4a5186a7",
+      "is_synthetic": false
+    },
+    {
+      "title": "TSLA Stock Reverses After-Hours Gains As Tesla Cuts Full-Year Capex Guidance To $20B, Musk Tempers Optimus Timeline",
+      "published_utc": "2026-10-21T23:56:49Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2fcaa78aa0ee6ffd1b3ed5d245efdf213af005bdfe84e877c4c6f8d53e6b8bb3",
+      "is_synthetic": false
+    },
+    {
+      "title": "MACOM, Semtech, FormFactor, Penguin Solutions, and Seagate stocks trade up, what you need to know",
+      "published_utc": "2026-10-21T23:58:39Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1018d0f1eea16329a3ccf653a61cb5348be8708c052c9ed0f31a4416cc97f2aa",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Tesla (TSLA) Said on Its Q3 Earnings Call",
+      "published_utc": "2026-10-22T00:04:13Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e36fc285d13ced7350eeed721241c21d8d45861797fd8d2882495db915d5fdb4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Semi enters volume production as 2027 rollout approaches",
+      "published_utc": "2026-10-22T00:16:11Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b18aeecf1d39c1808d14af9e113701041fdc1cd1dd3b96484df9bbbffe5ffa2e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla says it will start selling Cybercabs by end of year",
+      "published_utc": "2026-10-22T00:17:54Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=35115e6b7d19241e0fc40c7adc7b29ba9ca2873c74f22e340532bf9a496b957c",
+      "is_synthetic": false
+    },
+    {
+      "title": "3 AI Infrastructure Stocks Retail Investors May Be Watching After Tesla SpaceX Merger Talk",
+      "published_utc": "2026-10-22T01:20:34Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e4b114b33e5b4712cf02436dab5034ed459ad1ceb5cd68e8c3242e42173a04a4",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Does Intel (INTC) Joining The Terafab AI Chip Project Mean?",
+      "published_utc": "2026-10-22T01:22:48Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e1dcb0c7296ce9f22232951d2d27aa0e18838fafc8aa40f79104ea99f6665c04",
+      "is_synthetic": false
+    },
+    {
+      "title": "U.S. stock futures fall as investors weigh Tesla, Meta earnings",
+      "published_utc": "2026-10-22T01:40:50Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=061dd894063b1f32d6ef1640f1e3b6e3a76985130c273f2b0f3d1082f2210839",
+      "is_synthetic": false
+    },
+    {
+      "title": "'Musk\u2019s Public Endorsement Of SpaceX-Tesla Deal May Throw A Wrench In Talks' - Reuters Exclusive",
+      "published_utc": "2026-10-22T01:43:09Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=2c9c89a6fc754a6861a3c53c255b28fe2cb577f45535699d829244078f09e6de",
+      "is_synthetic": false
+    },
+    {
+      "title": "TSLA, SPCX Slip Overnight: Musk Reportedly Pushes Merger Before Trump\u2019s Exit \u2014 ARK Sees Tesla Holders \u20185x Better Off\u2019 By 2036",
+      "published_utc": "2026-10-22T01:44:22Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4b696da95f6bf98c02c5a416ea7c7ee55bdfea8e49f22b1b85de74a049572c79",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla\u2019s Cybercab Fleet Expands Tenfold in Just a Month, Elon Musk Says Driverless Mileage Is Growing \u2018Like a Rocket Going to Orbit\u2019",
+      "published_utc": "2026-10-22T01:46:33Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=a597eb68ef978134ef1af5b06304c6a5f4bd9a3c05ed1a5da1bf8172e7069fc0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "published_utc": "2026-10-22T02:08:59Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=b68819ed36846cfebf965a4b1f5a7cf5f60f62a4b3fefd245f22c7e2ac75abec",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla September Registrations Rise 72.5% YoY To 68,776 Across EU, EFTA And UK; Jan-Sep Up 50.0% To 260,575, Market Share 2.5% Vs 1.7%",
+      "published_utc": "2026-10-22T02:37:25Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=f783b74118c9bec891cab6f529ff4275085041fd634a342785a0c3270806b3ef",
+      "is_synthetic": false
+    },
+    {
+      "title": "Asian stocks back in retreat as tech mood sours again",
+      "published_utc": "2026-10-22T02:41:29Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f782b746f599e1026b563ef0a28dc977472ead2fffbed0587044c8fd9155aa1a",
+      "is_synthetic": false
+    },
+    {
+      "title": "How Are Dow, S&P 500, Nasdaq Futures Trading After META, TSLA Earnings?",
+      "published_utc": "2026-10-22T03:11:10Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=60133aeb982309e8301b5283a3d3effb082ec1f309ad7d0112729532a151236a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why Tesla Stock Is Putting AI Infrastructure Leaders On More Watchlists",
+      "published_utc": "2026-10-22T03:17:24Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c607a89cc679117444efa037676c31efe620a3c97be0de19e77026bdc994777d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Gene Munster Says Tesla FSD Is at an \u2018Inflection Point\u2019 as TSLA AI Lead Says Rivals Can\u2019t 'Match It' for Years\u2014Dan Ives Hails 75%+ Attach Rate",
+      "published_utc": "2026-10-22T03:24:41Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=66a6da2bc8e8276fb2139f29dd89612d4c812643906da7f078bcb12db343e5da",
+      "is_synthetic": false
+    },
+    {
+      "title": "Barclays' Singh on Asian Equity Markets",
+      "published_utc": "2026-10-22T03:47:42Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0ad4ce21897d61f42ab2f13cc140e794cb25cfaca3814a9a957d4c7344214a54",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla, Lockheed Martin And 3 Stocks To Watch Heading Into Thursday",
+      "published_utc": "2026-10-22T04:00:21Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=cb12800d2b2854011b08dc2e8bc86f2be480632c937c2548033ed665437d7124",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Doesn\u2019t Sell a Single Bitcoin in Q3 as Crypto Stash Jumps 42% to $962 Million",
+      "published_utc": "2026-10-22T04:04:38Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0be8aeb6a81fc398441168c5bb97e7c36336754987422981634dd895ffa072df",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Asian supplier shares fall after mixed Q3 earnings, cautious outlook",
+      "published_utc": "2026-10-22T04:07:33Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=26958e3242010b15f8b41ed8eb8e4695de3e4339415b73999d91341b1043844e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla, Nvidia To Invest 3.7 Trillion Won ($2.8B) In Samsung Electro-Mechanics For AI Semiconductor Substrates",
+      "published_utc": "2026-10-22T04:15:53Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=b9a469e70757d6359ebccf2c46cf2ad5dd94286c38d9349ac9cbb767916a20d3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Asia stocks slide as AI jitters hit Korean chipmakers",
+      "published_utc": "2026-10-22T04:25:43Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2265d0fca758d355d4013f97b654ba87a7b0e8cf8330aa4f87198d64ad78c56a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Cybercabs Could Reach Customers by End of 2026, but Elon Musk Says Vast Majority Will Be TSLA-Owned",
+      "published_utc": "2026-10-22T04:34:55Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a606b111386ac11eb4d1ef546fcdc4bbd29a68d5eecda90c4b0f07dfbee9cc66",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk says Tesla vehicle demand exceeding production ahead of Dallas Cybercab launch",
+      "published_utc": "2026-10-22T04:38:12Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=581516a4d16ad149b30e3a7355c4af182395237542ad9429a1b8f005c2094ed2",
+      "is_synthetic": false
+    },
+    {
+      "title": "European auto sales rise 10% in Sept; EVs, hybrids lead",
+      "published_utc": "2026-10-22T05:01:06Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=39ab2b7fe8ea725703f7a42d01966bd57cd9d76126f86871965c8418b9b6abae",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why QuantumScape Shares Are Trading Higher By 9%; Here Are 20 Stocks Moving Premarket",
+      "published_utc": "2026-10-22T05:08:58Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=33838aeafbb81802787b8f71669e7ca3bce165938f08374ce030688c610dd235",
+      "is_synthetic": false
+    },
+    {
+      "title": "Michael Burry Is Betting Against These 4 AI Stocks. Is He Right?",
+      "published_utc": "2026-10-22T05:20:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c52692b0eaec770322041cf971a6f7f181cd7240665e126ae71987ece5361034",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk\u2019s endorsement of SpaceX-Tesla merger sparks insider concerns- Reuters",
+      "published_utc": "2026-10-22T05:22:16Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4d6dd98a1fcace17776694e72aa3e7ac8f335b011593dad008b295b5caaa5f11",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk Met Xi Jinping and Took Tesla FSD to China \u2014 Now His CFO Says Getting the Green Light for Unsupervised Driving Is \u2018Hard\u2019",
+      "published_utc": "2026-10-22T05:23:35Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=d88e1090aad62cbeb2e133fe7a4529ee2d05aad59e36ea2628e305febcf45028",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk Says He'd Be 'Stunned' If Any Robot Rivals Optimus At Launch: Gene Munster Calls It A Tesla 'Call Option' With 'Massive Value'",
+      "published_utc": "2026-10-22T05:28:03Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7a54927b7fd52acd6940fd3904880ce280ce4d2063a626c40960b93ffdc3a14e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk's SpaceX Could Become World's First $10 Trillion Company, Early Investor Says",
+      "published_utc": "2026-10-22T05:39:41Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=4c6953263ea5c5e38e8dfa4cea35e5769f5c9a102c36cf48b7e2fb699ae26ba4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla's profit drops as it explores a possible merger with Musk's other public company, SpaceX",
+      "published_utc": "2026-10-22T05:53:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0ea6241a572e8e5abefa3e1123eead7b0d3b95f7f58975b14c81d6643611883e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why Is Tesla (TSLA) Stock Trending Pre-Market?",
+      "published_utc": "2026-10-22T06:16:21Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=d1ac0166a5d5546b92388de33994f6bf3b2101575c8a35ecdac2677a7a5ba6a6",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Cuts 2026 Capex to $20 Billion, but Q4 Could Still Be Its Biggest Spending Quarter Since 2023",
+      "published_utc": "2026-10-22T06:33:47Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2bae63e563af5041d6bc616eb5e14bf4ff99f392232dacc87e0b7b486eec0688",
+      "is_synthetic": false
+    },
+    {
+      "title": "Needham Reiterates Hold on Teslato Hold",
+      "published_utc": "2026-10-22T06:40:14Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=207fbdcec4fa3d41c6fcdcec0817b68f218782f4cd360175210ad84acf5b3095",
+      "is_synthetic": false
+    },
+    {
+      "title": "Cantor Fitzgerald Reiterates Overweight on Tesla, Maintains $485 Price Target",
+      "published_utc": "2026-10-22T06:45:11Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=8c7b73ab7a2edc174c3fd5a7776f2772d251a0627adac798ec8d888cd667381a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk Says Tesla\u2019s Megapacks Are Nearly Sold Out Through 2027 as Energy Demand Surges: 'Ramping Production as Quickly as Possible'",
+      "published_utc": "2026-10-22T07:00:19Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=1928e576da63aedd04df25dbe753a21a493f21d15b57bfb6f1e85ce4cbbec362",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla (TSLA) Q3 2026 Earnings Call Transcript",
+      "published_utc": "2026-10-22T07:58:46Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=6e3ef17542df44d7e20c0dda8daf25feffd2a3d9e7fa59dae82fb373dcaca760",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk Says Tesla Cars' Value Lies in FSD Service: 'People Are Buying FSD With a Car Attached, Not the Other Way Around'",
+      "published_utc": "2026-10-22T08:00:26Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=5e236e66cf2d1f90080e7344596bdea47ac2e447d2c576d91a3a7b25e7309a1d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla, Lam Research, Rollins And Other Big Stocks Moving Lower In Thursday\u2019s Pre-Market Session",
+      "published_utc": "2026-10-22T08:01:11Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=1cee9d1bd44348ba728131688cd5a05d40181d60234ffd3275005f6ec7d7e953",
+      "is_synthetic": false
+    },
+    {
+      "title": "Zacks Earnings Trends Highlights: Meta, Tesla, Nvidia, Micron and Alphabet",
+      "published_utc": "2026-10-22T08:02:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=42596daf9e255d2ce6b1b7775d33d4feb6c5dacd671e4d304151fc50c2133ebe",
+      "is_synthetic": false
+    },
+    {
+      "title": "Mizuho Maintains Outperform on Tesla, Raises Price Target to $460",
+      "published_utc": "2026-10-22T08:09:30Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=513e0fc590c5a8c28d98d70a7972e8cd476209d456b3b72431076613e5dd8a92",
+      "is_synthetic": false
+    },
+    {
+      "title": "TSLA, SPCX Slide Premarket: Musk\u2019s Merger Talk Reportedly Creates \u2018Mess\u2019 \u2014 Rivian Exec Urges Tesla To \u2018Stop Doing These Calls\u2019",
+      "published_utc": "2026-10-22T08:21:25Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=6f1f2e2e5b219052d159362d7909bc79000a8555225d8d88d5a9871bd2e88b62",
+      "is_synthetic": false
+    },
+    {
+      "title": "Market Chatter: Nvidia, Tesla to Invest $2.80 Billion in Samsung Electro-Mechanics",
+      "published_utc": "2026-10-22T08:25:24Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2ad97e5ca49b5d1cf75725e50d09f8c8fb67bccbc4444e28b072508acbb82e9b",
+      "is_synthetic": false
+    },
+    {
+      "title": "GLJ Research Reiterates Sell on Tesla, Maintains $24.86 Price Target",
+      "published_utc": "2026-10-22T08:28:04Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=c798910f1160e88042b3684807f4ef571037b0731a6ba32478270435505619b9",
+      "is_synthetic": false
+    },
+    {
+      "title": "Meta\u2019s revenue beat; Tesla\u2019s lower annual sales goal - what\u2019s moving markets",
+      "published_utc": "2026-10-22T08:28:37Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=57444a3f9030024bf80205540e7c06f361b9b2afd81fba02184b1d13e0e2173a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Today: S&P 500, Dow Jones, Nasdaq 100 Futures Drop Following Asian Market Sell-off, Middle East Tensions\u2014 NFLX, SPCX, SMCI in Focus (UPDATED)",
+      "published_utc": "2026-10-22T08:37:38Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=4fd8624900ed795c03f3a5a6a2df6cd1157169a71e63e60d61dd62498f5c3d20",
+      "is_synthetic": false
+    },
+    {
+      "title": "'Almost Everything Elon Musk Touches\u2019 Grows 10x and More, Says Top Analyst as He Makes the Case for Tesla-SpaceX Merger",
+      "published_utc": "2026-10-22T08:48:02Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=c6e5a4c19ca3f1695695f1f6563dbe44c4cf71aa438f41913d9487827900a335",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Got Trump Tariff Refunds, and Elon Musk Isn\u2019t Sitting on the Cash \u2014 CFO Says Money Is Going Into...",
+      "published_utc": "2026-10-22T09:05:28Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=3ed2c11b132741fec77876f1d080a48ba412baff706338d42a499d473f5cbeaf",
+      "is_synthetic": false
+    },
+    {
+      "title": "StoneX Reiterates Buy on Tesla, Maintains $475 Price Target",
+      "published_utc": "2026-10-22T09:10:17Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=770bf060c15a02483833b14191efd7f62d440d3454c2cdb08a841e876fb3753a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Piper Sandler Maintains Overweight on Tesla, Raises Price Target to $475",
+      "published_utc": "2026-10-22T09:17:30Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=7639d6a1d77b06d7a9bfc7e574efcc8d31b567031fa1f5b61f7addf278bac9f5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla, Meta and IBM: 3 earnings call shout outs that left us thinking",
+      "published_utc": "2026-10-22T09:19:24Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e52beab188c8b3ab61212bfbe6f889107ff6edc0d775fe53a564f958b95fa9af",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla\u2019s Most Boring Business Upstages Entire Company",
+      "published_utc": "2026-10-22T09:31:21Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=fb5fea6eb18daf1d19e55f6c3d4959ee78f1e6268a32ab0356e2a91e2beca4ec",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla To Rally Around 23%? Here Are 10 Top Analyst Forecasts For Thursday",
+      "published_utc": "2026-10-22T09:33:09Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=70724a2039233e9490da28cd0965ba6eb75da54ee47071e1b9cbbd39b3839635",
+      "is_synthetic": false
+    },
+    {
+      "title": "TD Cowen Reiterates Buy on Tesla, Maintains $460 Price Target",
+      "published_utc": "2026-10-22T09:37:14Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=c9d80c6e6339042819c1b60d7c2f40e1ca08fc460ab78e196ae66d0a763dcc17",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as traders assess Tesla, Meta earnings",
+      "published_utc": "2026-10-22T09:45:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a2df6f420b7d663252ca268c38162084253db11e3bc0c9e0085d862bc40073fa",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Just Reversed Its 2026 CapEx Surge \u2014 Why Gordon Johnson Asks If It's the 'End of the AI Trade'",
+      "published_utc": "2026-10-22T09:47:26Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=40f13253dfe8225d80ea8ec1cfb0b975afd05c1f2941207aea67f843df45186a",
+      "is_synthetic": false
+    },
+    {
+      "title": "JP Morgan Maintains Neutral on Tesla, Raises Price Target to $430",
+      "published_utc": "2026-10-22T09:53:46Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=d28dffeb171ab5578f7ca5046dc58e43ff78d6bb1acbe44e8625359e3671a153",
+      "is_synthetic": false
+    },
+    {
+      "title": "Treasury Yields Drop as S&P 500 and Nasdaq Futures Fall",
+      "published_utc": "2026-10-22T10:08:25Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=14e187ae7c307e5a774ed8602094a337fb0972a1ac11beedb8bbdcab8f979263",
+      "is_synthetic": false
+    },
+    {
+      "title": "Nasdaq Down 400 Points; Tesla Shares Fall After Q3 Results",
+      "published_utc": "2026-10-22T10:11:59Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=16f7c452099f0dafe7234cdee3138396d5b72cae440c83f82eff015fc53b641b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Update: Tesla Aims to Build 5 Million Vehicles Per Year by 2030, Musk Says",
+      "published_utc": "2026-10-22T10:20:07Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=aa34198d9bf6ee46a5312b6550bab30289af93ea97b91307e8ed207e2355bdf4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Today: SpaceX and Super Micro Revive the AI Trade as Meta Lifts Its Capex Floor and Tesla Beats on a Shrinking Car Business",
+      "published_utc": "2026-10-22T10:29:01Z",
+      "source": "Finnhub/ChartMill",
+      "url": "https://finnhub.io/api/news?id=d5df35fb2fd8f77c3ef3e05888cdbd1aab8ca92c62737317b74072bc48857b1c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Stock Is Trending: What's Going On?",
+      "published_utc": "2026-10-22T10:30:28Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=30d7d67906e630d04b9f163d40c209e3cc383c6398e70d349bdeea3b66629ab1",
+      "is_synthetic": false
+    },
+    {
+      "title": "Lockheed Martin\u2019s Business Is Booming as Backlog Hits Nearly $300 Billion",
+      "published_utc": "2026-10-22T10:34:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1c0379a479462ac9a427cdbff6ddc874262242e2011392ac4b68250970884d8a",
+      "is_synthetic": false
+    },
+    {
+      "title": "AI just saved SpaceX: record $14.6B quarter, possible merger",
+      "published_utc": "2026-10-22T11:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=42fe9eb5deb82ea56b55b03c61ea85a4a93ff67a8e82b6415fe305e4034c44dd",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Needs To Be True To Buy Rivian Stock Now?",
+      "published_utc": "2026-10-22T11:12:30Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=624058cca9da674c3e990b990185e255b0c72639ca05b0005c5b415f96ed3925",
+      "is_synthetic": false
+    },
+    {
+      "title": "How Much Could You Lose In Ford Stock If Markets Turn?",
+      "published_utc": "2026-10-22T11:13:35Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a68ef3d26fb15965b8b8141d75359cd388b9b4bfb295bab28d3774efebbac2ea",
+      "is_synthetic": false
+    },
+    {
+      "title": "Cathie Wood\u2019s 1,100% Tesla Stock Forecast Puts These 3 Robotics ETFs in Focus",
+      "published_utc": "2026-10-22T11:15:22Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=8b82fe4c15e7c3b2e3c9be53935ed5f1bd6cd896c6b16045c678e6e570ce621f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Was Expected to Burn $5 Billion. It Made $1.5 Billion Instead",
+      "published_utc": "2026-10-22T11:15:30Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=3a87126727c6a5398f6b4d2a625f052e6dfa6cdbf941b90124172174923d7dd6",
+      "is_synthetic": false
+    },
+    {
+      "title": "TSLA Stock Heads For Worst Day In Nearly 7 Weeks \u2013 Goldman Sachs Flags Two Key Factors Likely To Pressure Tesla\u2019s Profitability",
+      "published_utc": "2026-10-22T11:16:15Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e7327d09bd8a462f3607f2395f2c818cb0f7d7e99d500673f021e41aea4bb380",
+      "is_synthetic": false
+    },
+    {
+      "title": "Latest News In Energy Transition - SkySpecs Boosts Wind Energy Maintenance With New AI Module",
+      "published_utc": "2026-10-22T11:37:18Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b2ddf4602379f5a7cb636abb0bd9c31d122c69bf808bbb87040cd5fa52f9c8b0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stocks Fall Pre-Bell as Traders Digest Meta, Tesla Earnings",
+      "published_utc": "2026-10-22T11:43:07Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1cdc3fbcb636ab1856a97b1db064381558ce0b780c9ac0f373ff11ae3cc02187",
+      "is_synthetic": false
+    },
+    {
+      "title": "Dan Ives Sees 90% Odds Of A Tesla-SpaceX Merger: Eyes \u2018More And More M&A\u2019 Across Space, Industrials",
+      "published_utc": "2026-10-22T11:44:55Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=8c43efb80f5624c40933daebfd4252311788b5a45a11f9792280a8db6bfbf0db",
+      "is_synthetic": false
+    },
+    {
+      "title": "Dow Jones Futures Fall, Nasdaq Back Below Key Level Amid Meta, Tesla, Oil Prices",
+      "published_utc": "2026-10-22T11:47:16Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2211c8437ab6747405cbe6b86ed05d383bdc83e058590f7c602050455407c899",
+      "is_synthetic": false
+    },
+    {
+      "title": "\u2018If You\u2019re Not in a Body Anymore, There\u2019s Definitely Gonna Be Some Difference\u2019 \u2014 Elon Musk Says We Could Upload Ourselves Into Humanoids to Live Forever",
+      "published_utc": "2026-10-22T12:00:00Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=3fa38ae6ac8be1c447dd3da1d0fe3eb5597f78ef26e07cf3180f9b4c29826e88",
+      "is_synthetic": false
+    },
+    {
+      "title": "'Elon Musk Makes $1 Billion Investment In Ellison\u2019s Skydance' - Semafor Exclusive",
+      "published_utc": "2026-10-22T12:06:10Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=9a2a072873c1ee514b802d918199a1b7e09ff3983de3e16b15937c72ffc5f853",
+      "is_synthetic": false
+    },
+    {
+      "title": "RBC Capital Reiterates Outperform on Tesla, Maintains $480 Price Target",
+      "published_utc": "2026-10-22T12:10:50Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=30ebe6b8cb1ee0aa44219f42160112a150cd2166adc77422a16d62b703616f94",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Beat Wall Street, But TSLL Bulls Face a Crucial Test\u2014Here\u2019s Why",
+      "published_utc": "2026-10-22T12:35:23Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=b7bca93310f64df8a76c7d119657a00881515576be8208c20fbe8b5eecafad99",
+      "is_synthetic": false
+    },
+    {
+      "title": "TSLA Q3 Earnings Beat on Auto Margin Gains, '26 Capex View Cut",
+      "published_utc": "2026-10-22T12:42:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=3c0043f3412c1fb233b5689a062f99acacbd0b7ece1c547676e2ae7d331c83e2",
+      "is_synthetic": false
+    },
+    {
+      "title": "BNP Paribas Upgrades Tesla to Neutral, Raises Price Target to $420",
+      "published_utc": "2026-10-22T12:44:20Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=110520f8a24fd4d5805278348c5b0457311686030797bfd7d7a7a1087e77d03e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Wants Cybercabs in Customers\u2019 Hands by the End of 2026",
+      "published_utc": "2026-10-22T12:45:39Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=8aed251de6b0fdc14001bb9e5bdae235c6d7c6e85c2be7e371478d952dff3633",
+      "is_synthetic": false
+    },
+    {
+      "title": "Prediction: Buying Archer Aviation Today Could Set You Up for Life",
+      "published_utc": "2026-10-22T12:50:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e9769ea2c86f4a9d361944f5619ee458c73f1d72c251e4dc31f96bf58f13fd0e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why Tesla's lower capex plans are worrying investors",
+      "published_utc": "2026-10-22T12:53:10Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1e1d5aeefcd18bc67921c65e1e83c91c93e156578f967750175e9e0f75f2740e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Is A War Imminent? Concerns Overshadow Strong Meta, Tesla Earnings",
+      "published_utc": "2026-10-22T12:54:23Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=4a26f09e00f2e90a38898d2069d7f037e16eafe113c5ecf68ea84f027cee2b04",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stocks making the biggest moves midday: Procter & Gamble, Lam Research, Blackstone, Southwest & more",
+      "published_utc": "2026-10-22T12:54:54Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=9ab1138028dd60fdecc5eb400dc67b0037de8e7b5bd28914a350d9cfc6b85030",
+      "is_synthetic": false
+    },
+    {
+      "title": "Nvidia and Tesla back Samsung Electro-Mechanics substrate expansion",
+      "published_utc": "2026-10-22T12:59:40Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=20b70246584e9fe5f467252c2a347fe06005ad70c401ae0a932b2b25b6b5b1bb",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Falls 4% as Profit Shrinks and Musk Trims Sales Target; Rivian and Lucid Slip",
+      "published_utc": "2026-10-22T12:59:51Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2020f9f71e70c69a17349bf89ba5833f68f87722c2f3fb467b442319a3bc15b7",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk\u2019s Mom Says a Tunnel \u2018Makes Your Life Happier\u2019 as Boring Company Brings 900,000-Pound Machine to San Antonio",
+      "published_utc": "2026-10-22T13:00:07Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=6a36265162fc18e1a4e5721b7497415b7a4f0e53a1b65982e545a7c3fa954556",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX Rallied, but These 6 Space Stocks Are Still Waiting for Liftoff",
+      "published_utc": "2026-10-22T13:20:15Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=8e68f72a2278b951e856ebbecc2ab7fc6282eea75c85f832c6f2eeb3c6821a69",
+      "is_synthetic": false
+    },
+    {
+      "title": "C.H. Robinson Appoints Valerie Capers Workman Chief Human Resources Officer to Advance the Next Phase of Transformation",
+      "published_utc": "2026-10-22T13:25:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7c272e1b96f506f2976227ce323ba653577e8994ced2085f0504c89ebb8cec86",
+      "is_synthetic": false
+    },
+    {
+      "title": "RBC Capital's Tom Narayan explains why Tesla stock sold off despite Q3 beat",
+      "published_utc": "2026-10-22T13:25:18Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=e77b288408833e7b3feb8224b030110582c62bc7b04c12115674c9393898db00",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla and SpaceX Held On to All 30,221 Bitcoin in Q3. Is Elon Musk Still Bullish on BTC?",
+      "published_utc": "2026-10-22T13:30:37Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ed2a2f07cb5a0b9439494811013783b63854858276f3528b58e622d9e75d3248",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX Analyst Sees an Empire Taking Shape in Orbit",
+      "published_utc": "2026-10-22T13:32:44Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=b831830b018d5ec3cfd8c7964ca7dbb73f9d0026cbd088af30b0ed8fb45633ce",
+      "is_synthetic": false
+    },
+    {
+      "title": "10 Consumer Discretionary Stocks Whale Activity In Today\u2019s Session",
+      "published_utc": "2026-10-22T13:35:12Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=f155f405bf14fafdb2aeded62ea22c93a4b50e89a06e1f3d41261566b373ce6c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Morgan Stanley Maintains Equal-Weight on Tesla, Raises Price Target to $410",
+      "published_utc": "2026-10-22T13:39:43Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=a225c3651e22e660ab8614ce133ee0135d49433f85004135b1087be353944a89",
+      "is_synthetic": false
+    },
+    {
+      "title": "'Intel Plus Elon' Could Pose Bigger Threat to TSMC Than Musk Alone, Chip Analyst Says",
+      "published_utc": "2026-10-22T13:43:02Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=6c0a0bf7bce4e7471c594dec6fe795146b9cace370e93dbe9e52826582e8a04e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Analysts Hike Tesla Price Targets; SpaceX Merger, AI 'In Full Control'",
+      "published_utc": "2026-10-22T13:45:25Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=eb045e83181293b3f4ed52312854f755cc333ab481a9e22a6bff2c6f7155c02e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Today: Dow Falls As Oil Prices Jump; Meta, Tesla Slide On Earnings (Live Coverage)",
+      "published_utc": "2026-10-22T13:45:54Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7f44108efa4fcfa79d3d0c262c7628d4c126ed9db5e5c86381747d2ee7cdc8a8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Meta, Tesla, and chip stocks decline as AI trade comes under pressure: AlphaCheck",
+      "published_utc": "2026-10-22T13:47:37Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=08d38b36efc66fb04db2531eb8fa49f330cf9d22f0af169c10fd363ea0a84190",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Q3 Results Overshadowed by SpaceX Merger Talk: Analysts Struggle to See \u2018Meaningful Upside\u2019 From Deal",
+      "published_utc": "2026-10-22T13:49:29Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=8b8f3698062459b17d71d9eb8549b2a61395e2f1c5fd1cc6dc924625009a26b5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why Rivian's R2 Could Be Worth Far More Than Its Sales Numbers Suggest",
+      "published_utc": "2026-10-22T13:50:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=3ceaa44d6a727c92d190e8d42f95ec5f4fabda2f846fa858be230efdd3558cfa",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk: SpaceX Revenue Could Hit \u201cSomewhere Between $500 Billion and a Trillion\u201d by 2027",
+      "published_utc": "2026-10-22T13:50:14Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ce5eb8ef66026428cc279b4f56ba57b2246692666e5c7511e5edd8b14fd689e8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk says Tesla's Optimus robot needs to learn like a toddler",
+      "published_utc": "2026-10-22T13:58:09Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5173288da88ab1a5239a2e91a4b135bce35f7464706eb2c6d95b048073498ba8",
+      "is_synthetic": false
+    },
+    {
+      "title": "'He Thrives on Chaos' \u2014 Elon Musk's First Wife Says He Can 'Jump Off the Edge of a Cliff and Invent a Parachute on the Way Down'",
+      "published_utc": "2026-10-22T14:00:00Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=fa7f09857e7668cb7dce165938ce2e22eed4471b9e5b182790f38fc98f547cfd",
+      "is_synthetic": false
+    },
+    {
+      "title": "'Trump Called Musk and Asked Him to Lift Ukraine Starlink Restrictions' - WSJ Exclusive",
+      "published_utc": "2026-10-22T14:02:37Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=f83cc4fdff274534a7711223cecb5742f32c14a3c4ebbf2b27220c5bd52619a0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Canaccord Genuity Maintains Buy on Tesla, Raises Price Target to $442",
+      "published_utc": "2026-10-22T14:09:13Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=63d06cdbdae0313f6e85f46c79a6b000fbe322e9edbd1ab9011c2c4a6a707052",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk\u2019s Bold Robo-Taxi Forecast Can\u2019t Save Tesla Stock",
+      "published_utc": "2026-10-22T14:16:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=d99bea8484b1269e5edc7e78ef42c0eabe8e7474a33dd5ce387a7248a85390fb",
+      "is_synthetic": false
+    },
+    {
+      "title": "3 reasons SpaceX could fall short of $1 trillion revenue goal",
+      "published_utc": "2026-10-22T14:21:37Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7aca1740b0b5efbe2cd2c3ed7b43eebb9809521425c8e482e10cbface32a3542",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX and Tesla have high election stakes as Elon Musk pours $366 million into campaigns",
+      "published_utc": "2026-10-22T14:26:09Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=85c9dcfae7da9b080834fc66389230615dd1b9b28e91509f16c5cd5150d31aff",
+      "is_synthetic": false
+    },
+    {
+      "title": "Is Tesla a Buy After Its Latest Earnings Report?",
+      "published_utc": "2026-10-22T14:28:06Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c48838f2e3944da4da5686e8672e04c0e3bce5a7daafc5df2847d11abe1d79ed",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk: Tesla Will End Up With \u201ca Majority of All Passenger Miles on Earth\u201d",
+      "published_utc": "2026-10-22T14:33:15Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=32d0d75c1442d5f5fa32cd42e1f6f250340a04e92e8578d5bd5a297b72af51fd",
+      "is_synthetic": false
+    },
+    {
+      "title": "RDS Wealth CEO Dale Smothers Discusses Tech Trade as Earnings Season Ramps Up",
+      "published_utc": "2026-10-22T14:40:18Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=3e5d50a3f290f9e639ffa490d5a82789b9febbb6aa149744447dc314bbdb3813",
+      "is_synthetic": false
+    },
+    {
+      "title": "CLSA Upgrades Tesla to Hold, Raises Price Target to $400",
+      "published_utc": "2026-10-22T14:46:20Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=f9f9910c992d5474c91c72dfe572aeb897c336d188dae30a2bee6372e5c2218f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Did Wall Street forget about Tesla's Cybercab?",
+      "published_utc": "2026-10-22T15:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=700156e7fcf7ed059c23a495e9f7c2fec219eb0eac242f64df19dce0c9cec97b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Hit As Meta, Alphabet Slide Below Key Levels (Live Coverage)",
+      "published_utc": "2026-10-22T15:00:05Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=3ad6fac4998feaf7a3cce36de4f079b979912e8ef0c1d8452532ab163439766d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Gov. Ron DeSantis Says Florida Will Legalize Tesla's Flying Roadster So It Can 'Leapfrog Golf Carts' \u2014 But His Term Is Almost Over",
+      "published_utc": "2026-10-22T15:00:27Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=ae80f928e77277eb1fefb11d592b3bcc2278f3ec2cbc47777e947fdd0ceaf9a8",
+      "is_synthetic": false
+    },
+    {
+      "title": "CNBC TechCheck Evening Edition: October 22, 2026",
+      "published_utc": "2026-10-22T15:14:45Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=3295ec242ab2587c9c23c1c3a399ef3e98f55eccc20997ca194451ab212e9ad0",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Will Make Millions of Optimus Robots. Texas Instruments Can Get Paid on Every One",
+      "published_utc": "2026-10-22T15:15:17Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e289c25c6afa37cab5f527ed28deed4fa36675be9e17f7588b070b19f71dd714",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla\u2019s Q3 profit falls 43% as operating costs rise",
+      "published_utc": "2026-10-22T15:16:39Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f529687fdf43b725262afd1d9a052fbc3f4c03f807baa8d698eb871ad7dd7013",
+      "is_synthetic": false
+    },
+    {
+      "title": "TeraFab's $16.8 billion bet to start producing 100K chips a month",
+      "published_utc": "2026-10-22T15:20:24Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0bc325bb7a6aceb3bff0adc45d1f9d0537a246e0081540e4a8ed4b3860420f07",
+      "is_synthetic": false
+    },
+    {
+      "title": "Musk: People Are \u201cBuying FSD With a Car Attached.\u201d There\u2019s Only One Problem.",
+      "published_utc": "2026-10-22T15:26:08Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5cde5c02fef06aa83d0eed82f75e83fb0b462a81fa7e09478613c0f26057d387",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tech stocks fall as Nvidia boss warns of AI funding slowdown",
+      "published_utc": "2026-10-22T15:26:34Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=c903a79d13a920e56cf645e7e76bd47d0765c8f703ed34d3cb36ebaf3e85fd9d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why Elon Musk wants to merge Tesla and SpaceX before Trump leaves office",
+      "published_utc": "2026-10-22T15:29:49Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/a55f6a3cb0dda2a8",
+      "is_synthetic": false
+    },
+    {
+      "title": "How Elon Musk\u2019s $3.5 trillion Tesla\u2013SpaceX merger could rewrite the rules of his business empire and shift who holds the power",
+      "published_utc": "2026-10-22T15:40:17Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://economictimes.indiatimes.com/news/international/business/how-elon-musks-3-5-trillion-teslaspacex-merger-could-rewrite-the-rules-of-his-business-empire-and-shift-who-holds-the-power/articleshow/135121481.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "UBS Maintains Neutral on Tesla, Raises Price Target to $425",
+      "published_utc": "2026-10-22T15:42:51Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=5e3386ca2f73777e6460e51c97d6137bb5565974e53f5e8ed52541540205fba2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Cathie Wood\u2019s 1,100% Tesla Stock Forecast Puts 3 Robotics ETFs in Focus",
+      "published_utc": "2026-10-22T15:44:24Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/86d7af54b619e096",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Outlook Supported by Self-Driving Software, Robotaxi Growth, RBC Says",
+      "published_utc": "2026-10-22T15:46:58Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=782d425372bbbbdecb3adc0a072f9eb72f3676f14fdb30a157cabe9137e81dce",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Is Just A Car Company",
+      "published_utc": "2026-10-22T15:51:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=14dca2af3604357a7cf9f437081b7fc2c7b4076c7671e4fc396da486ae1074c8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla earnings beat puts SpaceX merger speculation back in focus",
+      "published_utc": "2026-10-22T15:55:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e763bbb7a884910a3a896c60f9a4fee1a7c1c91a2b1f0df9e48faf7ad82ca38e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Top Midday Stories: Meta Credit Risk Gauge Hits Record High Amid AI Spending Plans; Tesla Q3 Revenue Misses Consensus",
+      "published_utc": "2026-10-22T15:55:37Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f4a8a21d6f7b241cb6411d7cc1471f18105dba976b9585e96384dbe91cb29f91",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla pushes Optimus deliveries to late 2027, says hands still a problem",
+      "published_utc": "2026-10-22T15:56:42Z",
+      "source": "NewsAPI/Electrek",
+      "url": "http://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX stock slips as tech trade tumbles",
+      "published_utc": "2026-10-22T15:59:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=9e2e383b8a9560788369641e3b7e844e3ab2f8416b303326c3fa3bdb130bf091",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla is prepping a Cybercab onslaught",
+      "published_utc": "2026-10-22T15:59:05Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/90805550e3b6e20e",
+      "is_synthetic": false
+    },
+    {
+      "title": "Michael Burry Shares Chilling Song on AI: 'Watching Trillion-Dollar Monuments Become Obsolete'",
+      "published_utc": "2026-10-22T16:12:46Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=53ece1bee66aa0ba66f03541e04989d208cbfeb4d2814748ee7de1982a6e4ed3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Update: US Equity Indexes Mixed Amid Sliding Technology Mega-Caps, Crude Oil",
+      "published_utc": "2026-10-22T16:19:25Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4c9dd57855a0067d52ccaa66d394fdc35533bf19bd1bc289165b8be6ef6a03d5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why Tesla Stock Dropped After Earnings",
+      "published_utc": "2026-10-22T16:25:57Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=90294ef4f5936fcb5ea6eb3dbd8e092542b27a6d01d977feeb4ba37959707e11",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla held onto its bitcoin in Q3 as speculation of SpaceX merger grows",
+      "published_utc": "2026-10-22T16:30:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ae4de8b3de37fccc53d96d9b07cefa92e57451e657cad051a208fbfafeabe3f8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla: 3 Key Takeaways for Long-Term Investors",
+      "published_utc": "2026-10-22T16:30:34Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=d1690c59fbdbf67d969d25628adde7db824060ff599d53902b759900d57d8999",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX Says During Three & Nine Months Ended September 30, Purchased $151M And $480M, Respectively, Of Megapack Products From Tesla",
+      "published_utc": "2026-10-22T16:31:01Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=5b593c07acf7b3a595eca8e1ceb21c60dabfb9e86f4568dde6ee4b3ee5c1d9e5",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX Says Any Potential Tesla Combination Would Be Subject To Further Approval By Our Special Committee, Board & Controlling Shareholder",
+      "published_utc": "2026-10-22T16:45:43Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=07c4d1cf823ea0dbfffdb92cd2ae59a900870e74ffedb27cbbad17eac7c2921a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Midday, Oct. 22: Tech Weakness Drags Nasdaq Lower as AI Spending Concerns Mount",
+      "published_utc": "2026-10-22T16:47:14Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1a3a03022c0e7c6cc5f47e9aa4cf74f30140b314499ad9b31dfc1010fda430f2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk Hints at Exciting New Capabilities for Tesla\u2019s Optimus Robots",
+      "published_utc": "2026-10-22T16:56:55Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b17c80d6c331325f2b13a1ece9f06aa04a7a26187f6aa0fe4e71c8a786f1df14",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla profit falls 43% as it explores possible SpaceX merger",
+      "published_utc": "2026-10-22T17:02:43Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/fe31bc14fc517908",
+      "is_synthetic": false
+    },
+    {
+      "title": "Could a Tesla-SpaceX merger really be the next big move for Elon Musk?",
+      "published_utc": "2026-10-22T17:05:42Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=eb490c64e638deff95627bc404b197326925a895c56727e4448f3ffc7450d3eb",
+      "is_synthetic": false
+    },
+    {
+      "title": "Altimeter\u2019s Gerstner: Scale wins superintelligence race as SpaceX plans $400B compute buildout",
+      "published_utc": "2026-10-22T17:08:48Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=42e4d2cc3e7c44beb997cbe22e63183540f0e4778b4ca8e24306fe561401c804",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Beat Wall Street, But TSLL Bulls Face a Crucial Test",
+      "published_utc": "2026-10-22T17:31:10Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/84b47f61783479c9",
+      "is_synthetic": false
+    },
+    {
+      "title": "Update: US Equity Indexes Drop as AI Trade Loses Shine After Meta's Results While Crude Oil Jumps as Iran Warns of Invasion",
+      "published_utc": "2026-10-22T17:41:30Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=74b302ac70578bcc63854860090fc0694fdaf9e3bae5425e7a8cad96ff6f059c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tech market, housing market, hotels & handbags",
+      "published_utc": "2026-10-22T17:56:06Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1eb0c67bb051270096a71d362115242e063bc95a55b10adcced250ecf81e0ddb",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla, SpaceX, Meta, Lockheed Martin, Lam Research, Spotify, and More Stocks That Explain Today\u2019s Market",
+      "published_utc": "2026-10-22T17:59:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=cf6864361cd2ef09e0a3d0c10060e38ea56d4f652b537177338d9158d600acc6",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla's Profit Drops 43% as Musk Starts Building Robots and Plans to Sell Driverless Cabs",
+      "published_utc": "2026-10-22T18:06:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=647e6591e229e1e5e635a98aacd3e6487fefc1ea7f9b3732ebb077a883447f27",
+      "is_synthetic": false
+    },
+    {
+      "title": "Early SpaceX investor Diamandis: Elon\u2019s empire could hit $1 trillion revenue by 2028-29",
+      "published_utc": "2026-10-22T18:20:49Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a171d59a39064cb77c1ab4ad1180f26d6aa41d3de78d621d1ffc36223f598353",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla cuts capex plan to $20 billion, raising doubts over AI ambitions",
+      "published_utc": "2026-10-22T18:32:21Z",
+      "source": "NewsAPI/Business Standard",
+      "url": "https://www.business-standard.com/world-news/tesla-cuts-capex-plan-to-20-billion-raising-doubts-over-ai-ambitions-126102201727_1.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla in \u2018self-driving\u2019 mode kills pedestrian, 71, on California freeway",
+      "published_utc": "2026-10-22T18:33:34Z",
+      "source": "NewsAPI/New York Post",
+      "url": "https://nypost.com/2026/10/22/us-news/california-man-fatally-struck-by-self-driving-tesla/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Skydance Stock Reverses Early Gain After Report of $1 Billion Elon Musk Investment",
+      "published_utc": "2026-10-22T18:44:12Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=8bb9452e0f33e9650b3f428d7bca6c2d58b3eddabdb2b4c2d404eeb0eca0c2a9",
+      "is_synthetic": false
+    },
+    {
+      "title": "Report: Elon Musk Chases Jensen Huang As Tesla Bankrolls $830 Million Of Samsung\u2019s Substrate Plant To Lock 5 Years Of Supply For Its Humanoid Robots And Self-Driving Cars",
+      "published_utc": "2026-10-22T18:52:35Z",
+      "source": "NewsAPI/Wccftech",
+      "url": "https://wccftech.com/report-elon-musk-chases-jensen-huang-as-tesla-bankrolls-830-million-of-samsungs-substrate-plant-to-lock-5-years-of-supply-for-its-humanoid-robots-and-self-driving-cars/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Still Bullish Into Year-End: Thoughts on the Kospi Bottoming and Brent Topping",
+      "published_utc": "2026-10-22T19:01:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=0b9b9452c34e7b3c08b6bd11d2c9a12f4cff549ec9af0cd7bdb6857286862cc4",
+      "is_synthetic": false
+    },
+    {
+      "title": "This level-headed Tesla bull still expects 5 million Cybercabs by 2040",
+      "published_utc": "2026-10-22T19:15:41Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f7fff0a7aeae0733c53871069f774311b2ff206a52ad9ac9ba1d246ac8c4019a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Q3 Results Overshadowed by SpaceX Merger Talk: Analysts",
+      "published_utc": "2026-10-22T19:19:16Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/8bd2b0364022a200",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk invests $1bn in CNN-owner Skydance",
+      "published_utc": "2026-10-22T19:35:46Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f1855b3913dd8c86c3db3d624c44cf6276790400de853182e4a6b3930a79933f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla driver using Full Self-Driving struck and killed a man crossing I-80",
+      "published_utc": "2026-10-22T19:36:07Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/007886736032fb2c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+      "published_utc": "2026-10-22T19:47:26Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=698b31f03a2ae3cf3449e64ad77001c33edc6c2570641af92c58001d0251fca6",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Today: Nasdaq-100 Drop Tops 3%; FirstCash, Southern Copper, Meta Lead Sell-Off (Live Coverage)",
+      "published_utc": "2026-10-22T19:50:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a28a1706345bc9a53f7e6e82ee8c36e6e1a40add7558e2547dfe0eb9119e1dec",
+      "is_synthetic": false
+    },
+    {
+      "title": "Update: US Equity Indexes Retreat as AI Trade Falters, Crude Oil Surges Amid Iran's Invasion Warning to Mid-East Neighbors",
+      "published_utc": "2026-10-22T19:52:51Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=8451cc7a428f4b7e02014cf45080c286b75074d0e50be828d648948c280734bb",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla now says it needs its own maps for FSD after years of dismissing maps",
+      "published_utc": "2026-10-22T20:03:18Z",
+      "source": "NewsAPI/Electrek",
+      "url": "http://electrek.co/2026/10/22/tesla-building-own-maps-fsd-after-mocking-maps/",
+      "is_synthetic": false
+    },
+    {
+      "title": "This level-headed Tesla bull still expects something huge from the Cybercab",
+      "published_utc": "2026-10-22T20:08:01Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/e37c912bc4fcd6d1",
+      "is_synthetic": false
+    },
+    {
+      "title": "A SpaceX-Tesla Merger Feels Inevitable. Is It Actually a Good Deal?",
+      "published_utc": "2026-10-22T20:16:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=00ca5133cd19784f257d244b06dd9c7fab734d26923ee41247c288b6f8ab04dd",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla just laid out its transportation mission: World domination",
+      "published_utc": "2026-10-22T20:23:27Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/145edfc4174c59dc",
+      "is_synthetic": false
+    },
+    {
+      "title": "US Equity Markets End Lower After Meta, Tesla Fail to Meet Expectations, Higher Crude Oil Prices",
+      "published_utc": "2026-10-22T20:27:32Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=390113b174c8bd97681373d15237f454c8b8c868fe766884a6028125b5888ede",
+      "is_synthetic": false
+    },
+    {
+      "title": "Twist Bioscience Sinks 9%, Illumina Down 5% as AI and Genomics Stocks Slide",
+      "published_utc": "2026-10-22T20:33:03Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a8822131cc0256814d08037c0bf91856c6dec41e407a8b45db7d0badcb253d5f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk says Tesla will sell 5 million cars by 2030 \u2014 math says otherwise",
+      "published_utc": "2026-10-22T20:38:21Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/d78e1453ae249da1",
+      "is_synthetic": false
+    },
+    {
+      "title": "Musk\u2019s wants to merge SpaceX and Tesla: Here\u2019s what to know",
+      "published_utc": "2026-10-22T20:55:36Z",
+      "source": "NewsAPI/Digital Journal",
+      "url": "https://www.digitaljournal.com/article/musks-wants-to-merge-spacex-and-tesla-heres-what-to-know/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Daily Digest: Nearly 500 layoffs hit Netflix and eBay in Bay Area, Tesla robots roll out of Fremont",
+      "published_utc": "2026-10-22T21:07:02Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/403630f593863a95",
+      "is_synthetic": false
+    },
+    {
+      "title": "S.F. Tesla driver who fatally struck man crossing highway said car was in full-self-driving mode",
+      "published_utc": "2026-10-22T21:09:10Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/131e1fc4ce405c72",
+      "is_synthetic": false
+    },
+    {
+      "title": "Musk wants to merge SpaceX and Tesla: Here's what to know",
+      "published_utc": "2026-10-22T21:10:54Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=794a2a1fd4f13b1235098299f312d5f3f3bccb5556be569d9ffc46c67b9afe28",
+      "is_synthetic": false
+    },
+    {
+      "title": "US stock market today: Why have Nasdaq, S&P 500 slipped to lowest in months? Reasons behind Meta, Tesla, CoreWeave, Intel stock price fall, check top performing stocks",
+      "published_utc": "2026-10-22T21:20:04Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://economictimes.indiatimes.com/news/international/us/us-stock-market-today-why-have-nasdaq-sp-500-slipped-to-lowest-in-months-reasons-behind-meta-tesla-coreweave-intel-stock-price-fall-check-top-performing-stocks/articleshow/135127553.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk enters his era amid the Tesla renaissance",
+      "published_utc": "2026-10-22T21:22:10Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/a4ca05028e059aba",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla skipped the most important shareholder question on its earnings call",
+      "published_utc": "2026-10-22T21:23:05Z",
+      "source": "NewsAPI/Electrek",
+      "url": "http://electrek.co/2026/10/22/tesla-skipped-hw3-shareholder-question-earnings-call/",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX + Tesla \u201cSuper Merger\u201d Could Create a 30,221 BTC Corporate Giant",
+      "published_utc": "2026-10-22T21:32:59Z",
+      "source": "NewsAPI/ZyCrypto",
+      "url": "https://zycrypto.com/spacex-tesla-super-merger-could-create-a-30221-btc-corporate-giant/",
+      "is_synthetic": false
+    },
+    {
+      "title": "SF man operating self-driving Tesla hits, kills pedestrian on I-80, CHP says",
+      "published_utc": "2026-10-22T21:38:10Z",
+      "source": "NewsAPI/SFGate",
+      "url": "https://www.sfgate.com/bayarea/article/tesla-crash-solano-county-pedestrian-22489807.php",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla forms special committee to explore merger with SpaceX",
+      "published_utc": "2026-10-22T21:39:23Z",
+      "source": "NewsAPI/Crypto Briefing",
+      "url": "https://cryptobriefing.com/tesla-forms-special-committee-to-explore-merger-with-spacex/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Has Updated Its App, Adding iPhone Duo And iPad Support",
+      "published_utc": "2026-10-22T22:01:11Z",
+      "source": "NewsAPI/redmondpie.com",
+      "url": "https://www.redmondpie.com/tesla-has-updated-its-app-adding-iphone-duo-and-ipad-support/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk sends a strong memo to SpaceX and Tesla stock investors",
+      "published_utc": "2026-10-22T22:08:05Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/6f6dc7ac82428ed4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Buy, Hold, or Sell Tesla Stock After Q3 Earnings & SpaceX Merger Talks?",
+      "published_utc": "2026-10-22T22:17:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5bb40d3559270435a27c1626d240fc3362d49e61864235ddd45273eb2e762f4b",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX now says potential blockbuster Tesla merger would need Elon Musk\u2019s approval",
+      "published_utc": "2026-10-22T22:22:25Z",
+      "source": "NewsAPI/New York Post",
+      "url": "https://nypost.com/2026/10/22/business/spacex-tesla-merger-would-need-elon-musks-approval/",
+      "is_synthetic": false
+    },
+    {
+      "title": "TSLA, SPCX Boards Confirm Special Committees On Potential Combination As Megapack Deals And Terafab Plans Deepen Ties",
+      "published_utc": "2026-10-22T22:34:48Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b9cf60aebf688376e784f5acbdc73874d7ffb9a30c08ba489f57eaaecd4dadfe",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk\u2019s Tesla eyes transportation \u2018domination\u2019 as Cybercab expansion heats up competition with Waymo",
+      "published_utc": "2026-10-22T22:43:57Z",
+      "source": "NewsAPI/New York Post",
+      "url": "https://nypost.com/2026/10/22/business/elon-musks-tesla-eyes-transportation-domination-as-cybercab-expansion-heats-up-competition-with-waymo/",
+      "is_synthetic": false
+    },
+    {
+      "title": "TSLA Q3 deep dive: autonomy adoption and margin dynamics shape outlook",
+      "published_utc": "2026-10-22T23:01:53Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=359b717fb447c8aa6e6ef6c8c728346f02734ccabf8b5c08d1a2a21a1603dfa4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Sure, let\u2019s smoosh SpaceX and Tesla together, who cares",
+      "published_utc": "2026-10-22T23:10:14Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/2e6995fbb5468680",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Ramping Megapack Production \u2018As Much As Possible\u2019 After 2027 Capacity Nearly Sold Out Amid Data Center Demand",
+      "published_utc": "2026-10-23T00:01:31Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e43c2ee523275c3004bbb8a1e923097c6226e3a4ac6dbcc96135fff22c330008",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Q4 numbers, more product delays, and some REAL EV charging innovation",
+      "published_utc": "2026-10-23T00:11:04Z",
+      "source": "NewsAPI/Electrek",
+      "url": "http://electrek.co/2026/10/22/tesla-q4-numbers-more-product-delays-and-some-real-ev-charging-innovation/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk sends a strong memo to SpaceX and Tesla stock investors",
+      "published_utc": "2026-10-23T01:03:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a6f348d1cf77e63f3244d953a78a69e1961ce4922648c01ba67eb5473c83677c",
+      "is_synthetic": false
+    },
+    {
+      "title": "3 Hurdles Could Complicate a Tesla and SpaceX Merger, Says Ex-Tesla Director",
+      "published_utc": "2026-10-23T01:05:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=cc101f17f68e402b1c51d2435e8af65370856747121aa86f221cfc9100a29115",
+      "is_synthetic": false
+    },
+    {
+      "title": "SF man operating self-driving Tesla hits, kills pedestrian on I-80, CHP says",
+      "published_utc": "2026-10-23T01:12:08Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/66a1475de709a18f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Man Apparently Killed by Tesla in Autonomous Mode",
+      "published_utc": "2026-10-23T01:18:46Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/submission/17351720/man-apparently-killed-by-tesla-in-autonomous-mode",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why a Merger With Tesla Could Be a Disaster for SpaceX",
+      "published_utc": "2026-10-23T01:20:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=48d9534fd64679531b2267313c94c3146b3983583724be821263d045ca6eb2e4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Nasdaq Records Worst Session Since June: Investor Sentiment Weakens, Greed Index Moves To \u2018Extreme Fear\u2019 Zone",
+      "published_utc": "2026-10-23T01:54:06Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=0bb3535f4c2bfcded77520ed4f52411cbfdde489ce875e052c6c0504a66347a6",
+      "is_synthetic": false
+    },
+    {
+      "title": "Self-driving Tesla hits and kills 71-year-old pedestrian on California freeway",
+      "published_utc": "2026-10-23T01:58:03Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/f9024898d22b296d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Why Trump Can't Afford to Lose The Rare Earth Race",
+      "published_utc": "2026-10-23T02:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=469e9f794e7c8b19f5baf54a8873cc359d9d26a0468087fef6813f6a032afbdf",
+      "is_synthetic": false
+    },
+    {
+      "title": "Self-driving Tesla struck and killed man, 71, who was trying to cross California freeway",
+      "published_utc": "2026-10-23T02:17:12Z",
+      "source": "NewsAPI/Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16231215/Self-driving-Tesla-man-California-freeway.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Cathie Wood Just Bought Netflix Stock. Should You Follow Her?",
+      "published_utc": "2026-10-23T02:20:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=4c326fb47d5f2809337f65fd4a6939cd9a1ba936d74dd9b9e30006b686145bcc",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX says potential Tesla merger would need Musk's approval",
+      "published_utc": "2026-10-23T02:36:46Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://economictimes.indiatimes.com/news/international/business/spacex-says-potential-tesla-merger-would-need-musks-approval/articleshow/135132069.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Drops Plans To Produce Cybertruck For Australia And New Zealand Markets",
+      "published_utc": "2026-10-23T03:26:23Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=8cc1f63d04c3bf835c5cf25355b6e73f938f6c3c33b3286a9462192eda8d93b3",
+      "is_synthetic": false
+    },
+    {
+      "title": "I've Covered Tesla for Over a Decade. Here's Whether It's a Stock to Buy More Than 21% Below Its Record.",
+      "published_utc": "2026-10-23T03:34:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=87418e93c483f0725ea3cc079b37a08e1424c82cd6c7c6e5331ff95628227ab8",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla, Nvidia reportedly invest KRW3.7 trillion to secure Samsung Electro-Mechanics ABF capacity",
+      "published_utc": "2026-10-23T03:44:29Z",
+      "source": "NewsAPI/Digitimes",
+      "url": "https://www.digitimes.com/news/a20261023PD226/tesla-nvidia-semco-production-abf-substrate.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Musk wants to merge SpaceX and Tesla: Here\u2019s what to know",
+      "published_utc": "2026-10-23T03:58:45Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/c3a8209a85b32001",
+      "is_synthetic": false
+    },
+    {
+      "title": "S&P 500 best performers: Zero mag 7 stocks past 13 weeks",
+      "published_utc": "2026-10-23T04:03:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=201dc3e3782a2d9fafb0e7c3e964347533b2afb44d55ea3f7b721097c0708489",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk wants to merge SpaceX and Tesla: Here's what to know",
+      "published_utc": "2026-10-23T04:09:25Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://economictimes.indiatimes.com/tech/technology/elon-musk-wants-to-merge-spacex-and-tesla-heres-what-to-know/articleshow/135133989.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "I've Covered Tesla for Over a Decade. Here's Whether It's a Stock to Buy More Than 21% Below Its Record",
+      "published_utc": "2026-10-23T04:14:33Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/800b4bfb07540de4",
+      "is_synthetic": false
+    },
+    {
+      "title": "$1,000* Cashback on Novated Lease of Tesla Model 3, Jaecoo J5 & BYD Sealion 7 @ Novated Lease Australia",
+      "published_utc": "2026-10-23T04:54:48Z",
+      "source": "NewsAPI/Ozbargain.com.au",
+      "url": "https://www.ozbargain.com.au/node/980105",
+      "is_synthetic": false
+    },
+    {
+      "title": "Forget flying - can new Tesla Roadster dazzle drivers like the original?",
+      "published_utc": "2026-10-23T05:00:00Z",
+      "source": "NewsAPI/Autocar",
+      "url": "https://www.autocar.co.uk/car-news/features/forget-flying-can-new-tesla-roadster-dazzle-drivers-original",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla stocks fall despite Q3 earnings beat: What spooked investors?",
+      "published_utc": "2026-10-23T05:20:32Z",
+      "source": "NewsAPI/Economictimes.com",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/tesla-stocks-fall-despite-q3-earnings-beat-what-spooked-investors/the-big-picture/slideshow/135136546.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "Zacks Investment Ideas feature highlights: Tesla and SpaceX",
+      "published_utc": "2026-10-23T06:13:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7df61116f4fa39e4ed3f697e6806cd5784793c7a06514ccf787bec48770aae12",
+      "is_synthetic": false
+    },
+    {
+      "title": "TSLA Eyes Best Week In 2 Months \u2014 Analyst Sees Physical Tech\u2019s \u2018Berkshire,\u2019 But Bear Credits Court Ruling For Q3 Beat",
+      "published_utc": "2026-10-23T06:13:55Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5b22f309c08df1dd8abe85d3c0b20143320943028da4a8416c3b7e5872b74e04",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Fell 3% as Musk Trims Capex, Delays Optimus Ramp for \u201cThe Biggest Product on Earth\u201d",
+      "published_utc": "2026-10-23T06:42:29Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=62d1925238ed884a6e2217bd064ae36a9d17e7600c58331eaf2c0b8fdd93d23f",
+      "is_synthetic": false
+    },
+    {
+      "title": "With earnings in rearview mirror, SpaceX-Tesla merger chatter takes center stage",
+      "published_utc": "2026-10-23T07:00:01Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=d4a196f0da07dec6989229be883d994dfda78505fe6eb42eef46228813037f53",
+      "is_synthetic": false
+    },
+    {
+      "title": "On the ground at Nvidia's AI showpiece: Jensen-mania, robot ducks and neocloud distress",
+      "published_utc": "2026-10-23T07:00:01Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=f74587da14ebae864da888e49f185ef3fb90483332472997c28d1d283c549ba2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla's Automotive Revenue Fell 3%, and Energy Generation and Storage Tumbled 16%. Should Investors Still View Tesla as a Car Company?",
+      "published_utc": "2026-10-23T07:05:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ef10847857235221bb674857e23c414a4bb975a27b86f56d1866a4d02524d551",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk Recused Himself From SpaceX-Tesla Merger Talks Over Conflicts of Interest \u2014 But Rocket Giant Says His Word Will Be Final",
+      "published_utc": "2026-10-23T07:18:36Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=34619fcfbe5329a1829d93d9b400e29ed0dfccf60b0126c6d7de74cc427e5f65",
+      "is_synthetic": false
+    },
+    {
+      "title": "Gary Black Says Tesla Investors Are Taking Elon Musk's Earnings Call Projections as 'Gospel' Despite Stock's 'Extreme Valuation Metrics'",
+      "published_utc": "2026-10-23T07:53:06Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=5b064cd31b9273c1d481dd67d0fdb61499d12100a87248934b46336511563f65",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stocktwits Space Race Weekly: RKLB, VSAT Beat SPCX With Modest Gains \u2014 ASTS And PL Sink Deeper",
+      "published_utc": "2026-10-23T07:57:15Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2f4b3d183e81016fa2ce8a170deda86f68b4b2c2e26077a3c59d1fc7c7f1872f",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Needs 20,000 Robots to 'Self-Play' in Order to Improve: Musk",
+      "published_utc": "2026-10-23T08:02:35Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=acb8e52c275a14b9d9e92f03a095e2d6a711c76eeac759b24a139e0d87b6679c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Has Tesla really made a flying car?",
+      "published_utc": "2026-10-23T08:30:00Z",
+      "source": "NewsAPI/Dezeen",
+      "url": "https://www.dezeen.com/2026/10/23/tesla-roadster-shanghai-opera-house-dezeen-weekly-podcast/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk's Tesla pulls the plug on Cybertrucks Down Under - as Aussies who waited years for the futuristic vehicle are told they'll never get their cars",
+      "published_utc": "2026-10-23T08:51:01Z",
+      "source": "NewsAPI/Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16231961/tesla-cybertruck-australia-sale-cancelled-refunds-buyers.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla to Australia: No Cybertrucks for You",
+      "published_utc": "2026-10-23T08:57:02Z",
+      "source": "NewsAPI/Newser",
+      "url": "https://www.newser.com/story/398678/tesla-to-australia-no-cybertrucks-for-you.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla pitches Model Y at Rs 19,990 a month after fuel savings, with Rs 6 lakh down payment",
+      "published_utc": "2026-10-23T08:57:15Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/tesla-pitches-model-y-at-rs-19990-a-month-after-fuel-savings-with-rs-6-lakh-down-payment/articleshow/135140877.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX CEO Elon Musk's Approval Required in Potential Merger With Tesla",
+      "published_utc": "2026-10-23T09:01:37Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=575942b41c257d8c6e98b69c718af0a4be7155901d47d62686f0a93dae3d6275",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX-Tesla merger could face antitrust scrutiny",
+      "published_utc": "2026-10-23T09:04:57Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/53e2b5d7770cc7b3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla (TSLA) Stock Could Be Above Fair Value After Merger Talks",
+      "published_utc": "2026-10-23T09:13:41Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=dcf7aee7d1dbe100d9b82cf16255649a004d2d4b73f51539aa897a4746aa6fb5",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla-SpaceX merger may trigger US antitrust review",
+      "published_utc": "2026-10-23T09:19:47Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/bc4a011fde4d53b6",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq wobble after sharp tech sell-off",
+      "published_utc": "2026-10-23T09:30:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=64f359e94d3ed0066bbd65d828d998be7fd851d4b983c57810f439c03cb94519",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stocktwits Wall Street Wrap: Analysts Turn Bullish On SpaceX, Tesla, But Netflix And Chipotle Face Fresh Downgrades Amid Growth Concerns",
+      "published_utc": "2026-10-23T09:30:54Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=18e666fc20e742f51e3c4ed05064556aacaf90cadfb3a0dc68f59161565bcd79",
+      "is_synthetic": false
+    },
+    {
+      "title": "Is 2027 the Turnaround Year for These 4 EV and Air Taxi Stocks?",
+      "published_utc": "2026-10-23T09:50:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f8ab12d2a9bc9096bcaf9fe3f8b4a4388cac90c435e7fcbec812e69b457b4ea9",
+      "is_synthetic": false
+    },
+    {
+      "title": "AI stock bears probably just missed this point on Tesla in their run for the exits",
+      "published_utc": "2026-10-23T09:51:01Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=581439e0b96ce18fe4837cafb51f2bd19a57d17e00b04ebcb72d95496fc01373",
+      "is_synthetic": false
+    },
+    {
+      "title": "How Elon Musk went from Tesla CEO to the 'most powerful civilian, non-governmental actor in history'",
+      "published_utc": "2026-10-23T10:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b9dcfa80fe6f135552735b371cfd9c5bddf896cc0e89e3fce454c813e12eddbe",
+      "is_synthetic": false
+    },
+    {
+      "title": "Big Tech's capex spending looks different this year as Meta and Tesla save for later",
+      "published_utc": "2026-10-23T10:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ee49c642c63da41e428d2ee4e3b4db16b9c65637ed1448aee8b84ff76ef2a3ad",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk's power now extends far beyond Tesla, and Ukraine shows why",
+      "published_utc": "2026-10-23T10:00:00Z",
+      "source": "NewsAPI/Yahoo Entertainment",
+      "url": "https://finance.yahoo.com/technology/article/how-elon-musk-went-from-tesla-ceo-to-the-most-powerful-civilian-non-governmental-actor-in-history-100000227.html",
+      "is_synthetic": false
+    },
+    {
+      "title": "He Had the Know-How to Fix His Tesla. But Telsa Told Him He Couldn\u2019t.",
+      "published_utc": "2026-10-23T10:00:00Z",
+      "source": "NewsAPI/The New Republic",
+      "url": "https://newrepublic.com/article/216959/right-repair-movement-fix-tesla-rich-benoit",
+      "is_synthetic": false
+    },
+    {
+      "title": "Texas Senate race: New Talarico ad rips Elon Musk 'dark money' push",
+      "published_utc": "2026-10-23T10:00:27Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=87e163e3f29cf3838d0d52b28f2e3932c7df48a2059391c5f7e1ed24194feb81",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Wants To Learn the Roads With AI \u2014 Google Maps, Take Note",
+      "published_utc": "2026-10-23T10:00:38Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=a407fffb78cd12a984d8554b44824beb25fd217deb4cc0756a5f57ca56f682fc",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla advertises Dublin job to help develop self-driving system as it pushes for Irish approval",
+      "published_utc": "2026-10-23T10:13:41Z",
+      "source": "NewsAPI/TheJournal.ie",
+      "url": "https://www.thejournal.ie/tesla-self-driving-car-job-dublin-7202712-Oct2026/",
+      "is_synthetic": false
+    },
+    {
+      "title": "What Elon Musk would do if he lost everything",
+      "published_utc": "2026-10-23T10:32:49Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=fadc436c28efb9345ad1dc5cc0ea668598ac3d18eedcfb2d6a53d8976b34084d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Latest News In Electric Vehicles - Solid-State Batteries Revolutionize Future Market Potential",
+      "published_utc": "2026-10-23T10:39:27Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=d7cfb53a08bb8a2ebaa091cae5cc3c9017565536eb8d74812d8a2cd708062226",
+      "is_synthetic": false
+    },
+    {
+      "title": "Larry Fink says Americans\u2019 retirement savings need to fund $10 trillion AI infrastructure needs. Protect your wealth",
+      "published_utc": "2026-10-23T10:45:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a4d05e5c5aaa5b2b6e45560a4a73c0f45c6b7214f4c5338428fa4fae2d7406fe",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX and Tesla Merger Soon? Crypto Prediction Market Punters Are Betting on This Date as Elon Musk Calls the Combination a 'Good Idea'",
+      "published_utc": "2026-10-23T10:45:26Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1bf5b91e17423cbe0b30c2511b53453abc2740aac1bd7971303dc00b663db2b7",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk supports exploring SpaceX-Tesla merger despite challenges",
+      "published_utc": "2026-10-23T11:05:48Z",
+      "source": "NewsAPI/Crypto Briefing",
+      "url": "https://cryptobriefing.com/elon-musk-supports-exploring-spacex-tesla-merger-despite-challenges/",
+      "is_synthetic": false
+    },
+    {
+      "title": "D4vd Faces February M*rder Trial in Death of 14-Year-Old Girl Found in Tesla",
+      "published_utc": "2026-10-23T11:13:00Z",
+      "source": "NewsAPI/Mediatakeout.com",
+      "url": "https://mediatakeout.com/d4vd-faces-february-mrder-trial-in-death-of-14-year-old-girl-found-in-tesla/",
+      "is_synthetic": false
+    },
+    {
+      "title": "3 Investment Grade Bond Ideas Riding Big Tech AI Capex Plans",
+      "published_utc": "2026-10-23T11:16:14Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=10484f97b5b04ec706bf39dbae4ee6a1f5602644fdd0d973936c3d601c58713d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla says it will no longer release the Cybertruck in Australia and New Zealand",
+      "published_utc": "2026-10-23T11:32:49Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186425564",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla-SpaceX Merger Talks Face Governance Hurdles Over Musk\u2019s Approval",
+      "published_utc": "2026-10-23T11:37:45Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/66347a17ac452522",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Gives Up On Cybertruck In Australia. Company Says It Will Refund All Deposits It Has Collected Since 2019 For The Troubled Truck",
+      "published_utc": "2026-10-23T11:40:46Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ce988ebbf6e406dd3ca9f3171b01f75f186fcbbfea746afbf9a283bbdc8cfda3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk's Tesla-SpaceX Merger Could Face Antitrust Hurdles Over Starlink Access, \u2018Vertical Foreclosure\u2019, Former DOJ Official Warns",
+      "published_utc": "2026-10-23T11:58:35Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=8c3683e05e1c36d9b846831717fc19515e9ad86eca5fa8313c4da9c08ba984ac",
+      "is_synthetic": false
+    },
+    {
+      "title": "Energea Expands U.S. Portfolio with $20 Million Commitment for Tesla Superchargers",
+      "published_utc": "2026-10-23T12:00:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=38c22b8eccd478d034e8093aaa88db1d5a134799248a7c3437314f28af0e3815",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla And 2 Other Top Founder Led Stocks",
+      "published_utc": "2026-10-23T12:09:35Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1e39005276a61649af7e758c65578682bc63e25e77846d3821bf8a48c90f6f56",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stocks Down Pre-Bell Amid Tech Selloff",
+      "published_utc": "2026-10-23T12:10:35Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5633e83c2ed0598166b9c758500368b4318243221654d5ff443349b72ce2d072",
+      "is_synthetic": false
+    },
+    {
+      "title": "Could a $10,000 Investment in Micron Set You Up for Life?",
+      "published_utc": "2026-10-23T12:33:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=76747ce282eafea5606f8db5b982f6e28fcead1111225d2017acfa0b428c1716",
+      "is_synthetic": false
+    },
+    {
+      "title": "QuantumScape's Q3 Loss Narrows on Lower Operating Costs",
+      "published_utc": "2026-10-23T12:47:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=d44d77ba7cb2a59387c685d8d1fb1687b661059e16031a29058c272fb8f2aaf8",
+      "is_synthetic": false
+    },
+    {
+      "title": "How Accounting Helped Tesla Beat Gross Profit Numbers",
+      "published_utc": "2026-10-23T12:52:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=62e3f17776a7fad868ee245143f7fd6f4f02dcea9bbaccb53f7d3389ad2ad813",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX Pays Up: $40 Billion Debt Deal Prices Above 8%",
+      "published_utc": "2026-10-23T13:00:31Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=2b5b181e3658cd405e5f5ab573c057f90977798770e6899a0c3f4a4bd555f5c4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Buy pullback in this chip stock, Mizuho says",
+      "published_utc": "2026-10-23T13:17:24Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=dd89367777276b5b378358ca2224cfcf8873832847c679c2e2d698fc88222f48",
+      "is_synthetic": false
+    },
+    {
+      "title": "EV Battery Reuse Market Size, Share, Growth Opportunities, and Forecast, 2026-2035 | Old EV Batteries Get a Second Life and a Shot at a $32.9 Billion Market",
+      "published_utc": "2026-10-23T13:22:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=7d55392a3c66cd9767a8e92a985d244a904ad8e53797d499bbfc6e9c98bf2b3d",
+      "is_synthetic": false
+    },
+    {
+      "title": "A Startup Spent 11 Years Building Flying Cars. Now Tesla Is Paying Attention",
+      "published_utc": "2026-10-23T13:24:37Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/75d4d6b3e5230c72",
+      "is_synthetic": false
+    },
+    {
+      "title": "CFOs On the Move: Week ending Oct. 23",
+      "published_utc": "2026-10-23T13:29:03Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e5fcdd50bd1d845d2dffbc608b677cad7d81e8ba3bed4e9ee87001de93231bce",
+      "is_synthetic": false
+    },
+    {
+      "title": "Time To Start Deploying Cash In The AI Trade?",
+      "published_utc": "2026-10-23T13:45:15Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=3fb4061b960b4e4d2542fd1bb5e485b823c5a555fc4a8b1997597eab4a44f772",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Outlook is 'Grim,' Former Hedge Fund Manager Won\u2019t Touch Stock 'With 10-Foot Pole'",
+      "published_utc": "2026-10-23T14:00:20Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=199fa51e7b62689756f76e34c2139a310d5eb8a34e9c2d3cc17f1c197acc19ec",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Missed Profit Targets In Q3, But A SpaceX Merger Will Surely Help That",
+      "published_utc": "2026-10-23T14:01:14Z",
+      "source": "NewsAPI/Jalopnik",
+      "url": "https://www.jalopnik.com/2295226/tesla-missed-q3-profits-spacex-merger/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Apple is catching up to Nvidia's market cap, and investors are waiting on Anthropic's IPO",
+      "published_utc": "2026-10-23T14:01:54Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=22c6cfe7d8dceeff28163eb03e53c601dd94522269f309cdc6dcf277207c3695",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla\u2019s Mysterious Margin Beat Is Finally Solved",
+      "published_utc": "2026-10-23T14:25:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e05c91af17ab87d46d6f44e2fe7cc0ac47b328b577e026484f1dceb4cb528dab",
+      "is_synthetic": false
+    },
+    {
+      "title": "Global Large Capacity Batteries Market: Size, Share, Trends and Forecast to 2031 Featuring Profiles of Tesla, LG Chem, Panasonic Corp., Samsung SDI Co., BYD Company and More",
+      "published_utc": "2026-10-23T14:28:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=bb9edd75a2afd9c910588144bf987e7875a6dbfd9fd25f941e54e055b1d76399",
+      "is_synthetic": false
+    },
+    {
+      "title": "Could Elon Musk merge Tesla and SpaceX?",
+      "published_utc": "2026-10-23T14:35:03Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=f2339d3eb39fa2ad1883a50c157c0298dfd7d9fd7e4a04bbbb1a06a6581282b4",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla cancels Cybertruck in Australia and NZ after 7 years of deposits",
+      "published_utc": "2026-10-23T14:35:37Z",
+      "source": "NewsAPI/Electrek",
+      "url": "http://electrek.co/2026/10/23/tesla-cancels-cybertruck-australia-new-zealand/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Europe Sales Surge",
+      "published_utc": "2026-10-23T14:39:06Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ee82cb4c56d00e357dfb5301294d5908ec8d3af3bb207555994051b45ee4fe89",
+      "is_synthetic": false
+    },
+    {
+      "title": "Q3 Earnings Season: Strong Base, Higher Revision Trends, and Promising 2027 Outlook",
+      "published_utc": "2026-10-23T14:50:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=98754851260794519bc0a79a114a826a28b61178f0bee9d6095b63defefe0f7b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Securitize lists Apple, Nvidia, Tesla as tokens on Solana platform",
+      "published_utc": "2026-10-23T14:53:38Z",
+      "source": "NewsAPI/Crypto Briefing",
+      "url": "https://cryptobriefing.com/securitize-lists-apple-nvidia-tesla-as-tokens-on-solana-platform/",
+      "is_synthetic": false
+    },
+    {
+      "title": "CNBC TechCheck Evening Edition: October 23, 2026",
+      "published_utc": "2026-10-23T15:13:53Z",
+      "source": "Finnhub/CNBC",
+      "url": "https://finnhub.io/api/news?id=8b86d2f40d9f49932a0c571521fc907c63db7ac926b276f92bac108d5929d760",
+      "is_synthetic": false
+    },
+    {
+      "title": "Stock Market Week: Chips, AI Sector Dive But Other Sectors Healthy; SpaceX, Tesla, Meta In Focus",
+      "published_utc": "2026-10-23T15:40:05Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5ac988fb0ac99a068bc54f91ca048b95c9658149c53a1aa9fdd4afc2a2f67524",
+      "is_synthetic": false
+    },
+    {
+      "title": "71-year-old man killed as Tesla in full self-driving mode hits him on California freeway",
+      "published_utc": "2026-10-23T15:42:03Z",
+      "source": "NewsAPI/The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/us/71-year-old-man-killed-as-tesla-in-full-self-driving-mode-hits-him-on-california-freeway/articleshow/135149630.cms",
+      "is_synthetic": false
+    },
+    {
+      "title": "NHTSA Proposes Updating Vehicle Lighting Standard, Federal Motor Vehicle Safety Standards No. 108, To Accommodate Automated Driving Systems And Modernize Headlamp Requirements; NHTSA Says The Changes Are Intended To Eliminate Unnecessary Regulatory Barriers, Reduce Costs, And Enable Innovation Without Compromising Vehicle Safety",
+      "published_utc": "2026-10-23T15:51:16Z",
+      "source": "Finnhub/Benzinga",
+      "url": "https://finnhub.io/api/news?id=422204d5dd7c8f61cd0cfd312aa0fb903087f0ec2dd9c55a1e61b31f13f279c1",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX CEO Elon Musk is 'one of one': Will the market give Anthropic's Dario Amodei the same leeway?",
+      "published_utc": "2026-10-23T15:56:50Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=3c7019a73f9f9b34007fa8e19d45f252d2ab266f8a26195d8bc305b0e933dd41",
+      "is_synthetic": false
+    },
+    {
+      "title": "Did Tesla Really Just Unveil A Flying Car?",
+      "published_utc": "2026-10-23T16:00:00Z",
+      "source": "NewsAPI/Ponoko.com",
+      "url": "https://www.ponoko.com/blog/ponoko/did-tesla-really-just-unveil-a-flying-car/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk's Tesla-SpaceX Merger Could Face Antitrust Hurdles Over Starlink Access, \u2018Vertical Foreclosure\u2019,\u2026",
+      "published_utc": "2026-10-23T16:15:17Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/89b8326b3a3011bb",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX earnings, tech sell-off lead to rocky week for investors",
+      "published_utc": "2026-10-23T16:15:56Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=02dcd899652f270adecdc18a46bcd385a218e91477df0c14e7a967bdd9bad987",
+      "is_synthetic": false
+    },
+    {
+      "title": "Here\u2019s How Much $100 Invested in Tesla Stock Today Could be Worth if Cathie Wood\u2019s Prediction Comes True in 2031",
+      "published_utc": "2026-10-23T16:30:25Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5b518284ca209edcfd0e43a170ff2c46903ce5ba876e989508db148f9476850b",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Continues to Falter and Lose Value: This Renowned Analyst Predicts 60% Returns Soon",
+      "published_utc": "2026-10-23T16:45:38Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=e761f11cd811568c45e5d94c8a8a0085f0c871d359376d80db338cc79887e0f2",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk Expands Government Spending Footprint Ahead Of Midterm Elections",
+      "published_utc": "2026-10-23T16:50:01Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=a9ef979d9d5295a597131ea8ee4717b3baff76f0a8363048cae2987004d41453",
+      "is_synthetic": false
+    },
+    {
+      "title": "'A cyclical downturn is inevitable' in an AI crash: Strategist Dario Perkins",
+      "published_utc": "2026-10-23T17:05:39Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=666f6431f5649a8c8eb81d2c3caa55638b145d61f0c2b403d26ba278eb7609c3",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla in \u2018self-driving\u2019 mode kills pedestrian, 71, on California freeway",
+      "published_utc": "2026-10-23T17:32:20Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/045d02bcbd69fdb6",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk Would Still Be 2.4X Richer Than Jeff Bezos After Gifting SpaceX Stock to American Kids",
+      "published_utc": "2026-10-23T17:35:41Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=95abab24a175476b00a3951c1cca467d1232d50be1e5d918536cbe6e705a3f7a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Sector Update: Tech Stocks Advance Friday Afternoon",
+      "published_utc": "2026-10-23T17:40:20Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=dca9e5368f79624cb77294f9b4e9da3cfcc6a35a471b3e7e3d05da107ae89ef1",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk\u2019s $1B Skydance investment: Why the timing matters",
+      "published_utc": "2026-10-23T17:49:16Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=2e800bd885241c8f97beb67c6389d0929a8816191ab298cf47eca1f8fc7dda33",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Outlook is 'Grim,' Former Hedge Funder Won\u2019t Touch Stock",
+      "published_utc": "2026-10-23T18:18:58Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/4b6a85de2675bc7c",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla does not allow people to repair their own vehicles",
+      "published_utc": "2026-10-23T18:23:03Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/submission/17351746/tesla-does-not-allow-people-to-repair-their-own-vehicles",
+      "is_synthetic": false
+    },
+    {
+      "title": "Investing.com\u2019s stocks of the week",
+      "published_utc": "2026-10-23T18:29:33Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=03f151951b7c0f2f9e114d2cfe06c89f37fb6a64f57c5a572b616d670ec67d7d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Prediction: Here's What a $5,000 Investment in Rivian Will Be Worth in 5 Years",
+      "published_utc": "2026-10-23T18:50:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=b222feff32b1e3fc89e1723f6f3e0593ac659e812e21656e00d4875f26de47f1",
+      "is_synthetic": false
+    },
+    {
+      "title": "71-year-old pedestrian killed by self-driving Tesla crossing I-80 in Vallejo: CHP",
+      "published_utc": "2026-10-23T18:51:10Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/75fc6f38a068211a",
+      "is_synthetic": false
+    },
+    {
+      "title": "Man Dies After Being Mowed Down by Self-Driving Tesla, Police Say",
+      "published_utc": "2026-10-23T18:52:21Z",
+      "source": "NewsAPI/Futurism",
+      "url": "https://futurism.com/advanced-transport/man-dies-tesla-self-driving",
+      "is_synthetic": false
+    },
+    {
+      "title": "SpaceX Filing Gives Elon Musk the Final Word on Tesla Merger He Says He\u2019s Staying Out Of",
+      "published_utc": "2026-10-23T19:36:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ea2a4845b828d92fce5ab0d37e56e9af099815355b6e84e1166040e0a71b91cd",
+      "is_synthetic": false
+    },
+    {
+      "title": "CoreWeave Heads for Third Weekly Loss, Weighing on Stocks and Bitcoin Over AI Financing Fears",
+      "published_utc": "2026-10-23T19:44:00Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=67963642d8c1bee44ed63ed9acf1189c1d97ea4414cb066b73262b8dad05da72",
+      "is_synthetic": false
+    },
+    {
+      "title": "Podcast: Tesla earnings discussion, new BYD Seagull, Mustang Mach-E update, and more",
+      "published_utc": "2026-10-23T19:47:02Z",
+      "source": "NewsAPI/Electrek",
+      "url": "http://electrek.co/2026/10/23/podcast-tesla-earnings-discussion-new-byd-seagull-mustang-mach-e-update-and-more/",
+      "is_synthetic": false
+    },
+    {
+      "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+      "published_utc": "2026-10-23T19:54:59Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=9600e2ea525f4cbe35fe30a6aa6792444f8dc42ace508957ff5a67ab2ef66e7d",
+      "is_synthetic": false
+    },
+    {
+      "title": "Musk: Optimus and Cybercab \u201cWill Be the Vast Majority of Tesla\u2019s Value\u201d as Earnings Loom",
+      "published_utc": "2026-10-23T20:05:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=ea35c15ee399290102ecdf3c62568f3608357ac50f073db7f013267dcf9b5187",
+      "is_synthetic": false
+    },
+    {
+      "title": "US Equity Indexes Close Mixed This Week as Investors Rotate into Treasury Bonds, Defensives as AI Trade Falters",
+      "published_utc": "2026-10-23T20:35:19Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=496d59581376ab21256b01beb492328077940ecd0ccb6cf420a4cd79705f7b8b",
+      "is_synthetic": false
+    },
+    {
+      "title": "S&P 500 Posts Slight Weekly Drop Amid AI Spending Worries",
+      "published_utc": "2026-10-23T20:50:11Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=dc162aeac73a159e3a83f07911c4ab3094dffa0aa7c14890ffbac0cc7ea6c422",
+      "is_synthetic": false
+    },
+    {
+      "title": "Self-driving TESLA hits, kills pedestrian on highway...",
+      "published_utc": "2026-10-23T21:04:36Z",
+      "source": "NewsAPI/SFGate",
+      "url": "https://www.sfgate.com/article/22489807.php",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla Stock Lags Apple Because Of \u2018Communications Problem,\u2019 Says Investor Gary Black",
+      "published_utc": "2026-10-23T21:11:56Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=1a32ae511329471acda20b1207114e05fe001cf6483bfd786481844cbe82e4f7",
+      "is_synthetic": false
+    },
+    {
+      "title": "Elon Musk Says a SpaceX-Tesla Merger Is a \u201cGood Idea.\u201d Here\u2019s What Stands in the Way.",
+      "published_utc": "2026-10-23T21:54:02Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=5e234762848ac80360dddf23773d810b4b3dc9712f60e5561314d5d62ef1dc70",
+      "is_synthetic": false
+    },
+    {
+      "title": "Investors Figuring Out Agentic AI: Robinhood's Guild",
+      "published_utc": "2026-10-23T21:57:11Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=eceb5de8832a62ef6ab0b98a7ddfb248c090db973da2622ca57dd228fbdee863",
+      "is_synthetic": false
+    },
+    {
+      "title": "Tesla and SpaceX Could Merge. But Here\u2019s the Bigger Opportunity\u2026",
+      "published_utc": "2026-10-23T22:39:49Z",
+      "source": "NewsAPI/Biztoc.com",
+      "url": "https://biztoc.com/x/569b929ac6bbe133",
+      "is_synthetic": false
+    },
+    {
+      "title": "With earnings in rearview mirror, SpaceX-Tesla merger chatter takes center stage - CNBC",
+      "published_utc": "2026-10-23T22:53:23Z",
+      "source": "NewsAPI/Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186431704",
+      "is_synthetic": false
+    },
+    {
+      "title": "3 Defense Stocks Investors May Prefer Over Musk Linked Aerospace Bets",
+      "published_utc": "2026-10-23T23:10:49Z",
+      "source": "Finnhub/Yahoo",
+      "url": "https://finnhub.io/api/news?id=93b6ac33938d1311906bb13b1eab2d92715666f2142f70e39376aac193783df4",
+      "is_synthetic": false
+    }
+  ]
+}

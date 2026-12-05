@@ -1,0 +1,41 @@
+{
+  "ticker": "AAPL",
+  "generated_at": "2026-10-26T13:28:15.216346+00:00",
+  "scorer": "ProsusAI/finbert",
+  "rows": {
+    "total": 174,
+    "warmup": 50,
+    "evaluation": 124,
+    "labelled_evaluation": 123
+  },
+  "label_balance": {
+    "up": 69,
+    "down": 54,
+    "up_share": 0.561
+  },
+  "news": {
+    "raw": 336,
+    "scored": 310,
+    "total": 336,
+    "rolled_after_close": 60,
+    "rolled_non_trading": 26,
+    "dropped": 26,
+    "kept": 310
+  },
+  "features": [
+    "sentiment_raw",
+    "sentiment_momentum_3d",
+    "headline_volume",
+    "pe_ratio",
+    "roe",
+    "debt_to_equity",
+    "profit_margin",
+    "rsi_14",
+    "sma_ratio"
+  ],
+  "window": {
+    "eval_start": "2026-04-29",
+    "eval_end": "2026-10-23",
+    "warmup_start": "2026-02-17"
+  }
+}
